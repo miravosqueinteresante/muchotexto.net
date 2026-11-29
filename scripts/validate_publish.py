@@ -88,7 +88,13 @@ def read_file(path: str) -> str:
 def extract_frontmatter_field(content: str, field: str, default: str = "") -> str:
     match = re.search(rf"^{field}:\s*\"?(.*?)\"?\s*$", content, re.MULTILINE)
     if match:
-        return match.group(1).strip().rstrip('"')
+        value = match.group(1).strip().rstrip('"')
+        if field == "categories":
+            # El mismo valor se escribe como `articulos` o como `[articulos]`
+            # en el front matter. Sin normalizar, los 14 posts en forma de
+            # lista quedaban fuera de TODOS los checkeos de ecosistema.
+            value = value.strip().strip("[]").strip().strip("'\"")
+        return value
     return default
 
 
@@ -443,6 +449,60 @@ def check_post(post_path: str, ultimos_3: list[dict], require_cierre: bool = Tru
     return errors, warnings
 
 
+def check_proximamente(new_posts: list[str]) -> list[str]:
+    """Un articulo publicado no puede seguir figurando en 'Próximamente'.
+
+    Se usa tanto desde el hook (posts nuevos) como desde `--check`, para que
+    verificar un post suelto corra exactamente el mismo gate.
+    """
+    errors = []
+    pillar_path = os.path.join(REPO_DIR, "ia-en-paraguay.markdown")
+    pillar_content = read_file(pillar_path)
+
+    for post_file in new_posts:
+        content = read_file(os.path.join(REPO_DIR, post_file))
+        title = extract_frontmatter_field(content, "title")
+        categories = extract_frontmatter_field(content, "categories", "").strip()
+        if "articulos" not in categories or not title:
+            continue
+
+        scope = pillar_content
+        pilar = extract_frontmatter_field(content, "pilar", "").strip()
+        if pilar:
+            # Solo comparar contra el "Proximamente" del pilar del articulo.
+            # El chequeo global marcaba falsos positivos con palabras genericas
+            # como "Paraguay" que aparecen en otros pilares.
+            section = re.search(
+                rf'<!-- PILAR:{re.escape(pilar)}:INICIO -->(.*?)(?=\n## |\Z)',
+                pillar_content,
+                re.DOTALL,
+            )
+            if section:
+                scope = section.group(1)
+
+        pm_sections = re.findall(
+            r'\*\*Pr.{1,2}ximamente:\*\*\s*(.+?)(?:\n\n|\n\*|\Z)', scope, re.DOTALL
+        )
+        if not pm_sections:
+            continue
+
+        title_words = set(re.findall(r'\w+', title.lower()))
+        stopwords = {'para', 'como', 'esta', 'entre', 'sobre', 'desde',
+                     'ante', 'hacia', 'tiene', 'cada', 'vez', 'mucho'}
+        keywords = {w for w in title_words if len(w) >= 4 and w not in stopwords}
+        for pm_text in pm_sections:
+            pm_lower = pm_text.lower()
+            matched = next((kw for kw in sorted(keywords) if kw in pm_lower), None)
+            if matched:
+                errors.append(
+                    f"El articulo '{title[:50]}...' coincide con el keyword '{matched}' "
+                    "que todavia figura en Proximamente de la pagina pilar. "
+                    "Actualizar ia-en-paraguay.markdown: sacarlo de Proximamente y agregarlo a su pilar."
+                )
+                break
+    return errors
+
+
 def check_ecosistema(new_posts: list[str], staged_all: list[str]) -> tuple[list[str], list[str]]:
     errors = []
     warnings = []
@@ -478,47 +538,7 @@ def check_ecosistema(new_posts: list[str], staged_all: list[str]) -> tuple[list[
     # curadas de bajo churn (radar): NO se exigen por articulo.
     # Se actualizan solas si el articulo declara `hitos`/`glosario`/`casos`/`directorio`.
 
-    # Check if new article topic is still in Proximamente on pillar page
-    for post_file in new_posts:
-        post_path = os.path.join(REPO_DIR, post_file)
-        content = read_file(post_path)
-        title = extract_frontmatter_field(content, "title")
-        categories = extract_frontmatter_field(content, "categories", "").strip()
-        if categories != "articulos" or not title:
-            continue
-
-        pillar_path = os.path.join(REPO_DIR, "ia-en-paraguay.markdown")
-        pillar_content = read_file(pillar_path)
-        pilar = extract_frontmatter_field(content, "pilar", "").strip()
-        if pilar:
-            # Solo comparar contra el "Proximamente" del pilar del articulo.
-            # El chequeo global marca falsos positivos con palabras genericas
-            # como "Paraguay" que aparecen en los Proximamente de otros pilares.
-            section = re.search(
-                rf'<!-- PILAR:{re.escape(pilar)}:INICIO -->(.*?)(?=\n## |\Z)',
-                pillar_content,
-                re.DOTALL,
-            )
-            if section:
-                pillar_content = section.group(1)
-        pm_sections = re.findall(r'\*\*Pr.{1,2}ximamente:\*\*\s*(.+?)(?:\n\n|\n\*|\Z)', pillar_content, re.DOTALL)
-
-        title_words = set(re.findall(r'\w+', title.lower()))
-        # Keep only meaningful words (4+ chars, skip common words)
-        stopwords = {'para', 'como', 'esta', 'entre', 'sobre', 'desde', 'ante', 'hacia', 'tiene', 'entre'}
-        title_keywords = {w for w in title_words if len(w) >= 4 and w not in stopwords}
-
-        for pm_text in pm_sections:
-            pm_text_lower = pm_text.lower()
-            for kw in title_keywords:
-                if kw in pm_text_lower:
-                    errors.append(
-                        f"El articulo '{title[:50]}...' coincide con el keyword '{kw}' "
-                        f"que todavia figura en Proximamente de la pagina pilar. "
-                        "Actualizar ia-en-paraguay.markdown: sacarlo de Proximamente y agregarlo a su pilar."
-                    )
-                    break
-
+    errors.extend(check_proximamente(new_posts))
     return errors, warnings
 
 
@@ -555,6 +575,9 @@ def main():
         post_path = os.path.join(REPO_DIR, check_target)
         ultimos_3 = get_last_n_posts(3)
         errors, warnings = check_post(post_path, ultimos_3)
+        # `--check` debe correr el mismo gate de Próximamente que el hook;
+        # antes solo validaba el post y dejaba pasar el desecho del ecosistema.
+        errors.extend(check_proximamente([check_target]))
         print_report(errors, warnings, os.path.basename(post_path))
         sys.exit(EXIT_FAIL if errors else EXIT_PASS)
 

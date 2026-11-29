@@ -153,10 +153,6 @@ La tecnología no existe en el vacío. Cambia cómo nos vemos, cómo nos relacio
 <!-- PILAR:5:FIN -->
 > **¿2040 o 2050?** Las dos fechas conviven a propósito. **2040** es nuestro horizonte de análisis editorial (el futuro que modelamos con datos del observatorio, donde converge el cierre del bono demográfico ~2045 y el fin del superávit energético). **2050** es el horizonte oficial del Estado: el nombre del plan gubernamental (Política Energética Nacional al 2050, Decreto 2553/2024) que analizamos, no una meta que elegimos nosotros. 2040 = el futuro que proyectamos; 2050 = el futuro que el plan del gobierno promete.
 
-**Próximamente:**
-
-- Paraguay lee cada vez menos: qué tiene que ver la IA (y qué no)
-
 ---
 
 El observatorio se actualiza con cada investigación nueva. Esta guía refleja el estado más reciente de nuestro trabajo. Si querés recibir los análisis cuando salen, el feed RSS está en [muchotexto.net/feed.xml](/feed.xml).

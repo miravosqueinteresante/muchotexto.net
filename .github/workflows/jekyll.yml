@@ -54,8 +54,10 @@ jobs:
           python scripts/check_longform_process.py --range "$BASE" "${{ github.sha }}"
           echo "== Auditar consistencia =="
           python scripts/audit_consistency.py
+          python scripts/selftest_auditor.py
           echo "== Tests de generadores =="
           python scripts/test_build_derived.py
+          python scripts/test_validate_publish.py
           python scripts/test_meta_description.py
           python scripts/test_validate_internal_links.py
           python scripts/test_url_policy.py

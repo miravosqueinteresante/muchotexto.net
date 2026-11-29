@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+import unicodedata
 
 from common import read
 
@@ -213,26 +214,63 @@ def _post_title(slug):
     return m.group(1).strip() if m else None
 
 
+STOPWORDS_PROX = {
+    "para", "como", "esta", "entre", "sobre", "desde", "ante", "hacia",
+    "tiene", "cada", "vez", "mucho", "que", "los", "las", "una", "por",
+    "con", "del", "más",
+}
+
+
+def _tokens(text):
+    """Tokens significativos, sin acentos ni ruido, para comparar titulos."""
+    plain = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
+    return {w for w in re.findall(r"\w+", plain) if len(w) >= 4 and w not in STOPWORDS_PROX}
+
+
 def check_pillar_pendientes():
-    """Articulos publicados enlazados bajo un bloque 'Próximamente' del pilar."""
+    """Articulos publicados bajo un bloque 'Próximamente' del pilar.
+
+    Detecta tanto enlaces `post_url` como entradas en texto plano: el titulo
+    de trabajo de una idea suele cambiar al publicarse, por eso se compara
+    por solapamiento de tokens y no por igualdad literal.
+    """
     p = os.path.join(REPO, "ia-en-paraguay.markdown")
     if not os.path.exists(p):
         return []
-    published = set(analysis_posts())
+    publicados = {}
+    for slug in analysis_posts():
+        publicados[slug] = _post_title(slug)
     findings = []
     in_prox = False
     for line in read(p).splitlines():
         s = line.strip()
-        if s.startswith("## "):
+        if s.startswith("## ") or s.startswith("---"):
             in_prox = False
             continue
         if "Próximamente" in s:
             in_prox = True
             continue
-        if in_prox:
-            for m in re.finditer(r"\{%\s*post_url\s+([^\s%\}]+)\s*%\}", line):
-                if m.group(1) in published:
-                    findings.append(m.group(1))
+        if not in_prox:
+            continue
+
+        for m in re.finditer(r"\{%\s*post_url\s+([^\s%\}]+)\s*%\}", s):
+            if m.group(1) in publicados:
+                findings.append(m.group(1))
+
+        candidatos = _tokens(re.sub(r"\{%.*?%\}", "", s))
+        if len(candidatos) < 2:
+            continue
+        for slug, title in publicados.items():
+            if not title:
+                continue
+            tokens = _tokens(title)
+            if not tokens:
+                continue
+            compartidos = candidatos & tokens
+            if (len(compartidos) >= 2
+                    and len(compartidos) / min(len(candidatos), len(tokens)) >= 0.5):
+                findings.append(f"{slug} (texto: {s})")
+                break
     return sorted(set(findings))
 
 
