@@ -46,6 +46,15 @@ MESES = {
 
 PY_TIME = "18:00:00"
 
+# GitHub Actions ejecuta la Editorial con delays y hace checkout limpio: todos
+# los archivos comparten mtime. Elegir el Pulso por mtime es no determinista.
+# Acepta tanto `2026-11-28-inteligencia-artificial-pulso-tech-paraguay.md`
+# como el nombre corto histórico `2026-11-08-pulso-tech-paraguay.md`.
+PULSO_FILENAME_RE = re.compile(
+    r"^(\d{4}-\d{2}-\d{2})(?:-.+?)?-pulso-tech-paraguay\.md$"
+)
+MAX_PULSO_AGE_DAYS = 2
+
 SYSTEM_PROMPT = """Eres un analista paraguayo especializado en tecnologia, infraestructura digital e inteligencia artificial. Escribis en español paraguayo natural (con voseo, sin jopara ni guarani).
 
 Tu trabajo: leer el Pulso Tech Paraguay del dia e identificar 2 o 3 conexiones entre los temas de IA, tecnologia, energia y regulacion digital que los datos ya muestran. No inventes interpretaciones: señala patrones que estan en el Pulso.
@@ -88,13 +97,35 @@ def date_str() -> str:
     return now_py().strftime("%Y-%m-%d")
 
 
-def read_pulso_post(date: str) -> tuple[str | None, str | None]:
+def index_pulsos() -> dict[str, str]:
+    """Devuelve {fecha: filepath} para cada Pulso válido.
+
+    La fecha sale del nombre del archivo, nunca de `os.path.getmtime`: en un
+    checkout limpio de GitHub Actions todos los archivos comparten mtime y
+    ordenar por él elegía sistemáticamente el Pulso más viejo.
+    """
     import glob
-    pattern = os.path.join(POSTS_DIR, f"{date}-*-pulso-tech-paraguay.md")
-    matches = sorted(glob.glob(pattern))
-    if not matches:
+
+    indexed: dict[str, str] = {}
+    for path in glob.glob(os.path.join(POSTS_DIR, "*pulso-tech-paraguay.md")):
+        match = PULSO_FILENAME_RE.match(os.path.basename(path))
+        if not match:
+            log.warning("Filename de Pulso no reconocido, ignorado: %s", os.path.basename(path))
+            continue
+        fecha = match.group(1)
+        # Si hay dos pulsos para la misma fecha, gana el orden alfabético
+        # (determinista) para que el resultado no dependa del filesystem.
+        if fecha not in indexed or path < indexed[fecha]:
+            indexed[fecha] = path
+    return indexed
+
+
+def read_pulso_post(date: str, pulsos: dict[str, str] | None = None) -> tuple[str | None, str | None]:
+    if pulsos is None:
+        pulsos = index_pulsos()
+    filepath = pulsos.get(date)
+    if not filepath:
         return None, None
-    filepath = matches[-1]
     try:
         with open(filepath, "r", encoding="utf-8") as f:
             content = f.read()
@@ -105,6 +136,13 @@ def read_pulso_post(date: str) -> tuple[str | None, str | None]:
     pulso_title = title_match.group(1).strip() if title_match else None
     body = re.sub(r"^---.*?---\s*", "", content, count=1, flags=re.DOTALL)
     return body.strip(), pulso_title
+
+
+def editorial_ya_generada(date: str) -> bool:
+    """Idempotencia: ¿ya existe la Editorial de esta fecha de publicación?"""
+    import glob
+
+    return bool(glob.glob(os.path.join(POSTS_DIR, f"{date}-*-editorial.md")))
 
 
 def call_gemini(pulso_content: str, pulso_title: str | None = None) -> str | None:
@@ -315,9 +353,10 @@ tags: editorial opinion paraguay analisis ia
     if link_count < 2:
         import glob, os, re
         editorial_dir = POSTS_DIR
+        # Por fecha del filename, no por mtime (checkout limpio = mtime parejo).
         editorial_files = sorted(
             glob.glob(os.path.join(editorial_dir, "*-*-editorial.md")),
-            key=lambda p: os.path.getmtime(p),
+            key=lambda p: os.path.basename(p),
             reverse=True,
         )[:2]
         links_added = []
@@ -352,6 +391,12 @@ tags: editorial opinion paraguay analisis ia
     os.makedirs(POSTS_DIR, exist_ok=True)
     filepath = os.path.join(POSTS_DIR, f"{slug}.md")
 
+    # Una regeneración (re-run del workflow) no debe pisar una Editorial ya
+    # publicada: eso era lo que hacía que no aparecieran posts nuevos.
+    if os.path.exists(filepath):
+        log.warning("Editorial ya existente; no se sobrescribe: %s", filepath)
+        return filepath
+
     with open(filepath, "w", encoding="utf-8") as f:
         f.write(full_content)
 
@@ -373,24 +418,51 @@ def main():
     log.info("Fecha: %s", now_py().strftime("%Y-%m-%d %H:%M"))
     log.info("=" * 50)
 
-    date = date_str()
+    # La fecha del post es la de PUBLICACIÓN, no la del Pulso leído. Mezclarlas
+    # backdateaba la Editorial y hacía que re-runs sobrescribieran el mismo
+    # archivo en lugar de generar uno nuevo cada día.
+    pub_date = date_str()
 
-    log.info("Paso 1/3: Leyendo Pulso Paraguay de %s...", date)
-    pulso, pulso_title = read_pulso_post(date)
+    if editorial_ya_generada(pub_date):
+        log.info("Ya existe la Editorial del %s; no se regenera.", pub_date)
+        return
+
+    pulsos = index_pulsos()
+    log.info("Paso 1/3: Leyendo Pulso Paraguay para la Editorial del %s...", pub_date)
+
+    pulso_date = pub_date if pub_date in pulsos else None
+    if pulso_date:
+        pulso, pulso_title = read_pulso_post(pulso_date, pulsos)
+        log.info("Usando el Pulso del día: %s", pulso_date)
+    else:
+        # Delay de GitHub Actions: usar el Pulso más reciente por FECHA, con
+        # tope de antigüedad. Si está demasiado viejo, fallar en vez de
+        # publicar silenciosamente un análisis con datos rancios.
+        candidatos = sorted(pulsos.keys(), reverse=True)
+        pulso_date = candidatos[0] if candidatos else None
+        if pulso_date:
+            edad = (
+                datetime.strptime(pub_date, "%Y-%m-%d")
+                - datetime.strptime(pulso_date, "%Y-%m-%d")
+            ).days
+            if edad > MAX_PULSO_AGE_DAYS:
+                log.error(
+                    "El Pulso más reciente es del %s (%d días de antigüedad; límite %d). "
+                    "Abortando para no publicar una Editorial con datos obsoletos.",
+                    pulso_date, edad, MAX_PULSO_AGE_DAYS,
+                )
+                sys.exit(1)
+            log.info(
+                "Pulso de hoy no encontrado; usando el más reciente: %s (%d día(s) de antigüedad)",
+                pulso_date, edad,
+            )
+            pulso, pulso_title = read_pulso_post(pulso_date, pulsos)
+        else:
+            pulso, pulso_title = None, None
+
     if not pulso:
-        # Buscar el Pulso más reciente disponible (para manejar delays de GitHub Actions)
-        import glob, os, re
-        pulso_files = sorted(glob.glob(os.path.join(POSTS_DIR, "*-pulso-tech-paraguay.md")), key=lambda p: os.path.getmtime(p), reverse=True)
-        if pulso_files:
-            latest = pulso_files[0]
-            m = re.match(r"(\d{4}-\d{2}-\d{2})-.*-pulso-tech-paraguay\.md", os.path.basename(latest))
-            if m:
-                date = m.group(1)
-                log.info("Pulso de hoy no encontrado; usando el más reciente: %s", date)
-                pulso, pulso_title = read_pulso_post(date)
-        if not pulso:
-            log.warning("No se encontró ningún Pulso Paraguay. Abortando.")
-            sys.exit(0)
+        log.error("No se encontró ningún Pulso Paraguay válido. Abortando.")
+        sys.exit(1)
 
     log.info("Paso 2/3: Generando Editorial con %s...", GEMINI_MODEL)
     result = call_gemini(pulso, pulso_title)
@@ -406,7 +478,7 @@ def main():
         log.error("Editorial publicada con %d alertas criticas — requiere revision humana.", vresult["critical"])
 
     log.info("Paso 3/3: Guardando post de Jekyll...")
-    filepath = save_editorial_post(title, body, date)
+    filepath = save_editorial_post(title, body, pub_date)
 
     log.info("¡Listo! Editorial generada: %s", filepath)
 
