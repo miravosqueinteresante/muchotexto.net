@@ -157,16 +157,12 @@ cierres:
   motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
   last_modified_at: 2026-08-15
 - slug: 2026-07-16-gobierno-digital-paraguay
-  research_dir: null
-  estado: legacy
-  faltantes:
-  - research_plan.md
-  - gap_report.md
-  - spotcheck.md
-  - findings_*.md
-  motivo: Sin carpeta de investigación identificable o carpeta vacía; exige cierre
-    resumido antes de una nueva edición.
-  last_modified_at: 2026-08-15
+  research_dir: research_gov_digital
+  estado: completo
+  faltantes: []
+  motivo: Cierre resumido para corrección del identificador de la Ley 6822 contra
+    Digesto Legislativo, MEF y SILPY; alcance limitado a ese dato.
+  last_modified_at: 2026-11-29
 - slug: 2026-07-16-ia-periodismo-paraguay
   research_dir: research_ai_journalism_2026
   estado: parcial

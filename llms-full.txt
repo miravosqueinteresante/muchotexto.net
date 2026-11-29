@@ -2060,7 +2060,13 @@ URL: https://muchotexto.net/2026-05-16-peter-thiel-paraguay-experimento/
 Fecha: 2026-05-16
 Resumen: El cofundador de Palantir se reunió con Santiago Peña en Mburuvicha Róga.
 
-El 13 de mayo de 2026, un hombre de 58 años se sentó en una sala del Mburuvicha Róga, la residencia presidencial de Paraguay, frente a Santiago Peña. Peter Thiel no es un turista ni un filántropo. Es la persona número 89 más rica del planeta, cofundador de PayPal y Palantir, primer inversor externo de Facebook, dueño de Founders Fund, una de las firmas de capital de riesgo más poderosas de Silicon Valley. Llegó con Cully Cavness, cofundador de Crusoe AI, una empresa que convierte el gas quemado de los pozos petroleros en electricidad para centros de datos. El mensaje oficial fue que estaban "explorando Paraguay como sede para centros de datos de inteligencia artificial".
+El 13 de mayo de 2026, un hombre de 58 años se sentó en una sala del Mburuvicha Róga, la residencia presidencial de Paraguay, frente a Santiago Peña. Peter Thiel no es un turista ni un filántropo. Es una de las personas más ricas del planeta, cofundador de PayPal y Palantir, primer inversor externo de Facebook, dueño de Founders Fund, una de las firmas de capital de riesgo más poderosas de Silicon Valley. Llegó con Cully Cavness, cofundador de Crusoe AI, una empresa que convierte el gas quemado de los pozos petroleros en electricidad para centros de datos. El mensaje oficial fue que estaban "explorando Paraguay como sede para centros de datos de inteligencia artificial".
+
+> **En resumen:**
+> - Peter Thiel, cofundador de PayPal y Palantir, se reunió el 13 de mayo de 2026 con Santiago Peña en Mburuvicha Róga, acompañado por Cully Cavness, cofundador de Crusoe AI.
+> - El interés declarado es instalar centros de datos de inteligencia artificial aprovechando la energía barata de Itaipú; Crusoe construye campus de 1,2 GW en Texas y busca expandirse en Sudamérica.
+> - Paraguay combina electricidad abundante, un régimen fiscal de 10% y una ley de protección de datos que recién entra en vigor en noviembre de 2027.
+> - El país ocupa el puesto 150 de 182 en el Índice de Percepción de la Corrupción 2025, con 24 puntos sobre 100.
 
 ---
 
@@ -2106,7 +2112,7 @@ Hoy, Crusoe construye centros de datos masivos: el campus Abilene en Texas, de 1
 
 Crusoe no necesita que Paraguay tenga industria tecnológica. No necesita talento local avanzado. Necesita dos cosas: energía barata y un gobierno dispuesto a recibirlo. Paraguay tiene ambos.
 
-La conexión con Palantir no es directa — Thiel no tiene un asiento en el directorio de Crusoe — pero Founders Fund invirtió desde la ronda semilla. Son parte del mismo ecosistema. La misma gente. La misma filosofía. En palabras del propio Thiel sobre Crusoe: *"El mayor riesgo con la IA es que no seamos lo suficientemente ambiciosos. Crusoe está aquí para liberarnos de la isla de la ambición limitada."* Esa "liberación" de la que habla Thiel significa exactamente eso: construir infraestructura donde las reglas no estorben.
+La conexión con Palantir no es directa — Thiel no tiene un asiento en el directorio de Crusoe — pero Founders Fund invirtió desde la ronda semilla. Son parte del mismo ecosistema. La misma gente. La misma filosofía. En palabras del propio Thiel sobre Crusoe: *"El mayor riesgo con la IA es que no vayamos lo suficientemente a lo grande. Crusoe está aquí para liberarnos de la isla de la ambición limitada."* Esa "liberación" de la que habla Thiel significa exactamente eso: construir infraestructura donde las reglas no estorben.
 
 ---
 
@@ -2114,15 +2120,15 @@ La conexión con Palantir no es directa — Thiel no tiene un asiento en el dire
 
 Paraguay tiene hoy tres cosas que Peter Thiel necesita.
 
-**La primera es energía.** Itaipú es una de las represas hidroeléctricas más grandes del mundo: 14.000 MW instalados. Paraguay consume solo una fracción de su parte. El resto se vende a Brasil a un precio que muchos consideran irrisorio. Esa energía sobrante, limpia y barata, es el imán. El proyecto [Yguazú Digital](), firmado con Taiwán durante la visita de Peña días antes de recibir a Thiel, ya contempla un centro de IA con capacidad de 1.000 MW y una inversión estimada de 300 millones de dólares para su fase inicial. X8 Cloud, otra empresa con sede en Los Ángeles, anunció un plan de 10 a 50 mil millones de dólares para centros de datos en Paraguay en los próximos 30 años. Paraguay, el país sin tradición tecnológica ni ingenieros de software en cantidad, se ha convertido en el destino más caliente de infraestructura de IA en Sudamérica.
+**La primera es energía.** Itaipú es una de las represas hidroeléctricas más grandes del mundo: 14.000 MW instalados. Paraguay consume solo una fracción de su parte. El resto se vende a Brasil a un precio que muchos consideran irrisorio. Esa energía sobrante, limpia y barata, es el imán. El proyecto [Yguazú Digital](), firmado con Taiwán en mayo de 2026 cuando Peña regresó de su gira, contempla tres etapas de 10, 100 y 1.000 MW; la primera, de 10 MW, con una inversión estimada de entre 200 y 300 millones de dólares. X8 Cloud, otra empresa con sede en Los Ángeles, anunció un plan de 10 a 50 mil millones de dólares para centros de datos en Paraguay en los próximos 30 años. Paraguay, el país sin tradición tecnológica ni ingenieros de software en cantidad, se ha convertido en uno de los destinos más activos de infraestructura de IA en Sudamérica.
 
-**La segunda es un marco fiscal que parece diseñado para atraer capital sin preguntar.** El régimen "Triple 10" — 10% de impuesto corporativo, 10% de renta personal, 10% de IVA — ya es de los más bajos de la región. La nueva ley de maquila (Ley 7547/2025), que ahora incluye servicios tecnológicos, permite operar con una tasa efectiva del 1% sobre el valor agregado. El sistema tributario es territorial: solo se pagan impuestos sobre ingresos generados dentro del país. No hay impuestos a la renta mundial, no hay retenciones a dividendos para accionistas extranjeros. La visa de inversor se obtiene desde 70.000 dólares.
+**La segunda es un marco fiscal que parece diseñado para atraer capital sin preguntar.** El régimen "Triple 10" — 10% de impuesto corporativo, 10% de renta personal, 10% de IVA — ya es de los más bajos de la región. La nueva ley de maquila (Ley 7547/2025), que ahora incluye servicios tecnológicos, permite operar con una tasa efectiva del 1% sobre el valor agregado. El sistema tributario es territorial: solo se pagan impuestos sobre ingresos generados dentro del país y no hay impuestos sobre la renta mundial. Los dividendos, en cambio, sí tributan: el Impuesto a los Dividendos y Utilidades (IDU) retiene 8% a accionistas residentes y 15% a no residentes. La visa de inversor se obtiene desde 70.000 dólares.
 
-**La tercera, y la más crítica, es la fragilidad institucional.** Paraguay ocupa el puesto 150 de 182 en el Índice de Percepción de la Corrupción de Transparencia Internacional, con una puntuación de 24 sobre 100. Cayó 4 puntos entre 2023 y 2024, una de las peores caídas de la región. El 91% de los ciudadanos cree que la mayoría de los políticos están involucrados en corrupción, según Latinobarómetro. Las contrataciones directas sin licitación son endémicas. En mayo de 2026, cientos de manifestantes de la "Generación Z" protestaron frente al Congreso exigiendo el fin de la impunidad y la corrupción en el gobierno de Peña. ABC Color reportó que Yacyretá, la represa compartida con Argentina, mantiene todos sus datos operativos "herméticamente guardados" desde que asumió la nueva administración.
+**La tercera, y la más crítica, es la fragilidad institucional.** Paraguay ocupa el puesto 150 de 182 en el Índice de Percepción de la Corrupción de Transparencia Internacional, con una puntuación de 24 sobre 100. Cayó 4 puntos entre 2023 y 2024, una de las peores caídas de la región. Solo el 14% de los paraguayos confía en los partidos políticos, según Latinobarómetro 2024. Las contrataciones directas sin licitación son endémicas. En septiembre de 2025, miles de manifestantes de la "Generación Z" protestaron frente al Congreso bajo el lema "Somos el 99,9%", exigiendo el fin de la impunidad y la corrupción en el gobierno de Peña. ABC Color documentó que la Entidad Binacional Yacyretá, la represa compartida con Argentina, obstaculiza el acceso público a su información técnica y de personal.
 
 Y luego está la protección de datos. Paraguay aprobó su primera ley Integral de protección de datos personales, la Ley 7593/2025, en noviembre de 2025. Está inspirada en el GDPR europeo y la LGPD brasileña. Tiene todos los elementos correctos: consentimiento explícito, derechos de acceso y cancelación, evaluaciones de impacto, sanciones de hasta 10.000 salarios mínimos. Pero hay un detalle decisivo: la ley no entra en vigor hasta noviembre de 2027. Paraguay tiene un período de transición de 24 meses. La agencia reguladora aún no se ha creado. Los reglamentos secundarios aún no se han redactado.
 
-Eso significa que, hoy, Paraguay no tiene ninguna ley de protección de datos personales efectiva. Nada. Un vacío total. Si Crusoe AI — o Palantir, o ambas, porque sería ingenuo pensar que vienen separadas — comienza a operar en Paraguay mañana, no hay marco legal que regule qué datos pueden recopilar, procesar, transferir o vender. No hay autoridad que supervise. No hay sanción que se aplique.
+Eso significa que, hoy, Paraguay no tiene un régimen general de protección de datos personales en vigor. Solo existen normas sectoriales, como la Ley 6534/2020 sobre datos crediticios, y la acción de hábeas data prevista en la Constitución. Si Crusoe AI — o Palantir, o ambas, porque sería ingenuo pensar que vienen separadas — comienza a operar en Paraguay mañana, no hay una autoridad general que supervise qué datos pueden recopilar, procesar, transferir o vender, ni un régimen completo de sanciones que se aplique.
 
 ---
 
@@ -2134,9 +2140,9 @@ La primera: ¿qué empresa de data centers de inteligencia artificial instala su
 
 La segunda: ¿quién garantiza que la plataforma de Palantir — la misma que procesa datos de pacientes del NHS, de inmigrantes en ICE, de sospechosos en Nueva Orleans y de objetivos militares en Gaza — no terminará operando sobre datos de paraguayos sin su consentimiento? Crusoe AI construye la infraestructura física. Pero el mismo ecosistema de Founders Fund, la misma red de inversiones, la misma filosofía política que ve en la tecnología una "salida de la política" no se detiene en la capa de hardware. Palantir no necesita un contrato con el gobierno paraguayo para beneficiarse de un entorno donde los datos existen sin protección. Le basta con que el ecosistema esté abierto.
 
-La tercera: Paraguay está en la encrucijada geopolítica más compleja de su historia reciente. Es el único país de Sudamérica que reconoce a Taiwán, mientras China presiona abiertamente para que corte relaciones. Firmó un acuerdo SOFA con Estados Unidos que permite la entrada de personal militar con inmunidad diplomática, en medio de protestas que lo califican de "cesión de soberanía". Peña regresó de Taiwán con acuerdos de cooperación en ciberseguridad e inteligencia artificial justo antes de reunirse con Thiel. ¿Hasta qué punto los centros de datos de IA son infraestructura económica y hasta qué punto son activos estratégicos en una guerra de influencias que Paraguay no controla?
+La tercera: Paraguay está en una de las encrucijadas geopolíticas más complejas de su historia reciente. Es el único país de Sudamérica que reconoce a Taiwán, mientras China presiona abiertamente para que corte relaciones. Firmó un acuerdo SOFA con Estados Unidos que establece las condiciones jurídicas para el personal militar y civil estadounidense que participe en actividades de cooperación en territorio paraguayo, en medio de protestas que lo califican de "cesión de soberanía". Peña regresó de Taiwán con acuerdos de cooperación en ciberseguridad e inteligencia artificial justo antes de reunirse con Thiel. ¿Hasta qué punto los centros de datos de IA son infraestructura económica y hasta qué punto son activos estratégicos en una guerra de influencias que Paraguay no controla?
 
-La cuarta: en el modelo de negocio de Crusoe, la energía barata de Itaipú es el insumo fundamental. Pero Itaipú es también la fuente de electricidad de hogares paraguayos que sufren cortes frecuentes, mientras el 22% de la población aún cocina con leña o carbón. Hoy los centros de criptominería en Paraguay reservan alrededor de 943,8 MW, equivalentes a 1,4 turbinas de Itaipú. La UIP advierte que la red podría colapsar en 2029. ¿Cuánto consume un centro de datos de IA cuando realmente funciona a escala? Abilene, el proyecto insignia de Crusoe en Texas, consumirá 1,2 GW solo él. ¿Quién garantiza que el "excedente energético" de Paraguay no se convertirá, dentro de una década, en un déficit que pague la población mientras las ganancias se van al exterior?
+La cuarta: en el modelo de negocio de Crusoe, la energía barata de Itaipú es el insumo fundamental. Pero Itaipú es también la fuente de electricidad de hogares paraguayos que sufren cortes frecuentes, mientras una parte de la población, sobre todo en zonas rurales, todavía cocina con leña o carbón, según el INE. Hoy los centros de [criptominería]() en Paraguay reservan alrededor de 943,8 MW, equivalentes a 1,4 turbinas de Itaipú. La UIP advierte sobre un déficit energético hacia 2029. ¿Cuánto consume un centro de datos de IA cuando realmente funciona a escala? Abilene, el proyecto insignia de Crusoe en Texas, consumirá 1,2 GW solo él. ¿Quién garantiza que el "excedente energético" de Paraguay no se convertirá, dentro de una década, en un déficit que pague la población mientras las ganancias se van al exterior?
 
 Y la quinta, tal vez la más profunda: ¿qué significa que una de las personas más ricas del mundo, que ha declarado públicamente que la democracia y la libertad son incompatibles, que ha financiado movimientos políticos autoritarios, que ha construido un imperio de vigilancia que opera en los márgenes de la legalidad, esté "explorando Paraguay" justo ahora? ¿Es una coincidencia que Thiel llegue cuando Paraguay tiene un presidente con una de las peores calificaciones de corrupción de la región, una ley de datos que no se aplicará hasta 2027, un sistema de contratación pública sin controles, y una necesidad desesperada de inversión extranjera? ¿O es exactamente por eso que está aquí?
 
@@ -2185,6 +2191,9 @@ Mirá el análisis completo del ecosistema de IA en Paraguay en la [guía de int
 <li><strong>BBC Mundo</strong> – <a href="https://www.bbc.com/mundo/articles/ce3g01xljp2o">"Paraguay: el acuerdo militar con Estados Unidos que genera controversia"</a> (Mar 2026)</li>
 <li><strong>Latitude Media</strong> – <a href="https://www.latitudemedia.com/news/senate-democrats-probe-gas-powered-ai-data-centers/">"Senate Democrats probe gas-powered AI data centers"</a> (Mar 2026)</li>
 <li><strong>Heinrich Böll Foundation</strong> – <a href="https://eu.boell.org/en/2025/11/10/ai-wants-our-water">"AI wants our water"</a> (Nov 2025)</li>
+<li><strong>Latinobarómetro</strong> – <a href="https://www.latinobarometro.org/documents/LAT-2024/latinobarometro-2024-resultados-por-pais.pdf">"Latinobarómetro 2024: resultados por país"</a> (2024)</li>
+<li><strong>INE Paraguay</strong> – <a href="https://estadisticasambientales.ine.gov.py/detalle.php?id=112">"Población que utiliza combustibles sólidos para cocinar"</a> (Atlas de Estadísticas Ambientales)</li>
+<li><strong>Chambers and Partners</strong> – <a href="https://practiceguides.chambers.com/practice-guides/corporate-tax-2026/paraguay">"Corporate Tax 2026: Paraguay"</a> (2026)</li>
 </ol>
 
 
@@ -3502,6 +3511,12 @@ En 2018, Paraguay creó el Ministerio de Tecnologías de la Información y Comun
 
 Y sin embargo, para obtener o renovar la cédula física —el documento físico sin el cual no podés registrarte en el sistema digital— un paraguayo sigue yendo al Departamento de Identificaciones. Esa distancia entre lo que el sistema puede hacer y lo que el ciudadano necesita para entrar resume el estado del gobierno digital paraguayo en 2026.
 
+> **En resumen:**
+> - Paraguay reporta más de 480 trámites en línea y 1,5 millones de usuarios con Identidad Electrónica a julio de 2026, aproximadamente el 30% de los mayores de 18 años.
+> - El sistema usa el número de cédula como usuario, una contraseña personal y la validación del Sistema de Intercambio de Información (SII), con respaldo en la Ley 6822/2021 de servicios de confianza.
+> - La cédula digital ya funciona en la app Portal Paraguay, pero para obtener o renovar el documento físico hay que acudir presencialmente al Departamento de Identificaciones.
+> - Estonia tiene el 99% de sus servicios públicos en línea y ahorra el equivalente al 2% de su PIB en tiempo de los ciudadanos; Paraguay tiene la arquitectura y le falta integrar al MITIC con Identificaciones.
+
 ## Lo que Estonia hizo (y cuánto costó)
 
 Estonia no es rica. Cuando empezó su transformación digital en los años 90, acababa de salir de la órbita soviética con una economía destrozada. Su PIB per cápita en 1995 era de aproximadamente 3.000 dólares, en el mismo orden de magnitud que el de Paraguay. La diferencia no fue el dinero: fue una decisión política de blindar el presupuesto de tecnología del ciclo electoral.
@@ -3546,7 +3561,7 @@ El caso de India con Aadhaar —el sistema de identidad digital más grande del 
 
 Paraguay ya no está en la fase de "crear" un gobierno digital. Está en la fase de terminarlo. Tiene 1,5 millones de usuarios que ya pasaron por el proceso de registro —tomarse tres fotos con la cédula, esperar la validación—, lo cual demuestra que la demanda existe y que el sistema funciona. Lo que falta son tres cosas.
 
-La primera es cerrar la brecha entre la Identidad Electrónica y la emisión del documento físico. Hoy son dos sistemas desconectados: uno digital, uno presencial. El día que un paraguayo pueda renovar su cédula enteramente en línea —con su identidad electrónica ya existente— el círculo se cierra. Uruguay lo resolvió en 2015 con la cédula electrónica con chip. Estonia en 2002. Paraguay tiene el SII que valida los datos biométricos y la Ley 6822/2022 que da el marco legal. Lo que falta es la integración entre el MITIC y el Departamento de Identificaciones.
+La primera es cerrar la brecha entre la Identidad Electrónica y la emisión del documento físico. Hoy son dos sistemas desconectados: uno digital, uno presencial. El día que un paraguayo pueda renovar su cédula enteramente en línea —con su identidad electrónica ya existente— el círculo se cierra. Uruguay lo resolvió en 2015 con la cédula electrónica con chip. Estonia en 2002. Paraguay tiene el SII que valida los datos biométricos y la Ley 6822/2021 que da el marco legal. Lo que falta es la integración entre el MITIC y el Departamento de Identificaciones.
 
 La segunda es masificar la digitalización en las instituciones con mayor contacto ciudadano. Los datos del Portal Paraguay muestran que el MEC tiene 64 servicios y solo 2 online. El Registro Civil, 21 servicios y 2 online. La Policía Nacional, 34 servicios y 2 online. El Ministerio de Salud, 53 servicios y 7 online. Son las instituciones que un ciudadano común necesita para vivir —educación, identidad, seguridad, salud— y son las que menos han digitalizado. La DNIT tiene 37 de 47 servicios online. El estándar existe. Lo que falta es aplicarlo donde más importa.
 
@@ -3569,7 +3584,7 @@ Leé el análisis completo sobre sociedad y tecnología en la [guía de intelige
 - [Wikipedia — e-Estonia](https://en.wikipedia.org/wiki/E-Estonia)
 - [Wikipedia — Aadhaar](https://en.wikipedia.org/wiki/Aadhaar)
 - [Transparencia Internacional — Corruption Perceptions Index 2024](https://www.transparency.org/en/cpi/2024)
-- [INE Paraguay — Encuesta Permanente de Hogares](https://www.ine.gov.py/)
+- [INE Paraguay — Encuesta Permanente de Hogares (EPH)](https://www.ine.gov.py/datos/encuestas/eph/)
 
 
 
@@ -5478,6 +5493,13 @@ No es que estas tecnologías sean necesariamente malas. Algunas funcionaban bien
 
 Acá van cinco ejemplos que vale la pena recordar, sobre todo ahora que estamos viendo el mismo patrón con [otra tecnología que, esta vez sí, nos prometen que lo va a cambiar todo]().
 
+> **En resumen:**
+>
+> - Meta apostó el nombre de la empresa al metaverso. Reality Labs acumuló unas pérdidas operativas de USD 77.000 millones entre 2021 y 2025 y recortó más de 1.000 puestos en 2026.
+> - Los NFTs prometieron democratizar el arte y terminaron como un mercado especulativo: un estudio sobre 73.257 colecciones encontró que el 95% tenía valor de mercado cero.
+> - Hyperloop vendió velocidad sin resolver costo ni infraestructura; Google Glass y el Segway mostraron que la aceptación social pesa más que la novedad técnica.
+> - La pregunta que dejaron las cinco promesas no es si la tecnología funciona, sino si resuelve un problema real.
+
 ---
 
 ## 1. El Metaverso de Meta: la apuesta más cara de la historia de la tecnología
@@ -5486,11 +5508,11 @@ En octubre de 2021, Mark Zuckerberg se paró frente a una cámara y anunció que
 
 Cinco años después, Horizon Worlds — la plataforma estrella del metaverso de Meta — llegó a tener tan pocos usuarios activos diarios que casi podrían contarse manualmente. Una investigación independiente estimó que en 2023 tenía apenas 900 usuarios activos por día. Para ponerlo en contexto: 900 de los mil millones que Zuckerberg había prometido.
 
-El desastre financiero fue proporcional al tamaño de la ambición. Reality Labs, la división encargada del metaverso, acumuló pérdidas operativas de más de USD $73.000 millones desde 2021. El último trimestre de 2025 solo reportó una pérdida de $6.020 millones. Para dimensionarlo: hay que gastar un millón de dólares por día durante 200 años para igualar lo que Meta perdió en menos de cinco años.
+El desastre financiero fue proporcional al tamaño de la ambición. Reality Labs, la división encargada del metaverso, acumuló pérdidas operativas de unos USD 77.000 millones entre 2021 y 2025. El último trimestre de 2025 solo reportó una pérdida de $6.020 millones. Para dimensionarlo: hay que gastar un millón de dólares por día durante 200 años para igualar lo que Meta perdió en menos de cinco años.
 
 Pero el dinero no fue lo único que se perdió. El metaverso fracasó por razones más profundas. La gente no quería ponerse un casco para ir a reuniones de trabajo. No quería pasar horas en mundos virtuales vacíos donde no había nada que hacer. No quería una solución que complicaba lo que ya funcionaba bien. Los propios empleados de Meta no usaban el producto. El 91% de los mundos creados por usuarios en Horizon Worlds nunca recibieron más de 50 visitantes. El metaverso no fracasó porque la tecnología no estuviera lista; fracasó porque nadie quería lo que Meta estaba vendiendo.
 
-Para principios de 2026, Meta había despedido a más de 1.500 empleados de Reality Labs, cerrado estudios de videojuegos VR, y anunciado — aunque después lo revertieran — el cierre de Horizon Worlds en VR. Zuckerberg, mientras tanto, había pivotado a la inteligencia artificial, invirtiendo más de $100.000 millones proyectados en infraestructura de IA. El ciclo empezaba de nuevo.
+Para principios de 2026, Meta había despedido a más de 1.000 empleados de Reality Labs, cerrado estudios de videojuegos VR, y anunciado — aunque después lo revertieran — el cierre de Horizon Worlds en VR. Zuckerberg, mientras tanto, había pivotado a la inteligencia artificial, invirtiendo más de $100.000 millones proyectados en infraestructura de IA. El ciclo empezaba de nuevo.
 
 ---
 
@@ -5560,7 +5582,21 @@ En todos los casos, la respuesta fue no.
 
 Cuando aparece la próxima tecnología que promete cambiarlo todo — y en este mismo momento hay una, exactamente con el mismo patrón de hype, inversiones astronómicas y proyecciones imposibles — vale la pena recordar estas cinco. No para volverse cínico, sino para preguntar lo que casi nadie pregunta cuando la burbuja está creciendo: ¿esto resuelve un problema real que alguien tenga? ¿O solo es una tecnología impresionante buscando desesperadamente un propósito?
 
+Esa pregunta es especialmente relevante cuando la promesa se apoya en energía barata: la [demanda eléctrica paraguaya ya crece a dos dígitos](/articulos/2026/07/08/red-electrica-paraguay-ia/) y no toda la capacidad que se anuncia está construida.
+
 Encontrá más análisis sobre tecnología en la [guía completa de inteligencia artificial en Paraguay](/ia-en-paraguay/).
+
+## Fuentes
+
+- [Meta informa los resultados del cuarto trimestre y del año completo 2025](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx) — resultados segmentados de Reality Labs, 28 de enero de 2026.
+- [Reality Labs de Meta registra una pérdida de USD 6.020 millones en el cuarto trimestre](https://www.cnbc.com/2026/01/28/metas-reality-labs-posts-6point02-billion-loss-in-fourth-quarter.html) — pérdida del cuarto trimestre de 2025 y acumulado cercano a USD 80.000 millones.
+- [Meta despide empleados de VR mientras traslada su foco a IA](https://www.cnbc.com/2026/01/13/meta-lays-off-vr-employees-underscoring-zuckerbergs-pivot-to-ai.html) — recorte de más de 1.000 puestos en Reality Labs.
+- [YouTuber encuentra solo 900 usuarios diarios en Horizon Worlds](https://protos.com/youtuber-finds-only-900-daily-users-in-horizon-worlds-metas-36b-metaverse/) — estimación independiente de usuarios diarios en 2023.
+- [La gran mayoría de los NFT no tiene valor, según un nuevo informe](https://www.theguardian.com/technology/2023/sep/22/nfts-worthless-price) — informe sobre 73.257 colecciones, 95% sin valor y 79% sin vender.
+- [Preguntas frecuentes sobre el fin de Glass Enterprise Edition](https://support.google.com/glass-enterprise/customer/answer/13417888?hl=en) — fin de ventas de Glass Enterprise el 15 de marzo de 2023.
+- [Google discontinúa Google Glass Enterprise](https://www.cnbc.com/2023/03/15/google-discontinues-google-glass-enterprise-end-to-early-ar-project.html) — precio original de USD 1.500 y cierre de la línea Enterprise.
+- [Por dentro del final de producción del Segway](https://www.fastcompany.com/90517971/exclusive-segway-the-most-hyped-invention-since-the-macintosh-to-end-production) — unas 140.000 unidades vendidas en toda la vida del producto.
+- [Adiós al Segway original](https://techcrunch.com/2020/06/23/say-so-long-to-the-original-segway/) — cierre de producción en 2020 y contexto de hype inicial.
 
 
 

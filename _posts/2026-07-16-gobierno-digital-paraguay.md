@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay tiene 1.5M de identidades digitales y 480 trámites online"
 seo_title: "1,5M de identidades digitales en Paraguay"
 date: 2026-07-16
-last_modified_at: 2026-08-15
+last_modified_at: 2026-11-29
 categories: articulos
 pilar: 3
 resumen: "Paraguay tiene arquitectura de gobierno digital pero el ciudadano no puede renovar su cédula online."
@@ -16,6 +16,12 @@ En 2000, un país báltico de 1,3 millones de habitantes lanzó su primer servic
 En 2018, Paraguay creó el Ministerio de Tecnologías de la Información y Comunicación. En 2019 firmó un préstamo de 130 millones de dólares con el BID para su Agenda Digital. En 2026 reporta más de 480 trámites en línea, 1,5 millones de ciudadanos con identidad electrónica, una cédula digital en el celular, una nube soberana (NubePY), un sistema de intercambio de información entre instituciones (SII), y un centro de respuesta a incidentes de ciberseguridad (CERT-PY). Paraguay tiene la arquitectura de un gobierno digital moderno, y la está usando.
 
 Y sin embargo, para obtener o renovar la cédula física —el documento físico sin el cual no podés registrarte en el sistema digital— un paraguayo sigue yendo al Departamento de Identificaciones. Esa distancia entre lo que el sistema puede hacer y lo que el ciudadano necesita para entrar resume el estado del gobierno digital paraguayo en 2026.
+
+> **En resumen:**
+> - Paraguay reporta más de 480 trámites en línea y 1,5 millones de usuarios con Identidad Electrónica a julio de 2026, aproximadamente el 30% de los mayores de 18 años.
+> - El sistema usa el número de cédula como usuario, una contraseña personal y la validación del Sistema de Intercambio de Información (SII), con respaldo en la Ley 6822/2021 de servicios de confianza.
+> - La cédula digital ya funciona en la app Portal Paraguay, pero para obtener o renovar el documento físico hay que acudir presencialmente al Departamento de Identificaciones.
+> - Estonia tiene el 99% de sus servicios públicos en línea y ahorra el equivalente al 2% de su PIB en tiempo de los ciudadanos; Paraguay tiene la arquitectura y le falta integrar al MITIC con Identificaciones.
 
 ## Lo que Estonia hizo (y cuánto costó)
 
@@ -61,7 +67,7 @@ El caso de India con Aadhaar —el sistema de identidad digital más grande del 
 
 Paraguay ya no está en la fase de "crear" un gobierno digital. Está en la fase de terminarlo. Tiene 1,5 millones de usuarios que ya pasaron por el proceso de registro —tomarse tres fotos con la cédula, esperar la validación—, lo cual demuestra que la demanda existe y que el sistema funciona. Lo que falta son tres cosas.
 
-La primera es cerrar la brecha entre la Identidad Electrónica y la emisión del documento físico. Hoy son dos sistemas desconectados: uno digital, uno presencial. El día que un paraguayo pueda renovar su cédula enteramente en línea —con su identidad electrónica ya existente— el círculo se cierra. Uruguay lo resolvió en 2015 con la cédula electrónica con chip. Estonia en 2002. Paraguay tiene el SII que valida los datos biométricos y la Ley 6822/2022 que da el marco legal. Lo que falta es la integración entre el MITIC y el Departamento de Identificaciones.
+La primera es cerrar la brecha entre la Identidad Electrónica y la emisión del documento físico. Hoy son dos sistemas desconectados: uno digital, uno presencial. El día que un paraguayo pueda renovar su cédula enteramente en línea —con su identidad electrónica ya existente— el círculo se cierra. Uruguay lo resolvió en 2015 con la cédula electrónica con chip. Estonia en 2002. Paraguay tiene el SII que valida los datos biométricos y la Ley 6822/2021 que da el marco legal. Lo que falta es la integración entre el MITIC y el Departamento de Identificaciones.
 
 La segunda es masificar la digitalización en las instituciones con mayor contacto ciudadano. Los datos del Portal Paraguay muestran que el MEC tiene 64 servicios y solo 2 online. El Registro Civil, 21 servicios y 2 online. La Policía Nacional, 34 servicios y 2 online. El Ministerio de Salud, 53 servicios y 7 online. Son las instituciones que un ciudadano común necesita para vivir —educación, identidad, seguridad, salud— y son las que menos han digitalizado. La DNIT tiene 37 de 47 servicios online. El estándar existe. Lo que falta es aplicarlo donde más importa.
 
@@ -84,7 +90,7 @@ Leé el análisis completo sobre sociedad y tecnología en la [guía de intelige
 - [Wikipedia — e-Estonia](https://en.wikipedia.org/wiki/E-Estonia)
 - [Wikipedia — Aadhaar](https://en.wikipedia.org/wiki/Aadhaar)
 - [Transparencia Internacional — Corruption Perceptions Index 2024](https://www.transparency.org/en/cpi/2024)
-- [INE Paraguay — Encuesta Permanente de Hogares](https://www.ine.gov.py/)
+- [INE Paraguay — Encuesta Permanente de Hogares (EPH)](https://www.ine.gov.py/datos/encuestas/eph/)
 
 <script type="application/ld+json">
 {

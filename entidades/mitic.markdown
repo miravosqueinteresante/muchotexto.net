@@ -4,7 +4,7 @@ title: "MITIC | Observatorio de IA en Paraguay"
 description: >
   Perfil de MITIC en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Ministerio de Tecnologías de la Información y Comunicación.
 permalink: /entidades/mitic/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 entity_id: mitic
 entity_name: MITIC
 entity_name_full: Ministerio de Tecnologías de la Información y Comunicación
@@ -23,7 +23,7 @@ related_articles:
     url: /articulos/2026/07/16/gobierno-digital-paraguay/
     context: "En 2018, Paraguay creó el Ministerio de Tecnologías de la Información y Comunicación. En 2019 firmó un préstamo de 130 millones de dólares con el BID para su Agenda Digital. En 2026 reporta más de 480 trámites en línea, 1,5 millones de ciudadanos..."
 entity_laws:
-  - "Ley 6822/2022 — servicios de confianza electrónica"
+  - "Ley 6822/2021 — servicios de confianza electrónica"
   - "Ley 7593/2025 — protección de datos personales"
 obs_cronologia:
   - label: "2018"

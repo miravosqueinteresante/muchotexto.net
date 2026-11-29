@@ -322,6 +322,14 @@ Fuentes: Wikipedia (Electricity sector in Paraguay), Banco Mundial CCKP, Global 
 - **Demanda eléctrica**: crecimiento a dos dígitos (ANDE: +5,7% 2022, +12,4% 2023, +18,5% 2024, +12,5% 2025, +16% acumulado a octubre 2026; +17,9% fue a agosto). El mínimo anual reciente es 12,5% (2025), no 12%. NO usar 5-8% como ritmo actual ni presentar el parcial de un trimestre como cierre anual.
 
 ### Fuentes primarias paraguayas — verificación obligatoria
+
+### Ley 6822 — servicios de confianza (verificado 29-nov-2026)
+Fuentes: Digesto Legislativo, MEF, SILPY, BACN y La Nación (4-ene-2022).
+
+- El número oficial es **Ley 6822/2021**: sanción 01-dic-2021, promulgación 30-dic-2021 y publicación en la Gaceta Oficial Nº 2 el 04-ene-2022. El Digesto Legislativo fija "Número de Norma: 6822/2021" y el MEF rotula la ficha "Ley N° 6822/2021 de los servicios de confianza para las transacciones electrónicas". BACN no incluye el año en el título.
+- **NO usar `6822/2022`**: esa denominación aparece en prensa como "proyecto de Ley N° 6.822/2022", objeto del veto parcial, no como la norma promulgada. Corregido en `_data/leyes.yml`, `_data/entities.yml`, `_data/cronologia-seed.yml` y el artículo de gobierno digital.
+- En la cronología, el hecho ubicado en 2022 es la **publicación** en Gaceta; la promulgación ocurrió en 2021. No decir "Paraguay promulga la ley en 2022".
+
 ### Demografía y economía (datos verificados ago 2026)
 Fuentes: INE Paraguay, Banco Mundial, BCP, ABC Color.
 
