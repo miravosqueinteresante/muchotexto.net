@@ -35,12 +35,12 @@ def make_pulsos(tmp: str) -> None:
         os.utime(Path(tmp, name), (1700000000, 1700000000))
 
 
-def run_main(tmp: str, call_gemini, save_editorial_post):
+def run_main(tmp: str, call_gemini, save_editorial_post, now: datetime = HOY):
     """Ejecuta main() sin red y sin escribir fuera del directorio temporal."""
     with (
         patch.object(ed, "POSTS_DIR", tmp),
         patch.object(ed, "GEMINI_API_KEY", "fake-key"),
-        patch.object(ed, "now_py", return_value=HOY),
+        patch.object(ed, "now_py", return_value=now),
         patch.object(ed, "call_gemini", side_effect=call_gemini),
         patch.object(ed, "save_editorial_post", side_effect=save_editorial_post),
     ):
@@ -66,7 +66,10 @@ class EditorialDiarioTests(unittest.TestCase):
 
         self.assertIn("PULSO_2026-11-28", seen.get("content", ""))
 
-    def test_fecha_del_post_es_la_publicacion_no_la_del_pulso(self):
+    def test_fecha_del_post_es_la_del_pulso_incluso_si_el_cron_se_atrasa(self):
+        """El cron del 29 (00:00 UTC = 21:00 PYT del 28) se ejecuta ~6h tarde:
+        ya es 30 local. La Editorial del 29 no debe saltarse ni fecharse 30.
+        """
         seen = {}
 
         def fake_save(title, body, date=None):
@@ -75,10 +78,16 @@ class EditorialDiarioTests(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp:
             make_pulsos(tmp)
+            Path(tmp, "2026-11-29-energia-pulso-tech-paraguay.md").write_text(
+                '---\ntitle: "Pulso de prueba"\n---\n\nPULSO_2026-11-29.\n',
+                encoding="utf-8",
+            )
+            atrasado = datetime(2026, 11, 30, 3, 0, tzinfo=ed.PARAGUAY_TZ)
             run_main(
                 tmp,
                 lambda *a, **k: "# Titular de prueba\n\nCuerpo.",
                 fake_save,
+                now=atrasado,
             )
 
         self.assertEqual(seen.get("date"), "2026-11-29")
@@ -86,7 +95,8 @@ class EditorialDiarioTests(unittest.TestCase):
     def test_no_llama_a_la_api_si_ya_existe_editorial_del_dia(self):
         with tempfile.TemporaryDirectory() as tmp:
             make_pulsos(tmp)
-            Path(tmp, "2026-11-29-editorial-preexistente-editorial.md").write_text(
+            # La Editorial de hoy analiza el Pulso del 28: si ya existe, no se regenera.
+            Path(tmp, "2026-11-28-editorial-preexistente-editorial.md").write_text(
                 "CONTENIDO PREEXISTENTE", encoding="utf-8"
             )
 

@@ -2,7 +2,7 @@ name: 🇵🇾 Pulso Diario Paraguay
 
 on:
   schedule:
-    - cron: "0 12 * * *"  # 12:00 UTC = 08:00 PYT (invierno)
+    - cron: "0 12 * * *"  # 12:00 UTC = 09:00 PYT (Paraguay no usa horario de verano)
   workflow_dispatch:
 
 permissions:

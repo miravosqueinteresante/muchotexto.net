@@ -418,19 +418,17 @@ def main():
     log.info("Fecha: %s", now_py().strftime("%Y-%m-%d %H:%M"))
     log.info("=" * 50)
 
-    # La fecha del post es la de PUBLICACIÓN, no la del Pulso leído. Mezclarlas
-    # backdateaba la Editorial y hacía que re-runs sobrescribieran el mismo
-    # archivo en lugar de generar uno nuevo cada día.
-    pub_date = date_str()
-
-    if editorial_ya_generada(pub_date):
-        log.info("Ya existe la Editorial del %s; no se regenera.", pub_date)
-        return
+    # GitHub Actions puede atrasar el cron varias horas y cruzar la medianoche
+    # local: el cron del día D (00:00 UTC = 21:00 PYT del día anterior) puede
+    # ejecutarse ya en D+1. Por eso la Editorial se fecha con la fecha del
+    # PULSO que analiza, no con la hora en que corrió el job. `exec_date` se
+    # usa solo para medir la antigüedad del Pulso.
+    exec_date = date_str()
 
     pulsos = index_pulsos()
-    log.info("Paso 1/3: Leyendo Pulso Paraguay para la Editorial del %s...", pub_date)
+    log.info("Paso 1/3: Leyendo Pulso Paraguay para la Editorial...")
 
-    pulso_date = pub_date if pub_date in pulsos else None
+    pulso_date = exec_date if exec_date in pulsos else None
     if pulso_date:
         pulso, pulso_title = read_pulso_post(pulso_date, pulsos)
         log.info("Usando el Pulso del día: %s", pulso_date)
@@ -442,7 +440,7 @@ def main():
         pulso_date = candidatos[0] if candidatos else None
         if pulso_date:
             edad = (
-                datetime.strptime(pub_date, "%Y-%m-%d")
+                datetime.strptime(exec_date, "%Y-%m-%d")
                 - datetime.strptime(pulso_date, "%Y-%m-%d")
             ).days
             if edad > MAX_PULSO_AGE_DAYS:
@@ -464,6 +462,12 @@ def main():
         log.error("No se encontró ningún Pulso Paraguay válido. Abortando.")
         sys.exit(1)
 
+    # Idempotencia por fecha del contenido: evita llamar a la API y sobrescribir
+    # si el job se re-ejecuta con el mismo Pulso.
+    if editorial_ya_generada(pulso_date):
+        log.info("Ya existe la Editorial del %s; no se regenera.", pulso_date)
+        return
+
     log.info("Paso 2/3: Generando Editorial con %s...", GEMINI_MODEL)
     result = call_gemini(pulso, pulso_title)
     if not result:
@@ -478,7 +482,7 @@ def main():
         log.error("Editorial publicada con %d alertas criticas — requiere revision humana.", vresult["critical"])
 
     log.info("Paso 3/3: Guardando post de Jekyll...")
-    filepath = save_editorial_post(title, body, pub_date)
+    filepath = save_editorial_post(title, body, pulso_date)
 
     log.info("¡Listo! Editorial generada: %s", filepath)
 
