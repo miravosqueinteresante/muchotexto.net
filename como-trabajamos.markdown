@@ -3,7 +3,7 @@ layout: page
 title: Cómo trabajamos
 permalink: /como-trabajamos/
 description: "Metodología editorial de muchotexto.net: cómo seleccionamos fuentes, verificamos datos, usamos inteligencia artificial y corregimos errores."
-last_modified_at: 2026-11-25
+last_modified_at: 2026-11-29
 ---
 
 **muchotexto.net** es el observatorio de inteligencia artificial en Paraguay. Utiliza inteligencia artificial como asistente en el proceso de producción de contenido. Esta página explica con transparencia cómo funciona ese proceso.
@@ -16,6 +16,12 @@ Nuestro sistema recolecta diariamente el contenido de **{{ site.data.fuentes | s
 
 La cobertura da prioridad a las noticias tech de Paraguay o con vínculo directo con el país; cuando hay menos de tres locales, se completa con noticias de IA, semiconductores, data centers y regulación digital globales relevantes para el sector. El mensaje "sin novedades" solo se usa en días sin ninguna noticia tech real, local o internacional; ante la duda, se genera el Pulso. Diario HOY fue retirado de las fuentes en agosto de 2026 porque su RSS permanecía estancado desde diciembre de 2023.
 
+### Cómo se publican el Pulso y la Editorial
+
+El Pulso Tech Paraguay se genera cada día a las 09:00, hora de Paraguay (UTC−3), a partir de los titulares RSS disponibles. GitHub Actions puede atrasar esa ejecución varias horas. La Editorial Diaria se programa para las 21:00 del mismo día y analiza el Pulso ya publicado: elige el más reciente por la **fecha de su archivo**, no por la hora en que los archivos llegaron al checkout. Si el Pulso del día no está disponible, usa el más reciente siempre que tenga hasta 2 días de antigüedad; si es más viejo, el workflow falla en lugar de publicar datos desactualizados.
+
+La Editorial se fecha con el Pulso que analiza, no con la hora en que corrió el trabajo. Si el cron se atrasa y cruza la medianoche local, el post sigue correspondiendo al día del contenido. Una Editorial ya generada para esa fecha no se regenera ni se sobrescribe.
+
 ## Qué hace la inteligencia artificial
 
 La IA asiste en tres tareas específicas:
@@ -24,7 +30,7 @@ La IA asiste en tres tareas específicas:
 - **Síntesis estructurada**: organiza la información en categorías temáticas (infraestructura digital, energía y data centers, inteligencia artificial, regulación tech, innovación y startups, ciencia aplicada), estima la relevancia de cada tema y redacta resúmenes basados exclusivamente en el contenido de las fuentes.
 - **Análisis editorial**: a partir del Pulso Tech, genera un artículo de opinión que busca patrones, conexiones y preguntas relevantes sobre la infraestructura digital y la inteligencia artificial en Paraguay.
 
-Para el Pulso Tech Paraguay y la Editorial Diaria usamos **Gemini 3.1 Flash Lite** (Google Gemini API, tier gratuito). Para los artículos de fondo, usamos **DeepSeek** como modelo principal de investigación y redacción asistida. Cada modelo se asigna según la tarea: razonamiento profundo para la investigación, eficiencia para el contenido automatizado diario. Cada interacción con la IA está gobernada por un _system prompt_ que establece reglas estrictas: no inventar hechos ni nombres, filtrar exclusivamente contenido tech/IA/energía, usar español paraguayo profesional sin jerga coloquial y mantener una perspectiva analítica pero no partidista. La tabla completa de modelos está al final de esta página.
+Para el Pulso Tech Paraguay y la Editorial Diaria usamos **Gemini 3.1 Flash Lite** como modelo primario (Google Gemini API, tier gratuito), con **Gemini 3.5 Flash Lite** y **Gemini 2.5 Flash Lite** como fallbacks automáticos ante sobrecarga (HTTP 429/503). Para los artículos de fondo, usamos **DeepSeek** como modelo principal de investigación y redacción asistida. Cada modelo se asigna según la tarea: razonamiento profundo para la investigación, eficiencia para el contenido automatizado diario. Cada interacción con la IA está gobernada por un _system prompt_ que establece reglas estrictas: no inventar hechos ni nombres, filtrar exclusivamente contenido tech/IA/energía, usar español paraguayo profesional sin jerga coloquial y mantener una perspectiva analítica pero no partidista. La tabla completa de modelos está al final de esta página.
 
 La IA **no define la línea editorial** ni elige los temas de fondo. En Pulso y Editorial procesa fuentes y genera el texto; el editor humano los revisa después de la publicación automática y corrige o retira lo que haga falta.
 
@@ -128,7 +134,7 @@ Los modelos de lenguaje utilizados en las distintas etapas del proyecto son:
 | Modelo | Uso principal |
 |---|---|
 | **DeepSeek** | Investigación con agentes, razonamiento analítico y redacción asistida de artículos de fondo |
-| **Gemini 3.1 Flash Lite** | Generación automatizada de Pulso Tech Paraguay y Editorial Diaria (vía Google Gemini API, tier gratuito) |
+| **Gemini 3.1 Flash Lite** | Generación automatizada de Pulso Tech Paraguay y Editorial Diaria (primario; fallbacks: Gemini 3.5 Flash Lite y Gemini 2.5 Flash Lite ante sobrecarga) |
 {: aria-label="Modelos de lenguaje usados por etapa del proyecto"}
 
 La combinación de múltiples modelos permite aprovechar las fortalezas de cada uno: razonamiento profundo para la investigación, eficiencia para el contenido automatizado diario, y capacidad de desarrollo para el mantenimiento técnico del sitio.
