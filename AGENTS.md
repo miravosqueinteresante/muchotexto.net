@@ -223,6 +223,7 @@ La página pilar usa el conteo dinámico de `con_pilar`; por eso puede diferir d
 
 ## Sistema visual y accesibilidad (25-nov-2026)
 
+- **Navegación (29-nov-2026):** el menú principal se define en `_data/navigation.yml` con 6 entradas (Inicio, Observatorio IA, Entidades, Acerca de, Cómo trabajamos, Contacto) más el icono de búsqueda de `_includes/header.html`. `/glosario/` **no se reincorpora al menú**: queda en el pie (`_includes/footer.html`), la home, la pilar, `llms.txt` y las fichas de entidad. `Cómo trabajamos` no se duplica en el pie. Cambio verificado en `ffe91d4`.
 - **Paleta:** cobre `#C08A4E` para links, foco y estados activos; oliva `#A3B18A` para datos verificados/positivos; pizarra `#7A9CB5` para metadata y tags, con `--meta-text: #A8C0D4` cuando el fondo está tintado. Neutros para superficies, texto y bordes. **No usar cian** ni nuevos acentos decorativos.
 - **Tipografía y motion:** `text-wrap: balance` en títulos, `text-wrap: pretty` en cuerpo; sin pulsos/loops decorativos; `prefers-reduced-motion` global; `:focus-visible` en cobre.
 - **Hairline Hub:** `assets/js/hairline-hub.js` es un bundle local MIT de `@lucasmarkes/hairline` (solo Hub), cargado únicamente en el home, con `aspect-ratio: 5/4`, 300 px desktop / 220 px móvil. No cargar el paquete completo ni usar CDN.
