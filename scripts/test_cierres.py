@@ -3,6 +3,7 @@
 
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -60,6 +61,85 @@ class TestCierres(unittest.TestCase):
         path = REPO / "_posts" / "2026-05-18-tokenizacion-del-agro-paraguay.md"
         resolved = Path(vp._research_dir_for(str(path), "tokenizacion-del-agro-paraguay"))
         self.assertEqual(resolved.name, "research_tokenizacion_agro")
+
+
+def make_repo(root):
+    repo = Path(root)
+    posts = repo / "_posts"
+    posts.mkdir(parents=True, exist_ok=True)
+    (posts / "2026-01-01-ejemplo.md").write_text(
+        "---\ncategories: articulos\npilar: 1\n---\nbody", encoding="utf-8"
+    )
+    directory = repo / "research_ejemplo"
+    directory.mkdir()
+    for name in ("research_plan.md", "gap_report.md", "spotcheck.md"):
+        (directory / name).write_text("contenido suficiente\n", encoding="utf-8")
+    (directory / "findings_ejemplo.md").write_text("x" * 600, encoding="utf-8")
+    return repo
+
+
+def _build_manifest(repo):
+    try:
+        from build_cierres import build_manifest
+    except ImportError as exc:
+        raise AssertionError("falta build_manifest en build_cierres.py") from exc
+    return build_manifest(repo)
+
+
+def _manifest_diff(data, entries):
+    try:
+        from build_cierres import manifest_diff
+    except ImportError as exc:
+        raise AssertionError("falta manifest_diff en build_cierres.py") from exc
+    return manifest_diff(data, entries)
+
+
+class TestBuildManifest(unittest.TestCase):
+    def test_clasifica_completo_con_artefactos(self):
+        with tempfile.TemporaryDirectory() as td:
+            repo = make_repo(td)
+            entry = next(e for e in _build_manifest(repo) if e["slug"].endswith("ejemplo"))
+            self.assertEqual(entry["estado"], "completo")
+            self.assertEqual(entry["faltantes"], [])
+            self.assertEqual(entry["research_dir"], "research_ejemplo")
+
+    def test_manifest_diff_detecta_estado_desactualizado(self):
+        with tempfile.TemporaryDirectory() as td:
+            entry = _build_manifest(make_repo(td))[0]
+        stale = {"cierres": [dict(entry, estado="parcial")]}
+        diff = _manifest_diff(stale, [entry])
+        self.assertTrue(any(entry["slug"] in msg and "estado" in msg for msg in diff))
+
+    def test_manifest_diff_ignora_last_modified_at(self):
+        with tempfile.TemporaryDirectory() as td:
+            entry = _build_manifest(make_repo(td))[0]
+        other = {"cierres": [dict(entry, last_modified_at="2000-01-01")]}
+        self.assertEqual(_manifest_diff(other, [entry]), [])
+
+    def test_no_incluye_non_analysis(self):
+        with tempfile.TemporaryDirectory() as td:
+            repo = make_repo(td)
+            (repo / "_posts" / "2026-06-10-que-es-realmente-el-futbol.md").write_text(
+                "---\ncategories: articulos\npilar: 5\n---\nbody", encoding="utf-8"
+            )
+            slugs = {e["slug"] for e in _build_manifest(repo)}
+        self.assertNotIn("2026-06-10-que-es-realmente-el-futbol", slugs)
+
+    def test_resuelve_alias_en_repo_temporal(self):
+        with tempfile.TemporaryDirectory() as td:
+            repo = make_repo(td)
+            (repo / "_posts" / "2026-01-01-ejemplo.md").rename(
+                repo / "_posts" / "2026-01-01-startups-ia-paraguay.md"
+            )
+            alias_dir = repo / "research_startups_ia"
+            alias_dir.mkdir()
+            for name in ("research_plan.md", "gap_report.md", "spotcheck.md", "findings_1.md"):
+                (alias_dir / name).write_text("contenido suficiente\n", encoding="utf-8")
+            entry = next(
+                e for e in _build_manifest(repo) if e["slug"].endswith("startups-ia-paraguay")
+            )
+        self.assertEqual(entry["research_dir"], "research_startups_ia")
+        self.assertEqual(entry["estado"], "completo")
 
 
 if __name__ == "__main__":

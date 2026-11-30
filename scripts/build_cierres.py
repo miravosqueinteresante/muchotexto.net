@@ -9,6 +9,7 @@ No inventa artefactos: clasifica lo que existe en el entorno local.
 Uso: python scripts/build_cierres.py
 """
 
+import argparse
 import os
 import re
 from pathlib import Path
@@ -84,8 +85,8 @@ def post_data(path):
         return {}
 
 
-def analysis_posts():
-    for path in sorted(POSTS.glob("*.md")):
+def analysis_posts(repo: Path = REPO):
+    for path in sorted((repo / "_posts").glob("*.md")):
         data = post_data(path)
         categories = data.get("categories") or []
         if isinstance(categories, str):
@@ -107,15 +108,15 @@ def missing_artifacts(directory):
     return missing
 
 
-def classify(path, data):
+def classify(path: Path, data: dict, repo: Path = REPO) -> dict:
     topic = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", path.stem)
-    exact = REPO / ("research_" + topic)
+    exact = repo / ("research_" + topic)
     aliased = ALIASES.get(topic)
     candidates = []
     if exact.is_dir():
         candidates.append(exact)
-    if aliased and (REPO / aliased).is_dir() and (REPO / aliased) not in candidates:
-        candidates.append(REPO / aliased)
+    if aliased and (repo / aliased).is_dir() and (repo / aliased) not in candidates:
+        candidates.append(repo / aliased)
     directory = min(candidates, key=lambda d: (len(missing_artifacts(d)), 0 if d == exact else 1)) if candidates else None
 
     missing = missing_artifacts(directory) if directory else list(REQUIRED) + ["findings_*.md"]
@@ -132,7 +133,7 @@ def classify(path, data):
 
     return {
         "slug": path.stem,
-        "research_dir": str(directory.relative_to(REPO)).replace("\\", "/") if directory else None,
+        "research_dir": str(directory.relative_to(repo)).replace("\\", "/") if directory else None,
         "estado": status,
         "faltantes": missing if status != "completo" else [],
         "motivo": motivo,
@@ -140,10 +141,50 @@ def classify(path, data):
     }
 
 
-def main():
-    entries = []
-    for path, data in analysis_posts():
-        entries.append(classify(path, data))
+def build_manifest(repo: Path = REPO) -> list[dict]:
+    return [classify(path, data, repo) for path, data in analysis_posts(repo)]
+
+
+def manifest_diff(manifest_data: dict, entries: list[dict]) -> list[str]:
+    """Devuelve diferencias legibles entre el manifiesto y los artefactos locales."""
+    current = {entry["slug"]: entry for entry in (manifest_data or {}).get("cierres", [])}
+    expected = {entry["slug"]: entry for entry in entries}
+    diffs = []
+    for slug in sorted(set(current) - set(expected)):
+        diffs.append(f"{slug}: entrada sobrante en el manifiesto")
+    for slug in sorted(set(expected) - set(current)):
+        diffs.append(f"{slug}: entrada faltante en el manifiesto")
+    for slug in sorted(set(current) & set(expected)):
+        for field in ("estado", "research_dir", "faltantes", "motivo"):
+            a = current[slug].get(field)
+            b = expected[slug].get(field)
+            if field in ("research_dir", "motivo"):
+                a, b = a or "", b or ""
+            if a != b:
+                diffs.append(f"{slug}: {field} desactualizado ({a!r} -> {b!r})")
+    return diffs
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="no escribe; falla si el manifiesto no coincide con los artefactos locales",
+    )
+    args = parser.parse_args(argv)
+
+    entries = build_manifest()
+    if args.check:
+        data = yaml.safe_load(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+        diffs = manifest_diff(data, entries)
+        if diffs:
+            for msg in diffs:
+                print(msg)
+            return 1
+        print(f"manifiesto sincronizado: {len(entries)} cierres")
+        return 0
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     header = (
         "# Manifiesto de cierre long-form. Generado por scripts/build_cierres.py.\n"
@@ -155,7 +196,8 @@ def main():
     for entry in entries:
         counts[entry["estado"]] = counts.get(entry["estado"], 0) + 1
     print(f"cierres: {len(entries)} | {counts}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
