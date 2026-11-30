@@ -141,6 +141,41 @@ class TestBuildManifest(unittest.TestCase):
         self.assertEqual(entry["research_dir"], "research_startups_ia")
         self.assertEqual(entry["estado"], "completo")
 
+    @unittest.skipUnless(any(REPO.glob("research_*")), "artefactos locales no disponibles en CI")
+    def test_manifiesto_actual_coincide_con_artefactos(self):
+        data = yaml.safe_load(MANIFEST.read_text(encoding="utf-8"))
+        self.assertEqual(_manifest_diff(data, _build_manifest(REPO)), [])
+
+    @unittest.skipUnless(any(REPO.glob("research_*")), "artefactos locales no disponibles en CI")
+    def test_cinco_tecnologias_conserva_cierre_parcial_curado(self):
+        entry = next(
+            e for e in _build_manifest(REPO)
+            if e["slug"] == "2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo"
+        )
+        self.assertEqual(entry["research_dir"], "research_cinco_tech")
+        self.assertEqual(entry["estado"], "parcial")
+        self.assertEqual(entry["faltantes"], [])
+        self.assertIn("Hyperloop", entry["motivo"])
+
+    @unittest.skipUnless(any(REPO.glob("research_*")), "artefactos locales no disponibles en CI")
+    def test_gobierno_digital_conserva_motivo_curado(self):
+        entry = next(
+            e for e in _build_manifest(REPO)
+            if e["slug"] == "2026-07-16-gobierno-digital-paraguay"
+        )
+        self.assertEqual(entry["estado"], "completo")
+        self.assertIn("Ley 6822", entry["motivo"])
+
+    @unittest.skipUnless(any(REPO.glob("research_*")), "artefactos locales no disponibles en CI")
+    def test_resuelve_alias_peter_thiel(self):
+        entry = next(
+            e for e in _build_manifest(REPO)
+            if e["slug"] == "2026-05-16-peter-thiel-paraguay-experimento"
+        )
+        self.assertEqual(entry["research_dir"], "research_peter_thiel")
+        self.assertEqual(entry["estado"], "completo")
+        self.assertEqual(entry["faltantes"], [])
+
 
 if __name__ == "__main__":
     unittest.main()

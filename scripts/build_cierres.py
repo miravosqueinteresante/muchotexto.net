@@ -27,6 +27,8 @@ NON_ANALYSIS = {
 # Alias históricos: el artículo usa un slug distinto al directorio de research.
 ALIASES = {
     "tokenizacion-del-agro-paraguay": "research_tokenizacion_agro",
+    "cinco-tecnologias-que-prometieron-cambiar-todo": "research_cinco_tech",
+    "peter-thiel-paraguay-experimento": "research_peter_thiel",
     "magnifica-humanitas-enciclica-ia": "research_magnifica_humanitas",
     "laboratorio-americano-ia-futbol-mundial-2026": "research_futbol",
     "yguazu-digital-paraguay-hub-ia-mas-grande-del-mundo": "research_yguazu_digital",
@@ -53,7 +55,6 @@ ALIASES = {
     "energia-nuclear-paraguay-eeuu": "research_nuclear",
     "paraguay-investor-pass-residencia-inversores": "research_investor_pass",
     "cervepar-ia-algoritmo-vende-humano-decide": "research_cervepar",
-    "cinco-tecnologias-que-prometieron-cambiar-todo": "research_5tecnologias",
     "apertura-sector-electrico-privado-paraguay": "research_apertura_electrica",
     "ia-cuesta-mas-que-humanos-burbuja": "research_ai_bubble",
     "de-la-soja-al-silicio-matriz-exportadora-paraguay": "research_soja_silicio",
@@ -72,6 +73,22 @@ ALIASES = {
 }
 
 REQUIRED = ("research_plan.md", "gap_report.md", "spotcheck.md")
+
+# Juicio editorial que no se deduce de la presencia de archivos: se cura aquí
+# para que la regeneración no lo pierda ni lo convierta en un falso "completo".
+CURATED_MOTIVOS = {
+    "2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo": (
+        "Auditoria parcial: 3 claims de Meta verificados (2 PARTIALLY TRUE). "
+        "Resto de claims (NFTs, Hyperloop, Google Glass, Segway) pendiente de verificacion completa."
+    ),
+    "2026-07-16-gobierno-digital-paraguay": (
+        "Cierre resumido para corrección del identificador de la Ley 6822 contra "
+        "Digesto Legislativo, MEF y SILPY; alcance limitado a ese dato."
+    ),
+}
+CURATED_PARTIAL = {
+    "2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo",
+}
 
 
 def post_data(path):
@@ -120,15 +137,19 @@ def classify(path: Path, data: dict, repo: Path = REPO) -> dict:
     directory = min(candidates, key=lambda d: (len(missing_artifacts(d)), 0 if d == exact else 1)) if candidates else None
 
     missing = missing_artifacts(directory) if directory else list(REQUIRED) + ["findings_*.md"]
+    curated = CURATED_MOTIVOS.get(path.stem)
     if directory and not missing:
-        status = "completo"
-        motivo = None
+        status = "parcial" if path.stem in CURATED_PARTIAL else "completo"
+        motivo = curated or (
+            "Cierre parcial declarado por el editor; pendiente fuera del expediente local."
+            if status == "parcial" else None
+        )
     elif directory and directory.is_dir() and any(directory.iterdir()):
         status = "parcial"
-        motivo = "Carpeta identificable con artefactos incompletos; backfill pendiente."
+        motivo = curated or "Carpeta identificable con artefactos incompletos; backfill pendiente."
     else:
         status = "legacy"
-        motivo = "Sin carpeta de investigación identificable o carpeta vacía; exige cierre resumido antes de una nueva edición."
+        motivo = curated or "Sin carpeta de investigación identificable o carpeta vacía; exige cierre resumido antes de una nueva edición."
         directory = None
 
     return {

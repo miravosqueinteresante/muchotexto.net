@@ -12,15 +12,16 @@ cierres:
 - slug: 2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo
   research_dir: research_cinco_tech
   estado: parcial
-  faltantes: [gap_report.md, spotcheck.md, findings_*.md]
-  motivo: 'Auditoria parcial: 3 claims de Meta verificados (2 PARTIALLY TRUE). Resto de claims (NFTs, Hyperloop, Google Glass, Segway) pendiente de verificacion completa.'
-  last_modified_at: 2026-08-15
+  faltantes: []
+  motivo: 'Auditoria parcial: 3 claims de Meta verificados (2 PARTIALLY TRUE). Resto
+    de claims (NFTs, Hyperloop, Google Glass, Segway) pendiente de verificacion completa.'
+  last_modified_at: 2026-11-28
 - slug: 2026-05-16-peter-thiel-paraguay-experimento
   research_dir: research_peter_thiel
   estado: completo
   faltantes: []
   motivo: null
-  last_modified_at: 2026-11-28
+  last_modified_at: 2026-08-15
 - slug: 2026-05-18-tokenizacion-del-agro-paraguay
   research_dir: research_tokenizacion_agro
   estado: completo
@@ -51,12 +52,9 @@ cierres:
   last_modified_at: 2026-08-23
 - slug: 2026-06-23-laboratorio-americano-ia-futbol-mundial-2026
   research_dir: research_futbol
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  - findings_*.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
+  estado: completo
+  faltantes: []
+  motivo: null
   last_modified_at: 2026-08-15
 - slug: 2026-06-23-yguazu-digital-paraguay-hub-ia-mas-grande-del-mundo
   research_dir: research_yguazu_digital
@@ -132,12 +130,9 @@ cierres:
   last_modified_at: 2026-08-15
 - slug: 2026-07-14-semiconductores-taiwan-paraguay
   research_dir: research_semiconductor
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  - findings_*.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
+  estado: completo
+  faltantes: []
+  motivo: null
   last_modified_at: 2026-08-15
 - slug: 2026-07-14-startups-ia-paraguay
   research_dir: research_startups_ia
@@ -149,12 +144,9 @@ cierres:
   last_modified_at: 2026-08-15
 - slug: 2026-07-15-starlink-paraguay-conectividad
   research_dir: research_starlink
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  - findings_*.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
+  estado: completo
+  faltantes: []
+  motivo: null
   last_modified_at: 2026-08-15
 - slug: 2026-07-16-gobierno-digital-paraguay
   research_dir: research_gov_digital
@@ -188,19 +180,15 @@ cierres:
   last_modified_at: 2026-11-23
 - slug: 2026-07-17-ciberseguridad-paraguay
   research_dir: research_paraguay_cyber
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
+  estado: completo
+  faltantes: []
+  motivo: null
   last_modified_at: 2026-08-15
 - slug: 2026-07-17-ia-corrupcion-paraguay
   research_dir: research_ai_corruption
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
+  estado: completo
+  faltantes: []
+  motivo: null
   last_modified_at: 2026-08-15
 - slug: 2026-07-17-itaipu-2027-energia-paraguay
   research_dir: research_itaipu-2027-energia-paraguay
@@ -243,11 +231,9 @@ cierres:
   last_modified_at: 2026-11-23
 - slug: 2026-07-29-guarani-ia
   research_dir: research_guarani
-  estado: parcial
-  faltantes:
-  - research_plan.md
-  - spotcheck.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
+  estado: completo
+  faltantes: []
+  motivo: null
   last_modified_at: 2026-08-15
 - slug: 2026-07-31-silicon-valley-cono-sur-paraguay
   research_dir: research_silicon_valley
@@ -257,13 +243,9 @@ cierres:
   last_modified_at: 2026-09-23
 - slug: 2026-08-01-modelo-itaipu-gobernanza-ia
   research_dir: research_itaipu
-  estado: parcial
-  faltantes:
-  - research_plan.md
-  - gap_report.md
-  - spotcheck.md
-  - findings_*.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
+  estado: completo
+  faltantes: []
+  motivo: null
   last_modified_at: 2026-08-15
 - slug: 2026-08-03-energia-renovable-cambio-climatico-paraguay
   research_dir: research_energia_renovable
