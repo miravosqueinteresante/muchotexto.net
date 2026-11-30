@@ -66,7 +66,7 @@ Ahora el **Banco Central del Paraguay (BCP)** quiere que ese mismo gesto sirva p
 
 ## Qué es el QR Hub y por qué no es otro QR
 
-Un código QR es una puerta. Hoy, la mayoría de los QR de una caja paraguaya están asociados a una **tarjeta**: el código inicia un pago que procesa **Bancard**, la procesadora de tarjetas, bajo el estándar **PY-QR** que el BCP aprobó en 2024. Esa red conecta más de **75 aplicaciones locales** de bancos, financieras, cooperativas y billeteras, y permite cobrar desde un solo código, en la mayoría de los casos con tarjeta.
+Un código QR es una puerta. Hoy, la mayoría de los QR de una caja paraguaya están asociados a una **tarjeta**: el código inicia un pago que procesa **Bancard**, [el procesador dominante del ecosistema fintech paraguayo]({% post_url 2026-07-10-fintech-paraguay-ecosistema %}), bajo el estándar **PY-QR** que el BCP aprobó en 2024. Esa red conecta más de **75 aplicaciones locales** de bancos, financieras, cooperativas y billeteras, y permite cobrar desde un solo código, en la mayoría de los casos con tarjeta.
 
 El QR Hub es otra cosa. Es una plataforma del BCP dentro del **SPI**, el módulo de pagos instantáneos del SIP. Cuando un usuario escanea un **QR Sip**, el dinero sale de su cuenta y entra en la del comercio por una **transferencia directa**, sin tarjeta. El BCP lo describe como una infraestructura para que bancos, financieras y fintechs ofrezcan cobros "sin necesidad de utilizar redes cerradas o exclusivas de una sola entidad", según La Nación.
 

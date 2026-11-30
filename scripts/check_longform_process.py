@@ -23,6 +23,8 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from site_counts import NON_ANALYSIS  # noqa: E402
+
 
 def git(*args: str) -> list[str]:
     result = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
@@ -89,6 +91,18 @@ def check_post(path: Path, is_new: bool, require_local: bool = True) -> list[str
     text = path.read_text(encoding="utf-8", errors="ignore")
     if "articulos" not in category(text):
         return errors
+
+    if path.stem in NON_ANALYSIS:
+        # Ensayo/bienvenida: no es análisis, no exige research_* ni plantilla
+        # long-form. Se mantienen los chequeos generales de validate_publish.
+        try:
+            from validate_publish import check_post as validate_post, get_last_n_posts
+            validation_errors, _ = validate_post(
+                str(path), get_last_n_posts(3), require_cierre=False
+            )
+            return [f"Formato: {error}" for error in validation_errors]
+        except Exception as exc:
+            return [f"Formato: no se pudo ejecutar validate_publish ({exc})"]
 
     entry = manifest_entry(path)
     directory = research_dir(path)

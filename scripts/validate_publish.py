@@ -18,6 +18,7 @@ import subprocess
 import yaml
 
 from check_observatorio import check_post as check_observatorio_post
+from site_counts import NON_ANALYSIS
 from url_policy import is_allowed_403, is_allowed_homepage, load_allowlist, load_homepage_allowlist
 
 REPO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -155,6 +156,98 @@ def count_contextual_internal_links(body: str) -> list[str]:
     })
 
 
+def _congelados_por_cierre(base: str) -> set[str]:
+    """Posts con cierre parcial/legacy: el gate de proceso los mantiene congelados."""
+    manifest = os.path.join(base, "_data", "cierres.yml")
+    if not os.path.exists(manifest):
+        return set()
+    with open(manifest, "r", encoding="utf-8") as f:
+        data = yaml.safe_load(f) or {}
+    return {
+        entry.get("slug") for entry in data.get("cierres", [])
+        if entry.get("estado") != "completo"
+    }
+
+
+def load_internal_link_exceptions(base: str) -> tuple[dict[str, dict], list[str]]:
+    """Excepciones documentadas: requieren `motivo` y `tarea` verificables.
+
+    Una excepción sin esos campos no se aplica: nadie puede abrir un hueco
+    silencioso en el gate con una entrada a medias.
+    """
+    path = os.path.join(base, "_data", "enlaces_internos_excepciones.yml")
+    if not os.path.exists(path):
+        return {}, []
+    with open(path, "r", encoding="utf-8") as f:
+        data = yaml.safe_load(f) or {}
+    valid: dict[str, dict] = {}
+    invalid: list[str] = []
+    for entry in data.get("excepciones", []) or []:
+        slug = entry.get("slug") if isinstance(entry, dict) else None
+        if not isinstance(slug, str) or not slug.strip():
+            invalid.append("(sin slug)")
+            continue
+        if not str(entry.get("motivo", "")).strip() or not str(entry.get("tarea", "")).strip():
+            invalid.append(slug)
+            continue
+        valid[slug] = entry
+    return valid, invalid
+
+
+def _link_count_for_slug(base: str, slug: str) -> int | None:
+    path = os.path.join(base, "_posts", f"{slug}.md")
+    if not os.path.exists(path):
+        return None
+    with open(path, "r", encoding="utf-8") as f:
+        content = f.read()
+    if "articulos" not in extract_frontmatter_field(content, "categories", ""):
+        return None
+    return len(count_contextual_internal_links(extract_body(content)))
+
+
+def find_posts_with_few_internal_links(repo_dir: str | None = None) -> list[tuple[str, int]]:
+    """Articulos publicados con menos de 2 enlaces internos contextuales.
+
+    Reutiliza el gate de `check_post` pero sobre todo `_posts/`, no solo sobre
+    los posts nuevos o modificados: la deuda anterior al gate quedaba invisible.
+    Los posts con cierre parcial/legacy están congelados por el gate de proceso;
+    se revisan cuando el manifiesto los registre como completos. Los ensayos y
+    la bienvenida (`NON_ANALYSIS`) no son análisis y no entran en este universo.
+    Las excepciones solo valen si están documentadas con motivo y tarea.
+    """
+    base = repo_dir or REPO_DIR
+    congelados = _congelados_por_cierre(base)
+    excepciones, _ = load_internal_link_exceptions(base)
+    deficient = []
+    for path in sorted(glob.glob(os.path.join(base, "_posts", "*.md"))):
+        with open(path, "r", encoding="utf-8") as f:
+            content = f.read()
+        slug = os.path.basename(path)[:-3]
+        if "articulos" not in extract_frontmatter_field(content, "categories", ""):
+            continue
+        if slug in congelados or slug in NON_ANALYSIS or slug in excepciones:
+            continue
+        count = len(count_contextual_internal_links(extract_body(content)))
+        if count < 2:
+            deficient.append((slug, count))
+    return deficient
+
+
+def find_stale_internal_link_exceptions(repo_dir: str | None = None) -> list[str]:
+    """Excepciones que ya no corresponden: se eliminan del YAML."""
+    base = repo_dir or REPO_DIR
+    excepciones, _ = load_internal_link_exceptions(base)
+    congelados = _congelados_por_cierre(base)
+    stale = []
+    for slug in sorted(excepciones):
+        if slug in congelados:
+            continue
+        count = _link_count_for_slug(base, slug)
+        if count is None or count >= 2:
+            stale.append(slug)
+    return stale
+
+
 def _research_dir_for(post_path: str, topic: str) -> str:
     """Resuelve la carpeta de investigación desde el manifiesto de cierre."""
     manifest_path = os.path.join(REPO_DIR, "_data", "cierres.yml")
@@ -227,11 +320,20 @@ def check_post(post_path: str, ultimos_3: list[dict], require_cierre: bool = Tru
     if not categories:
         errors.append("Categoria no definida en frontmatter")
 
-    if "articulos" in categories and require_cierre:
+    # Los ensayos y la bienvenida son `articulos`, pero no son análisis:
+    # el universo canónico `NON_ANALYSIS` de site_counts excluye la plantilla
+    # de análisis (cierre, TL;DR, Fuentes, extensión, enlaces internos, pilar).
+    # Los chequeos generales (título, meta, URLs, acentos) siguen vigentes.
+    es_analisis = (
+        "articulos" in categories
+        and os.path.basename(post_path)[:-3] not in NON_ANALYSIS
+    )
+
+    if es_analisis and require_cierre:
         errors.extend(check_cierre(post_path))
         errors.extend(check_observatorio_post(post_path))
 
-    if "articulos" in categories:
+    if es_analisis:
         tldr = re.search(r'^>\s*\*\*En resumen:\*\*', body, re.MULTILINE)
         if not tldr:
             errors.append(
@@ -292,7 +394,7 @@ def check_post(post_path: str, ultimos_3: list[dict], require_cierre: bool = Tru
     # La pilar tiene su propio gate (INV-19). Este cuenta enlaces contextuales
     # verificables: 2 mínimo para articulos, según estrategia §5.
     internal_links = count_contextual_internal_links(body)
-    if "articulos" in categories and len(internal_links) < 2:
+    if es_analisis and len(internal_links) < 2:
         errors.append(
             f"Enlaces internos contextuales insuficientes: {len(internal_links)} "
             f"(mínimo 2 además de la pilar). Agregar enlaces con hechos verificables."
@@ -563,6 +665,27 @@ def print_report(errors: list[str], warnings: list[str], post_name: str = ""):
 
 
 def main():
+    if "--check-internal-links" in sys.argv:
+        deficient = find_posts_with_few_internal_links()
+        stale = find_stale_internal_link_exceptions()
+        _, invalid = load_internal_link_exceptions(REPO_DIR)
+        if deficient or stale or invalid:
+            if deficient:
+                print("Enlaces internos insuficientes (<2) en articulos publicados:")
+                for slug, count in deficient:
+                    print(f"  {slug}: {count}")
+            if stale:
+                print("Excepciones obsoletas (el post ya cumple o no existe):")
+                for slug in stale:
+                    print(f"  {slug}")
+            if invalid:
+                print("Excepciones sin motivo/tarea documentados (no se aplican):")
+                for slug in invalid:
+                    print(f"  {slug}")
+            sys.exit(EXIT_FAIL)
+        print("OK: todos los articulos publicados tienen >=2 enlaces internos.")
+        sys.exit(EXIT_PASS)
+
     # Acepta `--check ruta.md` y también `ruta.md` para que un path suelto
     # no termine en un exit 0 silencioso (falso positivo histórico).
     check_target = None
