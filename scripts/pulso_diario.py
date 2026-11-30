@@ -385,11 +385,33 @@ def _separate_title_from_body(content: str) -> str:
     return '\n'.join(out)
 
 
+def existing_pulso_post(date_str: str | None = None, posts_dir: str | None = None) -> str | None:
+    """Path del Pulso ya publicado para una fecha, o None si no existe.
+
+    El slug incluye el tema generado por el modelo, así que dos ejecuciones del
+    mismo día pueden producir nombres distintos. La identidad real es la fecha.
+    """
+    date_str = date_str or now_py().strftime("%Y-%m-%d")
+    directory = posts_dir or POSTS_DIR
+    if not os.path.isdir(directory):
+        return None
+    matches = sorted(
+        name for name in os.listdir(directory)
+        if name.startswith(f"{date_str}-") and name.endswith("-pulso-tech-paraguay.md")
+    )
+    return os.path.join(directory, matches[0]) if matches else None
+
+
 def save_post(content: str):
     content = clean_content(content)
 
     now = now_py()
     date_str = now.strftime("%Y-%m-%d")
+
+    already = existing_pulso_post(date_str, POSTS_DIR)
+    if already:
+        log.info("Ya existe el Pulso de %s; no se sobrescribe: %s", date_str, already)
+        return already
 
     topic_match = re.search(r"🌡\s*TEMA\s*#1\s*DEL\s*DÍA\s*:\s*(.+?)$", content, re.MULTILINE | re.IGNORECASE)
     if not topic_match:
@@ -453,6 +475,12 @@ def main():
     log.info("PULSO DIARIO PARAGUAY — Generación automática")
     log.info("Fecha: %s", now_py().strftime("%Y-%m-%d %H:%M"))
     log.info("=" * 50)
+
+    date_str = now_py().strftime("%Y-%m-%d")
+    already = existing_pulso_post(date_str)
+    if already:
+        log.info("Ya existe el Pulso de %s (%s); se omite la generación.", date_str, already)
+        return
 
     log.info("Fase 1/3: Recolectando noticias vía RSS...")
     news, sources = collect_news()

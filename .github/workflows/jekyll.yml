@@ -67,6 +67,7 @@ jobs:
           python scripts/test_build_entities.py
           python scripts/test_cierres.py
           python scripts/test_editorial_diario.py
+          python scripts/test_pulso_diario.py
           echo "== Enlaces internos en articulos publicados =="
           python scripts/validate_publish.py --check-internal-links
           echo "== Cobertura del observatorio =="

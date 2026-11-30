@@ -8,6 +8,12 @@ on:
 permissions:
   contents: write
 
+# Un dispatch manual y el cron pueden solaparse. Serializar evita que dos
+# checkouts, sin verse entre sí, generen dos ediciones con la misma fecha.
+concurrency:
+  group: pulso-diario
+  cancel-in-progress: false
+
 jobs:
   generar-pulso:
     runs-on: ubuntu-latest
