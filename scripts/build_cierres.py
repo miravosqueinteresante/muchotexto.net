@@ -6,7 +6,10 @@ No inventa artefactos: clasifica lo que existe en el entorno local.
 - parcial: carpeta identificable con artefactos incompletos.
 - legacy: sin carpeta o carpeta vacía; requiere cierre resumido antes de reeditar.
 
-Uso: python scripts/build_cierres.py
+Uso: python scripts/build_cierres.py [--check]
+
+Solo local: sin carpetas research_* no escribe ni pretende validar; en un
+checkout limpio responde con un aviso y sale con error.
 """
 
 import argparse
@@ -77,17 +80,17 @@ REQUIRED = ("research_plan.md", "gap_report.md", "spotcheck.md")
 # Juicio editorial que no se deduce de la presencia de archivos: se cura aquí
 # para que la regeneración no lo pierda ni lo convierta en un falso "completo".
 CURATED_MOTIVOS = {
-    "2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo": (
+    "cinco-tecnologias-que-prometieron-cambiar-todo": (
         "Auditoria parcial: 3 claims de Meta verificados (2 PARTIALLY TRUE). "
         "Resto de claims (NFTs, Hyperloop, Google Glass, Segway) pendiente de verificacion completa."
     ),
-    "2026-07-16-gobierno-digital-paraguay": (
+    "gobierno-digital-paraguay": (
         "Cierre resumido para corrección del identificador de la Ley 6822 contra "
         "Digesto Legislativo, MEF y SILPY; alcance limitado a ese dato."
     ),
 }
 CURATED_PARTIAL = {
-    "2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo",
+    "cinco-tecnologias-que-prometieron-cambiar-todo",
 }
 
 
@@ -137,9 +140,9 @@ def classify(path: Path, data: dict, repo: Path = REPO) -> dict:
     directory = min(candidates, key=lambda d: (len(missing_artifacts(d)), 0 if d == exact else 1)) if candidates else None
 
     missing = missing_artifacts(directory) if directory else list(REQUIRED) + ["findings_*.md"]
-    curated = CURATED_MOTIVOS.get(path.stem)
+    curated = CURATED_MOTIVOS.get(topic)
     if directory and not missing:
-        status = "parcial" if path.stem in CURATED_PARTIAL else "completo"
+        status = "parcial" if topic in CURATED_PARTIAL else "completo"
         motivo = curated or (
             "Cierre parcial declarado por el editor; pendiente fuera del expediente local."
             if status == "parcial" else None
@@ -181,9 +184,15 @@ def manifest_diff(manifest_data: dict, entries: list[dict]) -> list[str]:
             b = expected[slug].get(field)
             if field in ("research_dir", "motivo"):
                 a, b = a or "", b or ""
+            elif field == "faltantes":
+                a, b = a or [], b or []
             if a != b:
                 diffs.append(f"{slug}: {field} desactualizado ({a!r} -> {b!r})")
     return diffs
+
+
+def has_local_artifacts(repo: Path | None = None) -> bool:
+    return any((repo or REPO).glob("research_*"))
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -195,9 +204,17 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
+    if not has_local_artifacts():
+        print("ERROR: sin artefactos research_* en este checkout; build_cierres es local-only.")
+        return 1
+
     entries = build_manifest()
     if args.check:
-        data = yaml.safe_load(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+        try:
+            data = yaml.safe_load(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+        except (yaml.YAMLError, OSError) as exc:
+            print(f"ERROR: no se pudo leer {OUT} ({exc})")
+            return 1
         diffs = manifest_diff(data, entries)
         if diffs:
             for msg in diffs:

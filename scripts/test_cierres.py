@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Valida que el manifiesto de cierre cubra todos los análisis y use estados válidos."""
 
+import contextlib
+import io
 import re
 import sys
 import tempfile
@@ -12,6 +14,7 @@ import yaml
 REPO = Path(__file__).resolve().parent.parent
 MANIFEST = REPO / "_data" / "cierres.yml"
 sys.path.insert(0, str(REPO / "scripts"))
+import build_cierres as bc  # noqa: E402
 import validate_publish as vp  # noqa: E402
 NON_ANALYSIS = {
     "2026-05-10-primer-articulo",
@@ -76,6 +79,30 @@ def make_repo(root):
         (directory / name).write_text("contenido suficiente\n", encoding="utf-8")
     (directory / "findings_ejemplo.md").write_text("x" * 600, encoding="utf-8")
     return repo
+
+
+def make_curated_repo(root, slug, dirname):
+    repo = Path(root)
+    posts = repo / "_posts"
+    posts.mkdir(parents=True, exist_ok=True)
+    (posts / f"{slug}.md").write_text(
+        "---\ncategories: articulos\npilar: 1\n---\nbody", encoding="utf-8"
+    )
+    directory = repo / dirname
+    directory.mkdir()
+    for name in ("research_plan.md", "gap_report.md", "spotcheck.md", "findings_1.md"):
+        (directory / name).write_text("contenido suficiente\n", encoding="utf-8")
+    return repo
+
+
+@contextlib.contextmanager
+def patched_build_cierres(repo, out):
+    original = bc.REPO, bc.OUT
+    bc.REPO, bc.OUT = repo, out
+    try:
+        yield
+    finally:
+        bc.REPO, bc.OUT = original
 
 
 def _build_manifest(repo):
@@ -146,35 +173,76 @@ class TestBuildManifest(unittest.TestCase):
         data = yaml.safe_load(MANIFEST.read_text(encoding="utf-8"))
         self.assertEqual(_manifest_diff(data, _build_manifest(REPO)), [])
 
-    @unittest.skipUnless(any(REPO.glob("research_*")), "artefactos locales no disponibles en CI")
     def test_cinco_tecnologias_conserva_cierre_parcial_curado(self):
-        entry = next(
-            e for e in _build_manifest(REPO)
-            if e["slug"] == "2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo"
-        )
+        with tempfile.TemporaryDirectory() as td:
+            repo = make_curated_repo(
+                td,
+                "2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo",
+                "research_cinco_tech",
+            )
+            entry = _build_manifest(repo)[0]
         self.assertEqual(entry["research_dir"], "research_cinco_tech")
         self.assertEqual(entry["estado"], "parcial")
         self.assertEqual(entry["faltantes"], [])
         self.assertIn("Hyperloop", entry["motivo"])
 
-    @unittest.skipUnless(any(REPO.glob("research_*")), "artefactos locales no disponibles en CI")
+    def test_cierre_curado_sobrevive_a_redateo(self):
+        with tempfile.TemporaryDirectory() as td:
+            repo = make_curated_repo(
+                td,
+                "2027-01-01-cinco-tecnologias-que-prometieron-cambiar-todo",
+                "research_cinco_tech",
+            )
+            entry = _build_manifest(repo)[0]
+        self.assertEqual(entry["estado"], "parcial")
+        self.assertIn("Hyperloop", entry["motivo"])
+
     def test_gobierno_digital_conserva_motivo_curado(self):
-        entry = next(
-            e for e in _build_manifest(REPO)
-            if e["slug"] == "2026-07-16-gobierno-digital-paraguay"
-        )
+        with tempfile.TemporaryDirectory() as td:
+            repo = make_curated_repo(td, "2026-07-16-gobierno-digital-paraguay", "research_gov_digital")
+            entry = _build_manifest(repo)[0]
         self.assertEqual(entry["estado"], "completo")
         self.assertIn("Ley 6822", entry["motivo"])
 
-    @unittest.skipUnless(any(REPO.glob("research_*")), "artefactos locales no disponibles en CI")
     def test_resuelve_alias_peter_thiel(self):
-        entry = next(
-            e for e in _build_manifest(REPO)
-            if e["slug"] == "2026-05-16-peter-thiel-paraguay-experimento"
-        )
+        with tempfile.TemporaryDirectory() as td:
+            repo = make_curated_repo(
+                td, "2026-05-16-peter-thiel-paraguay-experimento", "research_peter_thiel"
+            )
+            entry = _build_manifest(repo)[0]
         self.assertEqual(entry["research_dir"], "research_peter_thiel")
         self.assertEqual(entry["estado"], "completo")
         self.assertEqual(entry["faltantes"], [])
+
+    def test_manifest_diff_ignora_faltantes_null(self):
+        with tempfile.TemporaryDirectory() as td:
+            entry = _build_manifest(make_repo(td))[0]
+        other = {"cierres": [dict(entry, faltantes=None)]}
+        self.assertEqual(_manifest_diff(other, [entry]), [])
+
+
+class TestBuildCierresSeguro(unittest.TestCase):
+    def test_no_escribe_sin_artefactos_locales(self):
+        with tempfile.TemporaryDirectory() as td:
+            repo = Path(td)
+            (repo / "_posts").mkdir()
+            out = repo / "_data" / "cierres.yml"
+            with patched_build_cierres(repo, out), contextlib.redirect_stdout(io.StringIO()) as buf:
+                code = bc.main([])
+            self.assertEqual(code, 1)
+            self.assertFalse(out.exists())
+            self.assertIn("sin artefactos", buf.getvalue())
+
+    def test_check_maneja_manifiesto_malformado(self):
+        with tempfile.TemporaryDirectory() as td:
+            repo = make_repo(td)
+            out = repo / "_data" / "cierres.yml"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text("cierres: [", encoding="utf-8")
+            with patched_build_cierres(repo, out), contextlib.redirect_stdout(io.StringIO()) as buf:
+                code = bc.main(["--check"])
+            self.assertEqual(code, 1)
+            self.assertIn("no se pudo leer", buf.getvalue())
 
 
 if __name__ == "__main__":

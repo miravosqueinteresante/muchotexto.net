@@ -8,6 +8,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -74,6 +75,11 @@ class TestGateManifiesto(unittest.TestCase):
             "  research_dir: research_fantasma\n",
             encoding="utf-8",
         )
+        artifacts = self.root / "research_fantasma"
+        artifacts.mkdir()
+        for name in ("research_plan.md", "gap_report.md", "spotcheck.md"):
+            (artifacts / name).write_text("contenido suficiente\n", encoding="utf-8")
+        (artifacts / "findings_1.md").write_text("x" * 600, encoding="utf-8")
 
     def run_main(self, *args):
         original = sys.argv
@@ -89,8 +95,16 @@ class TestGateManifiesto(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertTrue(any("Manifiesto:" in line for line in output.splitlines()), output)
 
+    def test_omite_deriva_sin_artefactos_locales(self):
+        shutil.rmtree(self.root / "research_fantasma")
+        code, output = self.run_main("_posts/2026-01-01-noticia.md")
+        self.assertEqual(code, 0, output)
+        self.assertIn("sin artefactos", output)
+        self.assertNotIn("Manifiesto:", output)
+
     def test_no_verifica_deriva_en_range_de_ci(self):
-        code, output = self.run_main("--range", "HEAD~1", "HEAD")
+        with mock.patch.object(clp, "changed_posts", return_value=([], set())):
+            code, output = self.run_main("--range", "HEAD~1", "HEAD")
         self.assertEqual(code, 0)
         self.assertNotIn("Manifiesto:", output)
 

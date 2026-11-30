@@ -160,14 +160,18 @@ def main() -> int:
             continue
         errors.extend(check_post(path, raw in new, require_local=not bool(args.range)))
 
-    # CI no tiene research_*/ (está en .gitignore): la deriva se bloquea solo en local.
+    # CI no tiene research_*/ (está en .gitignore): la deriva se bloquea solo en local,
+    # y un checkout limpio no debe quedar impedido ni tentado a regenerar a ciegas.
     if not args.range:
-        try:
-            from build_cierres import build_manifest, manifest_diff
-            data = yaml.safe_load((ROOT / "_data" / "cierres.yml").read_text(encoding="utf-8")) or {}
-            errors.extend(f"Manifiesto: {msg}" for msg in manifest_diff(data, build_manifest(ROOT)))
-        except Exception as exc:
-            errors.append(f"Manifiesto: no se pudo verificar ({exc})")
+        if any(ROOT.glob("research_*")):
+            try:
+                from build_cierres import build_manifest, manifest_diff
+                data = yaml.safe_load((ROOT / "_data" / "cierres.yml").read_text(encoding="utf-8")) or {}
+                errors.extend(f"Manifiesto: {msg}" for msg in manifest_diff(data, build_manifest(ROOT)))
+            except Exception as exc:
+                errors.append(f"Manifiesto: no se pudo verificar ({exc})")
+        else:
+            print("OMITE: verificación del manifiesto sin artefactos locales (research_* no versionado).")
 
     if errors:
         print(f"X Proceso long-form incompleto ({len(errors)} hallazgo(s)):")
