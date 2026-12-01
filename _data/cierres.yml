@@ -263,12 +263,10 @@ cierres:
   last_modified_at: 2026-11-23
 - slug: 2026-08-12-mesa-energetica-pen-2050-paraguay
   research_dir: research_mesa-energetica-pen-2050
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
-  last_modified_at: 2026-08-18
+  estado: completo
+  faltantes: []
+  motivo: null
+  last_modified_at: 2026-11-30
 - slug: 2026-08-19-ente-regulador-energia
   research_dir: research_ente-regulador
   estado: completo

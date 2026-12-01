@@ -3,7 +3,7 @@ layout: post
 title: "El plan energético al 2050 que Paraguay escribió y todavía no ejecuta"
 seo_title: "El plan energético 2050 sin ejecutar"
 date: 2026-08-12 12:00:00 -0300
-last_modified_at: 2026-08-18
+last_modified_at: 2026-11-30
 categories: articulos
 pilar: 1
 resumen: "La PEN 2050 (Decreto 2553/2024) tenía 95 objetivos y 385 metas, incluido un ministerio de energía que debía existir en 2024. Sigue sin existir, aunque el 13 de agosto de 2026 el Ejecutivo presentó los proyectos de ley del ministerio y de un ente regulador eléctrico."
@@ -27,7 +27,7 @@ Paraguay no tiene un problema de energía: tiene un problema de institucionalida
 
 El Decreto 2553/2024, firmado el 19 de septiembre de 2024, aprobó la Política Energética de la República del Paraguay al 2050 y abrogó la política de 2016. El documento —elaborado por un equipo de la Facultad Politécnica de la UNA bajo coordinación del Viceministerio de Minas y Energía— define 95 objetivos y 385 metas en diez ejes estratégicos, con horizontes de corto plazo (2023-2028), mediano (2029-2035) y largo plazo (2036-2050).
 
-El primer eje estratégico es el institucional, y su primera meta es clara: "ley de creación del Ministerio del sector energético, minería e hidrocarburos promulgada" en 2024. Las metas siguientes exigen el ministerio "funcionando" en 2024 y su plan de fortalecimiento en 2025. Ninguna se cumplió. A agosto de 2026 sigue existiendo el Viceministerio de Minas y Energía (VMME), una repartición creada en 1990 como subsecretaría del MOPC y consolidada por la Ley 167/1993, que depende jerárquicamente del Ministerio de Obras Públicas y Comunicaciones.
+El primer eje estratégico es el institucional, y su primera meta es clara: la "Ley de creación del MEHM promulgada (2024)". Las metas siguientes exigen el ministerio "funcionando" en 2024 y su plan de fortalecimiento en 2025. Ninguna se cumplió. A agosto de 2026 sigue existiendo el Viceministerio de Minas y Energía (VMME), una repartición creada en 1990 como subsecretaría del MOPC y consolidada por la Ley 167/1993, que depende jerárquicamente del Ministerio de Obras Públicas y Comunicaciones.
 
 La cifra de "95 objetivos y 385 metas" viene del anexo del decreto, disponible en el portal del VMME. La comunicación oficial del MOPC habló de "más de 300 objetivos", una diferencia de conteo que no cambia el fondo: el documento más ambicioso de planificación energética en la historia de Paraguay se escribió, se aprobó y quedó, en buena medida, durmiendo en un PDF.
 
