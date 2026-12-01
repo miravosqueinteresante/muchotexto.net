@@ -50,6 +50,6 @@ jobs:
           git config user.name "FAQ Bot"
           git config user.email "faq@muchotexto.net"
           git add _posts/
-          git diff --cached --quiet || git commit -m "Genera FAQPage automaticamente [skip ci]"
+          git diff --cached --quiet || git commit -m "Genera FAQPage automaticamente"
           git pull --rebase origin main
           git push
