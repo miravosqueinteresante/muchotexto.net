@@ -136,12 +136,10 @@ cierres:
   last_modified_at: 2026-08-15
 - slug: 2026-07-14-startups-ia-paraguay
   research_dir: research_startups_ia
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
-  last_modified_at: 2026-08-15
+  estado: completo
+  faltantes: []
+  motivo: null
+  last_modified_at: 2026-11-30
 - slug: 2026-07-15-starlink-paraguay-conectividad
   research_dir: research_starlink
   estado: completo
@@ -359,11 +357,9 @@ cierres:
   last_modified_at: 2026-11-24
 - slug: 2026-10-15-5g-segunda-subasta-paraguay
   research_dir: research_5g
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
+  estado: completo
+  faltantes: []
+  motivo: null
   last_modified_at: 2026-10-15
 - slug: 2026-10-16-sip-pagos-instantaneos-transfronterizos-pix
   research_dir: research_sip-pagos-instantaneos-transfronterizos-pix

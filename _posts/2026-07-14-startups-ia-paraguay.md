@@ -3,15 +3,21 @@ layout: post
 title: "Paraguay tiene startups de IA aunque nadie las conoce"
 seo_title: "Startups de IA que nadie conoce en Paraguay"
 date: 2026-07-14
-last_modified_at: 2026-08-15
+last_modified_at: 2026-11-30
 categories: articulos
 pilar: 4
 resumen: "El ecosistema startup de IA en Paraguay: USD 3.9M en inversión en 2025, Autograph, KOGA y lo que falta."
 tags: tech-ecosistema ia-paraguay
-description: "Paraguay registró un récord de USD 3.75M en inversión startup en 2025. También entró al Top 100 global de ecosistemas. Pero casi nadie sabe que existen."
+description: "Paraguay registró un récord de USD 3,9M en inversión startup en 2025. También entró al Top 100 global de ecosistemas. Pero casi nadie sabe que existen."
 ---
 
-Once años después de que un estudio académico apenas encontrara startups para analizar, en 2025 Paraguay registró 3,75 millones de dólares en inversión de capital de riesgo en startups tecnológicas. Parece poco —Chile capta mil millones al año— pero es un crecimiento de casi el 300% respecto al millón de dólares que se invirtió en toda la década anterior.
+Once años después de que un estudio académico apenas encontrara startups para analizar, en 2025 Paraguay registró 3,9 millones de dólares en inversión de capital de riesgo en startups tecnológicas, por encima del total invertido en la década previa, según el reporte de la Asociación Paraguaya de Venture Capital. Parece poco —Chile capta mil millones al año— pero es un récord histórico para el país.
+
+> **En resumen:**
+> - Paraguay registró USD 3,9 millones de inversión en startups en 2025, más que en toda la década previa, según el reporte de la Asociación Paraguaya de Venture Capital.
+> - El país entró por primera vez al Global Startup Ecosystem Index, en el puesto 95 del mundo.
+> - Autograph, Tesabio.ai, Klirk AI, Posibillian Tech y 2Chat son las startups de IA más visibles, pero no hay unicornios, salidas a bolsa ni fundadores que hayan pasado por Y Combinator.
+> - Falta capital institucional local: no hay un fondo de VC con sede en Paraguay y las Series A son casi inexistentes.
 
 Ese mismo año, Paraguay ingresó por primera vez al Global Startup Ecosystem Index, en el puesto 95 del mundo. La clasificación mide la actividad de startups en más de 1.000 ciudades globales. Paraguay nunca había aparecido.
 
@@ -27,13 +33,13 @@ Son todas distintas, pero comparten un patrón: ninguna habría existido hace di
 
 ## Las instituciones que están construyendo el ecosistema
 
-La organización más importante del ecosistema es KOGA Impact Lab. Con más de 14 años de actividad, ha apoyado a más de 200 startups y capacitado a más de 10.000 emprendedores en tecnología. KOGA funciona como aceleradora, espacio de coworking y comunidad. No hay ningún otro actor en Paraguay que haya formado a tantos fundadores tech. KOGA funciona como el punto de encuentro de un ecosistema que todavía no tiene masa crítica para sostenerse sin apoyo institucional.
+La organización más importante del ecosistema es KOGA Impact Lab. Con más de 14 años de actividad, según su propia portada, funciona como aceleradora, espacio de coworking y comunidad, y es el punto de encuentro de un ecosistema que todavía no tiene masa crítica para sostenerse sin apoyo institucional. Su cartera de programas incluye convocatorias, demo days, bootcamps y consultoría para empresas y emprendedores.
 
 El gobierno, a través del MITIC, lanzó InnovandoPY, un programa de capital semilla no reembolsable para startups tecnológicas. En 2025 entregó 140.000 dólares a siete startups seleccionadas. No es mucho dinero —una ronda seed en Silicon Valley promedia 2 millones de dólares— pero en Paraguay, donde el salario promedio de un desarrollador es de 600 a 1.100 dólares mensuales, 20.000 dólares pueden mantener a un equipo fundador durante un año.
 
 CONACYT, el consejo nacional de ciencia y tecnología, financia proyectos de innovación a través de su programa PROINNOVA, con un promedio de 2 millones de dólares anuales en subsidios (crédito BID). Penguin Academy, fundada por uno de los primeros emprendedores tech del país, ha graduado a más de 3.000 personas en sus bootcamps de programación. [La educación tech en Paraguay]({% post_url 2026-07-09-educacion-tech-paraguay-ia %}) que el sistema formal no provee, Penguin Academy y programas similares la están cubriendo desde la iniciativa privada.
 
-Parcapy, la asociación de capital de riesgo de Paraguay, pasó de tener un fondo registrado en 2015 a siete en 2024. El 66% del capital que invierte en startups paraguayas proviene de Estados Unidos —lo que significa que inversionistas internacionales están empezando a mirar a Paraguay.
+Parcapy, la asociación de capital de riesgo de Paraguay, pasó de tener un fondo registrado en 2015 a siete en 2024. Su reporte de inversión 2023-2025 permite ver la curva completa: entre 2014 y 2022 la inversión acumulada fue de 1,1 millones de dólares y solo nueve startups recibieron capital formal; en 2023-2024 el total llegó a 2,15 millones; en 2025 saltó a 3,9 millones. El ticket promedio pasó de 57.000 a 152.000 dólares y el 55% del capital provino del exterior, lo que indica que inversionistas internacionales están empezando a mirar a Paraguay. El reporte también identifica los sectores que captaron capital en 2025: inteligencia artificial y machine learning, fintech, tecnología logística, wellness y biotecnología. La IA aparece primera, aunque el monto agregado sigue siendo pequeño frente a los mercados de la región.
 
 ## Lo que falta
 
@@ -61,10 +67,9 @@ Este artículo es parte de la [guía completa de inteligencia artificial en Para
 
 - [KOGA Impact Lab](https://koga.com.py/)
 - [InnovandoPY — MITIC](https://mitic.gov.py/innovandopy)
-- [CONACYT — PROINNOVA](https://www.conacyt.gov.py/)
+- [CONACYT — PROINNOVA](https://www.conacyt.gov.py/proinnova)
 - [StartupBlink — Global Startup Ecosystem Index 2025](https://www.startupblink.com/startup-ecosystem/paraguay)
-- La Nación — "Startups paraguayas que están revolucionando la tecnología" (20 noviembre 2025)
-- ABC Color — "KOGA Impact Lab: 14 años impulsando el emprendimiento tecnológico en Paraguay" (15 agosto 2025)
+- [Revista FOCO — "Venture capital en Paraguay crece 10 años en solo 12 meses" (22 de marzo de 2026)](https://foco.lanacion.com.py/2026/03/22/venture-capital-en-paraguay-crece-10-anos-en-solo-12-meses/)
 
 <script type="application/ld+json">
 {
@@ -76,7 +81,7 @@ Este artículo es parte de la [guía completa de inteligencia artificial en Para
       "name": "¿Cuánta inversión reciben las startups paraguayas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "En 2025 Paraguay registró un récord de USD 3,75 millones en inversión de capital de riesgo en startups tech. Es un crecimiento de casi el 300% respecto al millón de dólares invertido en toda la década anterior. Sin embargo, no existe un fondo de VC con sede en Paraguay y las Series A son casi inexistentes."
+        "text": "En 2025 Paraguay registró un récord de USD 3,9 millones en inversión de capital de riesgo en startups tech, por encima del total invertido en la década previa, según el reporte de la Asociación Paraguaya de Venture Capital. Sin embargo, no existe un fondo de VC con sede en Paraguay y las Series A son casi inexistentes."
       }
     },
     {
