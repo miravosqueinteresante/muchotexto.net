@@ -418,7 +418,7 @@ def check_post(post_path: str, ultimos_3: list[dict], require_cierre: bool = Tru
             broken_403 = []
             broken_other = []
             allow403 = load_allowlist()
-            for url in external_urls[:10]:  # max 10 para no bloquear
+            for url in external_urls:  # todas: un 404 en la fuente 11 también bloquea
                 try:
                     req = urllib.request.Request(url, headers={'User-Agent': 'muchotexto-validator/1.0'})
                     resp = urllib.request.urlopen(req, timeout=5, context=ctx)

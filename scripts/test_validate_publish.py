@@ -9,7 +9,9 @@ de "Próximamente" que ya fueron publicadas (incluido el modo --check).
 
 import os
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -38,6 +40,47 @@ class TestCategorias(unittest.TestCase):
     def test_ultimos_posts_incluyen_forma_lista(self):
         titulos = [p["title"] for p in vp.get_last_n_posts(80)]
         self.assertIn(TITULO_PUBLICADO, titulos)
+
+
+class TestHealthCheckTodasLasUrls(unittest.TestCase):
+    """El health-check no puede dejar sin revisar las fuentes después de la 10ª."""
+
+    def _post_con_urls(self, cantidad: int) -> str:
+        fuentes = "\n".join(
+            f"{i}. [Fuente {i}](https://example.com/nota-{i})"
+            for i in range(1, cantidad + 1)
+        )
+        contenido = (
+            "---\n"
+            'title: "Prueba de health check de fuentes"\n'
+            'description: "Descripcion de prueba para el health check de fuentes externas."\n'
+            "date: 2026-11-30\n"
+            "categories: articulos\n"
+            "pilar: 1\n"
+            "tags: prueba\n"
+            "resumen: Prueba\n"
+            "---\n\n"
+            "Cuerpo de prueba.\n\n"
+            "## Fuentes\n\n"
+            f"{fuentes}\n"
+        )
+        tmp = tempfile.NamedTemporaryFile(
+            "w", suffix=".md", delete=False, encoding="utf-8"
+        )
+        tmp.write(contenido)
+        tmp.close()
+        self.addCleanup(os.unlink, tmp.name)
+        return tmp.name
+
+    def test_revisa_todas_las_urls_externas(self):
+        class Respuesta:
+            status = 200
+
+        path = self._post_con_urls(12)
+        with mock.patch("urllib.request.urlopen", return_value=Respuesta()) as urlopen:
+            vp.check_post(path, [], require_cierre=False)
+
+        self.assertEqual(urlopen.call_count, 12)
 
 
 class TestProximamente(unittest.TestCase):
