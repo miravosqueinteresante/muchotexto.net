@@ -616,6 +616,7 @@ last_modified_at: 2026-11-21
   "isAccessibleForFree": true,
   "description": "Calcula el costo anual de electricidad de un data center en Paraguay con la tarifa de IA de ANDE (Res. 52552/2026) y lo compara con Irlanda, Virginia, Suecia y Chile."
 }
+</script>
 
 <script type="application/ld+json">
 {
@@ -651,7 +652,6 @@ last_modified_at: 2026-11-21
   ],
   "inLanguage": "es-PY"
 }
-</script>
 </script>
 
 <div class="calc-intro">
