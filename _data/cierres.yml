@@ -161,13 +161,10 @@ cierres:
   last_modified_at: 2026-11-30
 - slug: 2026-07-16-ia-salud-paraguay
   research_dir: research_ai_health_latam
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  - findings_*.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
-  last_modified_at: 2026-08-15
+  estado: completo
+  faltantes: []
+  motivo: null
+  last_modified_at: 2026-12-01
 - slug: 2026-07-16-ia-soberana-paraguay
   research_dir: research_ia-soberana-paraguay
   estado: completo
