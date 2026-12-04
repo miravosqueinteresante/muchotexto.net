@@ -173,7 +173,7 @@ class TestBuildManifest(unittest.TestCase):
         data = yaml.safe_load(MANIFEST.read_text(encoding="utf-8"))
         self.assertEqual(_manifest_diff(data, _build_manifest(REPO)), [])
 
-    def test_cinco_tecnologias_conserva_cierre_parcial_curado(self):
+    def test_cinco_tecnologias_cierre_completo(self):
         with tempfile.TemporaryDirectory() as td:
             repo = make_curated_repo(
                 td,
@@ -182,20 +182,29 @@ class TestBuildManifest(unittest.TestCase):
             )
             entry = _build_manifest(repo)[0]
         self.assertEqual(entry["research_dir"], "research_cinco_tech")
-        self.assertEqual(entry["estado"], "parcial")
+        self.assertEqual(entry["estado"], "completo")
         self.assertEqual(entry["faltantes"], [])
-        self.assertIn("Hyperloop", entry["motivo"])
+        self.assertIsNone(entry["motivo"])
 
     def test_cierre_curado_sobrevive_a_redateo(self):
-        with tempfile.TemporaryDirectory() as td:
-            repo = make_curated_repo(
-                td,
-                "2027-01-01-cinco-tecnologias-que-prometieron-cambiar-todo",
-                "research_cinco_tech",
-            )
-            entry = _build_manifest(repo)[0]
+        topic = "cinco-tecnologias-que-prometieron-cambiar-todo"
+        old_partial = bc.CURATED_PARTIAL
+        old_motivos = bc.CURATED_MOTIVOS
+        bc.CURATED_PARTIAL = {topic}
+        bc.CURATED_MOTIVOS = {topic: "Motivo curado de prueba."}
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                repo = make_curated_repo(
+                    td,
+                    "2027-01-01-cinco-tecnologias-que-prometieron-cambiar-todo",
+                    "research_cinco_tech",
+                )
+                entry = _build_manifest(repo)[0]
+        finally:
+            bc.CURATED_PARTIAL = old_partial
+            bc.CURATED_MOTIVOS = old_motivos
         self.assertEqual(entry["estado"], "parcial")
-        self.assertIn("Hyperloop", entry["motivo"])
+        self.assertIn("Motivo curado de prueba", entry["motivo"])
 
     def test_gobierno_digital_conserva_motivo_curado(self):
         with tempfile.TemporaryDirectory() as td:

@@ -80,18 +80,12 @@ REQUIRED = ("research_plan.md", "gap_report.md", "spotcheck.md")
 # Juicio editorial que no se deduce de la presencia de archivos: se cura aquí
 # para que la regeneración no lo pierda ni lo convierta en un falso "completo".
 CURATED_MOTIVOS = {
-    "cinco-tecnologias-que-prometieron-cambiar-todo": (
-        "Auditoria parcial: 3 claims de Meta verificados (2 PARTIALLY TRUE). "
-        "Resto de claims (NFTs, Hyperloop, Google Glass, Segway) pendiente de verificacion completa."
-    ),
     "gobierno-digital-paraguay": (
         "Cierre resumido para corrección del identificador de la Ley 6822 contra "
         "Digesto Legislativo, MEF y SILPY; alcance limitado a ese dato."
     ),
 }
-CURATED_PARTIAL = {
-    "cinco-tecnologias-que-prometieron-cambiar-todo",
-}
+CURATED_PARTIAL = set()
 
 
 def post_data(path):

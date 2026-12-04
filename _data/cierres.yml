@@ -11,11 +11,10 @@ cierres:
   last_modified_at: 2026-08-15
 - slug: 2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo
   research_dir: research_cinco_tech
-  estado: parcial
+  estado: completo
   faltantes: []
-  motivo: 'Auditoria parcial: 3 claims de Meta verificados (2 PARTIALLY TRUE). Resto
-    de claims (NFTs, Hyperloop, Google Glass, Segway) pendiente de verificacion completa.'
-  last_modified_at: 2026-11-28
+  motivo: null
+  last_modified_at: 2026-12-03
 - slug: 2026-05-16-peter-thiel-paraguay-experimento
   research_dir: research_peter_thiel
   estado: completo
