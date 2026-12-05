@@ -48,7 +48,7 @@ La ventaja más obvia de Paraguay es su energía. Itaipú (14.000 MW), Yacyretá
 
 <!-- PILAR:1:INICIO -->
 
-- **[Luces y sombras de la apertura eléctrica en Paraguay]({% post_url 2026-05-27-apertura-sector-electrico-privado-paraguay %})** — El Decreto 6034 y la Ley 7599 habilitan la generación privada de energía renovable.
+- **[Luces y sombras de la apertura eléctrica en Paraguay]({% post_url 2026-05-27-apertura-sector-electrico-privado-paraguay %})** — El Decreto 6034 reglamenta la Ley 7599/2025 y habilita la venta directa de renovables a grandes consumidores, con la ANDE y un regulador aún pendientes.
 - **[Yguazú Digital y la apuesta de Paraguay por convertirse en hub de IA]({% post_url 2026-06-23-yguazu-digital-paraguay-hub-ia-mas-grande-del-mundo %})** — El proyecto con Taiwán, en tres fases: de 10 MW y $200M a 1 GW y $40.000M.
 - **[Lo que la criptominería le cuesta realmente a Paraguay]({% post_url 2026-07-07-criptomineria-paraguay-energia-barata %})** — Paraguay es el cuarto país con mayor minería de bitcoin del mundo.
 - **[Paraguay tiene energía para la IA pero no la red para transportarla]({% post_url 2026-07-08-red-electrica-paraguay-ia %})** — Paraguay tiene 8.760 MW nominales pero su red de transmisión no puede llevarlos a donde se necesitan.
