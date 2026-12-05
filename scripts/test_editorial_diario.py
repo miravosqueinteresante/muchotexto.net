@@ -128,6 +128,40 @@ class EditorialDiarioTests(unittest.TestCase):
 
             self.assertEqual(target.read_text(encoding="utf-8"), "CONTENIDO ORIGINAL")
 
+    def test_genera_editorial_cuando_el_cuerpo_ya_trae_dos_enlaces(self):
+        """Regresión del fallo UnboundLocalError del 5-dic-2026.
+
+        El import local ``import glob, os, re`` dentro de ``if link_count < 2``
+        convertía ``re`` en variable local de toda la función. Si el cuerpo ya
+        traía >=2 ``post_url``, la rama no se ejecutaba y ``re.sub`` fallaba.
+        """
+        body = (
+            "Cuerpo de la editorial con enlaces internos.\n\n"
+            "{% post_url 2026-12-01-uno %} y {% post_url 2026-12-02-dos %}\n"
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            with (
+                patch.object(ed, "POSTS_DIR", tmp),
+                patch.object(
+                    ed,
+                    "write_title",
+                    lambda *a, **k: "Titular de regresion para editorial",
+                ),
+                patch.object(
+                    ed,
+                    "write_meta_description",
+                    lambda *a, **k: "Descripcion de prueba suficientemente larga.",
+                ),
+                patch.object(ed, "add_internal_links", lambda b: b),
+            ):
+                path = ed.save_editorial_post("Titular inicial", body, "2026-12-04")
+
+            self.assertTrue(os.path.exists(path))
+            with open(path, encoding="utf-8") as f:
+                content = f.read()
+            self.assertIn("{% post_url 2026-12-01-uno %}", content)
+            self.assertIn("{% post_url 2026-12-02-dos %}", content)
+
     def test_rechaza_pulso_demasiado_antiguo(self):
         seen = {}
 

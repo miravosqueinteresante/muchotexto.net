@@ -351,7 +351,7 @@ tags: editorial opinion paraguay analisis ia
     # Asegura al menos 2 enlaces internos post_url para pasar la validación de CI
     link_count = body.count('{% post_url')
     if link_count < 2:
-        import glob, os, re
+        import glob  # os y re ya están a nivel de módulo; re-importarlos aquí los volvía locales
         editorial_dir = POSTS_DIR
         # Por fecha del filename, no por mtime (checkout limpio = mtime parejo).
         editorial_files = sorted(
