@@ -90,7 +90,7 @@ Paraguay es el último aliado diplomático de Taiwán en Sudamérica. En un mund
 
 <!-- PILAR:2:FIN -->
 
-## IA, sociedad y trabajo {#ia-sociedad-y-trabajo} {#ia-sociedad-y-trabajo}
+## IA, sociedad y trabajo {#ia-sociedad-y-trabajo}
 
 La inteligencia artificial no son solo algoritmos: son cadenas de suministro humanas, sistemas educativos que necesitan reformarse, y una fuerza laboral que debe decidir qué lugar ocupa en la economía del futuro.
 

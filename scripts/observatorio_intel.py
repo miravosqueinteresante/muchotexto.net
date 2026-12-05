@@ -66,7 +66,9 @@ def section1_pillar_coverage():
         if line.startswith('## ') and not line.startswith('### '):
             if current:
                 pillars.append(current)
-            current = {'name': line[3:].strip(), 'published': 0, 'pending': 0}
+            # Quita el ancla IAL ({#...}) para que el reporte muestre el nombre limpio.
+            name = re.sub(r'\s*\{#[^}]+\}', '', line[3:].strip())
+            current = {'name': name, 'published': 0, 'pending': 0}
             in_prox = False
             continue
 
