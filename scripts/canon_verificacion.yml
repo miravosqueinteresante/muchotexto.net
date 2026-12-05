@@ -36,15 +36,15 @@ claims:
   # ── Energía / demografía (90 días) ─────────────────────────────────────
   - id: consumo_nacional
     categoria: energia
-    fecha_verificacion: "2026-11-23"
+    fecha_verificacion: "2026-12-05"
     caducidad_dias: 90
-    fuente: "ANDE (29.419 GWh en 2025; parcial 2026: 27.407,1 GWh a octubre)"
+    fuente: "ANDE, Balance de Gestión 2025: 29.418,5 GWh (capa datos_publicos: 29.418,538 GWh)"
 
   - id: gcie_potencia
     categoria: energia
-    fecha_verificacion: "2026-11-23"
+    fecha_verificacion: "2026-12-05"
     caducidad_dias: 90
-    fuente: "943,8 MW / 41 empresas = GCIE criptominer?a/blockchain (ago-2026); IA/cloud/HPC pasaron a Res. 52552/2026"
+    fuente: "ABC Color (15-mar-2026 y 3-ago-2026): 41 suministros, 943,8 MW = GCIE criptominería/blockchain; IA/cloud/HPC pasaron a Res. 52552/2026"
 
   - id: tarifa_media_ande
     categoria: tarifas
