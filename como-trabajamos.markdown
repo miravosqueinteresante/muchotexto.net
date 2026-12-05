@@ -181,7 +181,7 @@ Cada artículo registra en sus metadatos una fecha de última modificación (`la
 ## Principios editoriales
 
 1. **Atribución**: toda información que procesamos tiene un origen identificable. No publicamos rumores ni filtraciones anónimas. No atribuimos a una fuente una conclusión que no es suya: si decimos "X concluye que Y", verificamos que Y está realmente en lo que X escribió. Las comparaciones y análisis del editor se presentan como propios, no como de las fuentes.
-2. **Independencia**: no recibimos financiamiento de partidos políticos, gobiernos ni corporaciones para influir en nuestra línea editorial. El sitio se sostiene con publicidad no intrusiva.
+2. **Independencia**: no recibimos financiamiento de partidos políticos, gobiernos ni corporaciones para influir en nuestra línea editorial. El sitio no muestra publicidad por el momento; cuando la incorpore, será no intrusiva.
 3. **Transparencia metodológica**: explicamos cómo producimos cada tipo de contenido y qué rol juega la IA en cada caso.
 4. **Corrección sobre orgullo**: si nos equivocamos, lo corregimos y lo decimos. La credibilidad se construye admitiendo errores.
 5. **Sin sensacionalismo**: no publicamos contenido diseñado exclusivamente para generar clics, indignación o miedo. Buscamos análisis, no viralidad.

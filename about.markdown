@@ -48,7 +48,7 @@ Todos estos análisis forman parte del [cluster de inteligencia artificial en Pa
 
 **Observatorio de inteligencia artificial en Paraguay.** En un mundo de contenido efímero, apostamos por el texto que necesita tiempo para decir lo que tiene que decir. Sin pop-ups, sin muros de pago, sin scroll infinito. Solo texto, datos y análisis.
 
-El sitio se sostiene con publicidad no intrusiva y seguirá siendo un espacio independiente.
+El sitio no muestra publicidad por el momento y seguirá siendo un espacio independiente.
 
 <script type="application/ld+json">
 {

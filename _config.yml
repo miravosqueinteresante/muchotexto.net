@@ -118,9 +118,6 @@ author:
 tags_path: /tags/
 categories_path: /categories/
 google_analytics: G-LLZE5F9CB7
-adsense:
-  client: "ca-pub-1746542023638578"
-  slot: "7369594137"
 pagination:
   enabled: false
   per_page: 5
