@@ -190,13 +190,10 @@ cierres:
   last_modified_at: 2026-11-16
 - slug: 2026-07-17-smart-cities-asuncion-paraguay
   research_dir: research_asuncion
-  estado: parcial
-  faltantes:
-  - gap_report.md
-  - spotcheck.md
-  - findings_*.md
-  motivo: Carpeta identificable con artefactos incompletos; backfill pendiente.
-  last_modified_at: 2026-08-15
+  estado: completo
+  faltantes: []
+  motivo: null
+  last_modified_at: 2026-12-03
 - slug: 2026-07-21-ia-justicia-paraguay
   research_dir: research_ia-justicia
   estado: completo
