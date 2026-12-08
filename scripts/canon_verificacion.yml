@@ -11,27 +11,27 @@ claims:
   # ── Tarifas y energía (30 días: cambian) ──────────────────────────────
   - id: tarifa_gcie
     categoria: tarifas
-    fecha_verificacion: "2026-12-05"
+    fecha_verificacion: "2026-12-08"
     caducidad_dias: 30
-    fuente: "ANDE Res. 49238/2024 (GCIE 30 USD/MWh, vigente para criptominería)"
+    fuente: "ANDE Res. 49238/2024 (GCIE 30 USD/MWh, vigente para criptominería; contrato tope 31-dic-2027)"
 
   - id: tarifa_ia
     categoria: tarifas
-    fecha_verificacion: "2026-12-05"
+    fecha_verificacion: "2026-12-08"
     caducidad_dias: 30
-    fuente: "ANDE Res. 52552/2026 (IA 220 kV: 48,91 USD/MWh; 23 kV: 56,39)"
+    fuente: "ANDE Res. 52552/2026 (IA 220 kV: 48,91 USD/MWh; 23 kV: 56,39; sin cambios al 8-dic-2026)"
 
   - id: demanda_electrica
     categoria: energia
-    fecha_verificacion: "2026-11-23"
+    fecha_verificacion: "2026-12-08"
     caducidad_dias: 30
-    fuente: "ANDE (+16% acumulado a octubre 2026; +17,9% fue a agosto)"
+    fuente: "ANDE: +16% acumulado ene-oct 2026 (27.407,1 GWh; +17,9% fue a agosto; último dato publicado, 16-nov-2026)"
 
   - id: itaipu_acuerdo_tarifario
     categoria: itaipu
-    fecha_verificacion: "2026-11-23"
+    fecha_verificacion: "2026-12-08"
     caducidad_dias: 30
-    fuente: "Acuerdo tarifario 2024-2026 (19,28 USD/kW-mes), vence 31-dic-2026; sin nuevo acuerdo al 23-nov-2026"
+    fuente: "Acuerdo tarifario 2024-2026 (19,28 USD/kW-mes), vence 31-dic-2026; sin nuevo acuerdo al 8-dic-2026; reunión Paraguay-Brasil en Brasilia el 16-dic-2026"
 
   # ── Energía / demografía (90 días) ─────────────────────────────────────
   - id: consumo_nacional

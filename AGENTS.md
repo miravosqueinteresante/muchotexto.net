@@ -183,7 +183,7 @@ fecha_publicacion, fecha_extraccion, metodo_extraccion, estado_verificacion
 
 **Canon de datos (dos capas, sin conflicto):**
 1. **Serie del conector** (generación, suministro, pérdidas, clientes, consumo) → se sincroniza desde datos-publicos; NO se edita a mano.
-2. **Canon editorial verificado** (tarifas GCIE e IA, timeline de decretos, proyección Ceare, distinciones, consumo por categoría) → vive en `_data/energia.yml` contra AGENTS.md; se re-verifica cada 30 días (última: 23-nov-2026; próxima: 23-dic-2026).
+2. **Canon editorial verificado** (tarifas GCIE e IA, timeline de decretos, proyección Ceare, distinciones, consumo por categoría) → vive en `_data/energia.yml` contra AGENTS.md; se re-verifica cada 30 días (última: 8-dic-2026; próxima: 7-ene-2027).
 
 **Entidades energéticas con datos:** `ande`, `itaipu`, `yacyreta` tienen `datos_url` en `_data/entities.yml` y sección "Datos verificados" en sus páginas. Para crear/editar la página de una entidad, regenerar con `python scripts/build_entities.py` (nunca a mano).
 
@@ -347,7 +347,7 @@ Fuentes: ABC Color, El Nacional, ANDE.
 
 - **Suspensión**: 1 de abril de 2025 por escándalo de espionaje ABIN (Brasil espió a funcionarios paraguayos).
 - **Reanudación**: noviembre 2025, tras entrega del informe confidencial brasileño. Confirmado por Félix Sosa (ANDE).
-- **Estado actual (23-nov-2026)**: conversaciones reanudadas pero sin nuevo Anexo C firmado. El acuerdo tarifario 2024-2026 (USD 19,28/kW-mes) vence el **31-dic-2026**; al 23-nov-2026 no hay renovación, prórroga ni nuevo acuerdo. Paraguay busca un acuerdo tarifario de hasta 5 años y quiere cerrar la tarifa antes de fin de año, con el Anexo C en 2027. La declaración de Peña (La Nación, 4-oct-2026) es histórica: fue destituido el 6-nov-2026.
+- **Estado actual (8-dic-2026)**: conversaciones reanudadas pero sin nuevo Anexo C firmado. El acuerdo tarifario 2024-2026 (USD 19,28/kW-mes) vence el **31-dic-2026**; al 8-dic-2026 no hay renovación, prórroga ni nuevo acuerdo. Paraguay y Brasil acordaron una nueva ronda en Brasilia el **16-dic-2026** (Lula-Alliana, 4-dic) y la intención declarada es definir la tarifa antes de fin de año, con el Anexo C en 2027. La declaración de Peña (La Nación, 4-oct-2026) es histórica: fue destituido el 6-nov-2026.
 - **NO decir** "congelada desde abril 2025" ni "Anexo C vence en 2027". Lo congelado fue hasta noviembre 2025; lo que vence es el acuerdo tarifario, no el Anexo.
 - **Ingresos de Paraguay por Itaipú (tarifa 2024-2026)**: **USD 1.250 millones/año** = **280 regalías + 650 inversión social + 265 compensación por cesión de energía + 53 utilidades de capital/ANDE**. Fuente: anuncio oficial 9-may-2024 (Presidencia/Itaipú; Diario HOY, Última Hora, MRE). Es una **proyección**: lo efectivamente percibido en 2024 fue **USD 880,9M** (EEFF margen brasileña, ÚH 13-abr-2025); las transferencias directas al Estado bajo el Anexo C (regalías + cesión + pagos ANDE) sumaron **USD 549M**.
 - **NO usar** "USD 1.000 millones" (= 315 + 650, error aritmético) ni el desglose "315 regalías + 650 inversión social y compensación" (fusiona dos componentes y omite 265 + 53). Las regalías oficiales son **280**, no 315,1 (esa variante es de prensa sin fuente primaria).
@@ -410,7 +410,7 @@ Fuentes: AGENTS.md (claims pre-verificados), ABC Color, ANDE, BCP, BACN, Banco M
 
 #### Regulación y leyes
 - **Anexo C: suspendido abr 2025, reanudado nov 2025**: TRUE. Verificado en AGENTS.md.
-- **Acuerdo tarifario vence 31-dic-2026**: TRUE. Verificado en AGENTS.md; sin nuevo acuerdo al 23-nov-2026.
+- **Acuerdo tarifario vence 31-dic-2026**: TRUE. Verificado en AGENTS.md; sin nuevo acuerdo al 8-dic-2026; reunión de negociación prevista en Brasilia el 16-dic-2026.
 - **Ley 7547/2025 reforma Ley de Maquila**: VERIFICADO (27-ago-2026). BACN tiene la norma: "Ley Nº 7547/2025 / DEL RÉGIMEN DE MAQUILA", promulgada y publicada el 08-09-2025. Reemplaza a la Ley 1064/97. URL BACN: https://www.bacn.gov.py/leyes-paraguayas/12853/ley-n-75472025-del-regimen-de-maquila. Confirma tributo único del 1% sobre valor agregado nacional o factura de exportación (el mayor), maquila de servicios, duración máxima de 20 años, devolución de IVA (tope 0,5% para servicios), modalidades shelter/capacidad ociosa. Además existe la Ley 7548/2025 (incentivos fiscales a inversiones) y la Ley 7546/2025 (ensamblaje), según la Cámara de Comercio Paraguay-Brasil.
 - **Paraguay sin regulación específica para data centers**: TRUE. Verificado en AGENTS.md ("sin regulación específica. Ley 294/1993 de EIA aplica genéricamente, nunca aplicada al sector").
 
@@ -449,7 +449,7 @@ Fuentes: texto íntegro "PRELIMINAR VMME" (energia.paraguay.gov.py / drive.mitic
 - **Cita Oxilia (15-ago)**: "juez y parte" es cita directa suya. El ente regulador debe ser "técnico e independiente del poder político".
 - **UIP/Feprinco**: sin declaración verificada sobre el proyecto. NO atribuirles posición.
 
-### Tarifas ANDE — GCIE y nuevo régimen para IA (verificado 23-nov-2026)
+### Tarifas ANDE — GCIE y nuevo régimen para IA (verificado 8-dic-2026)
 
 Fuentes: Resolución ANDE 49238/2024, Resolución ANDE P/N° 52552/2026, Pliego de Tarifas Nº 21, ABC Color (23-oct, 24-oct, 1-nov y 4-nov-2026), decretos presidenciales (5306, 5307, 5860, 5861).
 
@@ -477,7 +477,7 @@ Fuentes: ABC Color / Silvana Bogarín (9-ago-2026), estudio Ceare (UBA, con apoy
 - **Acuerdo Operativo Itaipú 2007**: expira 31-dic-2026 (renovado 2024-2026 por entendimiento del 16-abr/9-may-2024). Beneficio ~US$200M/año; desde 2027 la ANDE contratará toda su necesidad de potencia y podrá vender sobrante en Brasil (aún no vendió 1 kWh). NO confundir con Anexo C (reanudado nov-2025) ni con acuerdo tarifario (19,28, vence 31-dic-2026).
 - **Plan Maestro ANDE 2024-2043**: ~800 MW/año promedio de generación fotovoltaica. Primera licitación: planta solar Loma Plata (Chaco), anunciada mayo-2026. AGO-2026: ninguna planta utility-scale en operación — usar "la primera licitación se anunció en mayo de 2026", NO "no hay ningún proyecto".
 
-**Recordatorio de mantenimiento:** re-verificar la tarifa de ANDE cada 30 días. Última verificación: 23-nov-2026 (Res. 52552/2026 vigente; GCIE 30 sigue para criptominería). Próxima: 23-dic-2026. Si cambia, actualizar `_data/energia.yml`, `_includes/calculadora-energetica.html` y `calculadora-energetica.markdown` en menos de 48h.
+**Recordatorio de mantenimiento:** re-verificar la tarifa de ANDE cada 30 días. Última verificación: 8-dic-2026 (Res. 52552/2026 vigente; GCIE 30 sigue para criptominería). Próxima: 7-ene-2027. Si cambia, actualizar `_data/energia.yml`, `_includes/calculadora-energetica.html` y `calculadora-energetica.markdown` en menos de 48h.
 
 ### Tarifas eléctricas internacionales para data centers (verificado ago 2026)
 

@@ -229,7 +229,7 @@ last_modified_at: 2026-11-23
 <div class="dash-page">
 <div class="dash">
 
-<p class="dash-eyebrow"><span class="dash-dot"></span>Datos verificados · actualizado 23 de noviembre de 2026</p>
+<p class="dash-eyebrow"><span class="dash-dot"></span>Datos verificados · actualizado 8 de diciembre de 2026</p>
 
 <p class="dash-intro">El pulso eléctrico de la economía de IA en Paraguay, en un solo lugar. Potencia reservada para data centers y criptominería, la tarifa del consumo intensivo y el consumo nacional que la sostiene. Cada cifra sale de <a href="/radar-legislativo/">fuentes oficiales</a> verificadas, no de estimaciones propias.</p>
 
@@ -346,7 +346,7 @@ last_modified_at: 2026-11-23
   </ul>
 </div>
 
-<p class="dash-disclaimer">Este tablero se re-verifica contra fuentes oficiales cada 30 días (última revisión: 23 de noviembre de 2026). Es una instantánea estática, no un feed en tiempo real. Complementa el <a href="/radar-legislativo/">radar legislativo</a> (estado de las normas) y la <a href="/calculadora-energetica/">calculadora de costo energético</a> (comparación internacional).</p>
+<p class="dash-disclaimer">Este tablero se re-verifica contra fuentes oficiales cada 30 días (última revisión: 8 de diciembre de 2026). Es una instantánea estática, no un feed en tiempo real. Complementa el <a href="/radar-legislativo/">radar legislativo</a> (estado de las normas) y la <a href="/calculadora-energetica/">calculadora de costo energético</a> (comparación internacional).</p>
 
 {% include datos-verificados.html entidad="ande" %}
 
