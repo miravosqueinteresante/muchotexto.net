@@ -201,7 +201,7 @@ cierres:
   estado: completo
   faltantes: []
   motivo: null
-  last_modified_at: 2026-08-15
+  last_modified_at: 2026-12-12
 - slug: 2026-07-25-cadena-valor-data-center
   research_dir: research_cadena-valor-data-center
   estado: completo
@@ -315,7 +315,7 @@ cierres:
   estado: completo
   faltantes: []
   motivo: null
-  last_modified_at: 2026-09-25
+  last_modified_at: 2026-12-12
 - slug: 2026-09-26-cervepar-ia-algoritmo-vende-humano-decide
   research_dir: research_cervepar
   estado: completo

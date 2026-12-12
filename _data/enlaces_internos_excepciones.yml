@@ -3,21 +3,8 @@
 # falla si una excepción queda obsoleta (el post ya cumple o no existe) o si
 # falta motivo/tarea. NO agregar entradas para posts con cierre parcial: esos
 # ya están congelados por el manifiesto `_data/cierres.yml`.
-excepciones:
-  - slug: 2026-07-24-ecommerce-logistica-paraguay
-    motivo: >-
-      Deuda previa a este gate: además del segundo enlace, le falta el bloque
-      TL;DR, tiene 1.428 palabras (mínimo 1.500) y seis URLs de homepage que
-      bloquean el validador. Modificarlo exige corregir esa deuda con fuentes
-      específicas verificadas, no solo insertar un enlace.
-    tarea: >-
-      Backfill long-form de e-commerce: TL;DR, extensión y sustitución de
-      homepages por URLs concretas, con fact-check antes del commit.
-  - slug: 2026-09-25-paraguay-investor-pass-residencia-inversores
-    motivo: >-
-      Deuda previa a este gate: dos URLs de homepage bloquean el validador
-      (seprelad.gov.py/?page_id=2039 y gob.ec). Requieren fuentes concretas
-      verificadas antes de volver a tocar el artículo.
-    tarea: >-
-      Sustituir las dos homepages por URLs de normas/convenios específicos,
-      verificarlas y recién entonces agregar el segundo enlace interno.
+#
+# Sin deuda abierta desde el 11-dic-2026: se resolvieron e-commerce (TL;DR,
+# extensión, 9 fuentes específicas) e investor-pass (2 fuentes específicas y
+# segundo enlace contextual).
+excepciones: []
