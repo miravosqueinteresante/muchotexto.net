@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay tiene los datos judiciales que la IA necesita"
 seo_title: "Los datos judiciales que la IA necesita"
 date: 2026-07-21
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 4
 resumen: "El país digitalizó sus 18 jurisdicciones pero ningún tribunal usa IA. Qué puede aprender de COMPAS, Prometea y VICTOR."
@@ -12,6 +12,12 @@ description: "Paraguay digitalizó sus tribunales pero todavía no usa inteligen
 ---
 
 En 2016, mientras el mundo se escandalizaba con el algoritmo COMPAS —una herramienta que predecía el doble de falsos reincidentes entre acusados negros que entre blancos—, Paraguay inauguraba su Expediente Judicial Electrónico con una Acordada de la Corte Suprema. Diez años después, el país digitalizó sus 18 circunscripciones judiciales. Pero en esos diez años, ningún tribunal paraguayo ha usado inteligencia artificial para tomar una sola decisión. La pregunta ya no es si eso va a cambiar. Es si Paraguay va a aprender de los errores que otros ya cometieron antes de apretar el botón.
+
+> **En resumen:**
+> - Paraguay digitalizó sus **18 circunscripciones judiciales** con el Expediente Judicial Electrónico desde 2016, pero **ningún tribunal usa IA** para decidir.
+> - Los casos de referencia son mixtos: **COMPAS** mostró sesgo y 61% de precisión; **Prometea** (Argentina), **PretorIA** (Colombia) y **VICTOR** (Brasil) asisten al juez sin reemplazarlo.
+> - Antes de implementar IA faltan **supervisión humana, validez probatoria, transparencia, formación y auditoría independiente**; la Ley 7593/2025 entra en vigencia recién en 2027.
+> - La base de datos ya existe: lo que falta es la **regulación** y la humildad de no importar solo el algoritmo.
 
 Paraguay no parte de cero. El Poder Judicial viene de una década de transformación digital que creó exactamente el tipo de infraestructura que la IA necesita para funcionar: datos judiciales estructurados, firmas digitales, presentaciones en línea y notificaciones electrónicas. Esa base de datos es el insumo más valioso para cualquier sistema de IA. El problema es que nadie la está usando con ese propósito.
 

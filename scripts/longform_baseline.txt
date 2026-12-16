@@ -15,7 +15,6 @@
 2026-07-10-que-es-un-data-center-paraguay-ia	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
 2026-07-10-talento-tech-paraguay-ia	Articulo long-form demasiado corto: N palabras (minimo N.N)
 2026-07-10-talento-tech-paraguay-ia	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
-2026-07-21-ia-justicia-paraguay	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
 2026-07-25-cadena-valor-data-center	'research_cadena-valor-data-center/gap_report.md' vacio o incompleto (N lineas utiles)
 2026-07-25-cadena-valor-data-center	'research_cadena-valor-data-center/spotcheck.md' vacio o incompleto (N lineas utiles)
 2026-07-25-cadena-valor-data-center	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
