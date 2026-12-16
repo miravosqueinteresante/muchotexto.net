@@ -1,0 +1,24 @@
+# Deuda congelada del barrido --all: slug<TAB>hallazgo normalizado.
+# Se paga artículo por artículo; al corregir un hallazgo, eliminar su línea.
+2026-05-13-ciberhumanidad	Articulo long-form demasiado corto: N palabras (minimo N.N)
+2026-05-13-ciberhumanidad	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-05-13-ciberhumanidad	Falta la seccion de Fuentes ('## Fuentes' o '**Fuentes:**')
+2026-05-18-tokenizacion-del-agro-paraguay	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-05-27-ia-cuesta-mas-que-humanos-burbuja	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-06-23-yguazu-digital-paraguay-hub-ia-mas-grande-del-mundo	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-07-01-de-la-soja-al-silicio-matriz-exportadora-paraguay	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-07-07-criptomineria-paraguay-energia-barata	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-07-08-red-electrica-paraguay-ia	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-07-10-fintech-paraguay-ecosistema	Articulo long-form demasiado corto: N palabras (minimo N.N)
+2026-07-10-fintech-paraguay-ecosistema	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-07-10-fintech-paraguay-ecosistema	Fuentes externas insuficientes: N (minimo N)
+2026-07-10-que-es-un-data-center-paraguay-ia	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-07-10-talento-tech-paraguay-ia	Articulo long-form demasiado corto: N palabras (minimo N.N)
+2026-07-10-talento-tech-paraguay-ia	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-07-21-ia-justicia-paraguay	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-07-25-cadena-valor-data-center	'research_cadena-valor-data-center/gap_report.md' vacio o incompleto (N lineas utiles)
+2026-07-25-cadena-valor-data-center	'research_cadena-valor-data-center/spotcheck.md' vacio o incompleto (N lineas utiles)
+2026-07-25-cadena-valor-data-center	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
+2026-07-25-cadena-valor-data-center	Fuentes con URL de homepage (bloqueante): https://uptimeinstitute.com/, https://www.datacenterdynamics.com/, https://hivedigitaltechnologies.com/, https://www.se.com/, https://www.nvidia.com/, https://www.cbre.com/. Usar la URL específica o agregar el dominio a scripts/url_homepage_allowlist.txt si la portada ES la fuente primaria.
+2026-08-05-paraguay-2040-futuro-datos	'research_paraguay-N-futuro-datos/spotcheck.md' vacio o incompleto (N lineas utiles)
+2026-08-05-paraguay-2040-futuro-datos	Fuentes con URL de homepage (bloqueante): https://www.ine.gov.py/, https://www.hivedigitaltechnologies.com/, https://www.worldbank.org/, https://www.bacn.gov.py/, https://www.bcp.gov.py/, https://www.cier.org/. Usar la URL específica o agregar el dominio a scripts/url_homepage_allowlist.txt si la portada ES la fuente primaria.

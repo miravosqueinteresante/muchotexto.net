@@ -109,5 +109,116 @@ class TestGateManifiesto(unittest.TestCase):
         self.assertNotIn("Manifiesto:", output)
 
 
+class TestBarridoCompleto(unittest.TestCase):
+    """--all valida TODOS los posts, no solo los cambiados (cierre del gap de CI)."""
+
+    def setUp(self):
+        self.root = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.root, True)
+        (self.root / "_posts").mkdir()
+        (self.root / "_data").mkdir()
+        (self.root / "_data" / "cierres.yml").write_text(
+            "cierres:\n- slug: 2026-01-01-analisis-viejo\n  estado: completo\n"
+            "  research_dir: research_viejo\n",
+            encoding="utf-8",
+        )
+        original = clp.ROOT
+        clp.ROOT = self.root
+        self.addCleanup(setattr, clp, "ROOT", original)
+
+    def _post(self, name: str, text: str) -> Path:
+        path = self.root / "_posts" / name
+        path.write_text(text, encoding="utf-8")
+        return path
+
+    def run_main(self, *args):
+        original = sys.argv
+        sys.argv = ["check_longform_process.py", *args]
+        self.addCleanup(setattr, sys, "argv", original)
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = clp.main()
+        return code, out.getvalue()
+
+    def test_all_valida_posts_no_cambiados(self):
+        # Sin título: validate_publish lo rechaza. Sin --all, git no reporta cambios.
+        self._post("2026-01-01-analisis-viejo.md", "---\ncategories: articulos\n---\nCuerpo.\n")
+        code, output = self.run_main("--all")
+        self.assertEqual(code, 1, output)
+        self.assertIn("titulo", output.lower())
+
+    def test_all_no_exige_carpeta_local_si_el_manifiesto_esta_completo(self):
+        self._post(
+            "2026-01-01-analisis-viejo.md",
+            "---\ntitle: \"Un analisis viejo\"\ncategories: articulos\n---\nCuerpo.\n",
+        )
+        code, output = self.run_main("--all")
+        self.assertNotIn("falta la carpeta", output)
+
+    def test_all_no_hace_health_check_de_urls(self):
+        # El barrido completo valida estructura, no salud de URLs (red, 5 s por URL).
+        self._post(
+            "2026-01-01-analisis-viejo.md",
+            "---\ntitle: \"Un analisis viejo\"\ncategories: articulos\n---\n"
+            "Cuerpo.\n\n## Fuentes\n\n1. [Fuente](https://example.com/nota)\n",
+        )
+        with mock.patch("urllib.request.urlopen") as urlopen:
+            self.run_main("--all")
+        urlopen.assert_not_called()
+
+    def _baseline(self, lines: list[str]) -> Path:
+        path = self.root / "scripts" / "longform_baseline.txt"
+        path.parent.mkdir(exist_ok=True)
+        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        return path
+
+    def test_all_con_baseline_acepta_deuda_conocida(self):
+        self._post("2026-01-01-analisis-viejo.md", "---\ncategories: articulos\n---\nCuerpo.\n")
+        self._baseline(["2026-01-01-analisis-viejo\tNo se encontro titulo en el frontmatter"])
+        code, output = self.run_main("--all")
+        self.assertEqual(code, 0, output)
+        self.assertIn("deuda congelada", output.lower())
+
+    def test_all_con_baseline_bloquea_hallazgo_nuevo(self):
+        self._post("2026-01-01-analisis-viejo.md", "---\ncategories: articulos\n---\nCuerpo.\n")
+        self._baseline(["2026-01-01-analisis-viejo\tOtra cosa distinta"])
+        code, output = self.run_main("--all")
+        self.assertEqual(code, 1, output)
+        self.assertIn("titulo", output.lower())
+
+    def test_write_baseline_registra_hallazgos_actuales(self):
+        self._post("2026-01-01-analisis-viejo.md", "---\ncategories: articulos\n---\nCuerpo.\n")
+        code, output = self.run_main("--all", "--write-baseline")
+        self.assertEqual(code, 0, output)
+        saved = (self.root / "scripts" / "longform_baseline.txt").read_text(encoding="utf-8")
+        self.assertIn("2026-01-01-analisis-viejo\tNo se encontro titulo en el frontmatter", saved)
+
+    def test_all_no_depende_del_contexto_de_ultimos_posts(self):
+        # La regla de preguntas compara con los últimos 3 posts: en un barrido
+        # completo eso cambia cada día y rompería CI sin cambios reales.
+        import validate_publish as vp
+
+        self._post(
+            "2026-01-01-analisis-viejo.md",
+            "---\ntitle: \"¿Qué pasa con la IA?\"\ncategories: articulos\n---\nCuerpo.\n",
+        )
+        with mock.patch.object(vp, "get_last_n_posts", return_value=[{"title": "¿Otra pregunta?"}]):
+            code, output = self.run_main("--all")
+        self.assertNotIn("Titulo usa pregunta", output)
+
+    def test_all_no_informa_baseline_resuelto_sin_artefactos_locales(self):
+        # En CI no hay research_*: una entrada ausente no significa "resuelta".
+        self._post("2026-01-02-noticia.md", "---\ncategories: noticias\n---\nCuerpo.\n")
+        self._baseline(["2026-01-01-analisis-viejo\tNo se encontro titulo en el frontmatter"])
+        code, output = self.run_main("--all")
+        self.assertEqual(code, 0, output)
+        self.assertNotIn("ya resueltas", output)
+
+    def test_all_ignora_posts_que_no_son_articulos(self):
+        self._post("2026-01-02-noticia.md", "---\ncategories: noticias\n---\nCuerpo.\n")
+        code, output = self.run_main("--all")
+        self.assertEqual(code, 0, output)
+
+
 if __name__ == "__main__":
     unittest.main()

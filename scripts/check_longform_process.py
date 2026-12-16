@@ -4,7 +4,12 @@
 Uso:
     python scripts/check_longform_process.py --staged
     python scripts/check_longform_process.py --range <before> <after>
+    python scripts/check_longform_process.py --all
     python scripts/check_longform_process.py _posts/archivo.md
+
+`--all` barre todos los posts (no solo los cambiados) y se usa en CI:
+valida la estructura contra el manifiesto `_data/cierres.yml` sin exigir
+las carpetas `research_*` locales, que no se versionan.
 
 No valida la verdad de los datos; valida que el proceso deje evidencia.
 La verdad sigue requiriendo fact-check humano/agente.
@@ -44,6 +49,49 @@ def changed_posts(args: argparse.Namespace) -> tuple[list[str], set[str]]:
         new = set(git("diff", "--name-only", "--diff-filter=A", before, after, "--", "_posts/"))
         return posts, new
     return args.paths, set()
+
+
+def all_posts() -> list[str]:
+    """Todos los posts del repo, para el barrido completo de CI."""
+    return [
+        str(path.relative_to(ROOT))
+        for path in sorted((ROOT / "_posts").glob("*.md"))
+    ]
+
+
+BASELINE_REL = Path("scripts") / "longform_baseline.txt"
+
+
+def baseline_path() -> Path:
+    return ROOT / BASELINE_REL
+
+
+def finding_key(error: str) -> str:
+    """Normaliza un hallazgo para el baseline: sin prefijo y sin números volátiles."""
+    message = re.sub(r"^(Formato|Proceso):\s*", "", error)
+    return re.sub(r"\d+", "N", message).strip()
+
+
+def load_baseline() -> set[str]:
+    path = baseline_path()
+    if not path.exists():
+        return set()
+    entries = set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line and not line.startswith("#") and "\t" in line:
+            entries.add(line)
+    return entries
+
+
+def write_baseline(entries: set[str]) -> None:
+    path = baseline_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    header = (
+        "# Deuda congelada del barrido --all: slug<TAB>hallazgo normalizado.\n"
+        "# Se paga artículo por artículo; al corregir un hallazgo, eliminar su línea.\n"
+    )
+    path.write_text(header + "\n".join(sorted(entries)) + "\n", encoding="utf-8")
 
 
 def category(text: str) -> str:
@@ -86,19 +134,22 @@ def findings_chars(directory: Path) -> int:
     return total
 
 
-def check_post(path: Path, is_new: bool, require_local: bool = True) -> list[str]:
+def check_post(path: Path, is_new: bool, require_local: bool = True, check_urls: bool = True, ultimos_3: list[dict] | None = None) -> list[str]:
     errors: list[str] = []
     text = path.read_text(encoding="utf-8", errors="ignore")
     if "articulos" not in category(text):
         return errors
 
+    from validate_publish import get_last_n_posts
+    recent = get_last_n_posts(3) if ultimos_3 is None else ultimos_3
+
     if path.stem in NON_ANALYSIS:
         # Ensayo/bienvenida: no es análisis, no exige research_* ni plantilla
         # long-form. Se mantienen los chequeos generales de validate_publish.
         try:
-            from validate_publish import check_post as validate_post, get_last_n_posts
+            from validate_publish import check_post as validate_post
             validation_errors, _ = validate_post(
-                str(path), get_last_n_posts(3), require_cierre=False
+                str(path), recent, require_cierre=False, check_urls=check_urls
             )
             return [f"Formato: {error}" for error in validation_errors]
         except Exception as exc:
@@ -133,8 +184,8 @@ def check_post(path: Path, is_new: bool, require_local: bool = True) -> list[str
             errors.append(f"Proceso: '{rel}/findings_*.md' vacio o demasiado corto")
 
     try:
-        from validate_publish import check_post as validate_post, get_last_n_posts
-        validation_errors, _ = validate_post(str(path), get_last_n_posts(3), require_cierre=local)
+        from validate_publish import check_post as validate_post
+        validation_errors, _ = validate_post(str(path), recent, require_cierre=local, check_urls=check_urls)
         errors.extend(f"Formato: {error}" for error in validation_errors)
     except Exception as exc:
         errors.append(f"Formato: no se pudo ejecutar validate_publish ({exc})")
@@ -147,18 +198,44 @@ def main() -> int:
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--staged", action="store_true")
     group.add_argument("--range", nargs=2, metavar=("BEFORE", "AFTER"))
+    group.add_argument("--all", action="store_true")
+    parser.add_argument("--write-baseline", action="store_true")
     parser.add_argument("paths", nargs="*")
     args = parser.parse_args()
-    if not args.staged and not args.range and not args.paths:
-        parser.error("indica --staged, --range o al menos un post")
+    if not args.staged and not args.range and not args.all and not args.paths:
+        parser.error("indica --staged, --range, --all o al menos un post")
+    if args.write_baseline and not args.all:
+        parser.error("--write-baseline solo tiene sentido con --all")
 
-    posts, new = changed_posts(args)
+    if args.all:
+        posts, new = all_posts(), set()
+    else:
+        posts, new = changed_posts(args)
     errors: list[str] = []
+    findings: list[tuple[str, str]] = []
     for raw in posts:
         path = ROOT / raw
         if path.suffix != ".md" or not path.exists():
             continue
-        errors.extend(check_post(path, raw in new, require_local=not bool(args.range)))
+        for error in check_post(path, raw in new, require_local=not (args.range or args.all), check_urls=not args.all, ultimos_3=[] if args.all else None):
+            findings.append((path.stem, error))
+
+    if args.all:
+        current = {f"{slug}\t{finding_key(error)}" for slug, error in findings}
+        if args.write_baseline:
+            write_baseline(current)
+            print(f"Baseline: {len(current)} hallazgo(s) guardados en {BASELINE_REL.as_posix()}.")
+            findings = []
+        else:
+            baseline = load_baseline()
+            known = current & baseline
+            resolved = baseline - current
+            if known:
+                print(f"Deuda congelada: {len(known)} hallazgo(s) conocidos del baseline.")
+            if resolved and any(ROOT.glob("research_*")):
+                print(f"Baseline con {len(resolved)} entrada(s) ya resueltas: quitar del archivo.")
+            findings = [(slug, error) for slug, error in findings if f"{slug}\t{finding_key(error)}" not in baseline]
+    errors.extend(f"{slug}: {error}" for slug, error in findings)
 
     # CI no tiene research_*/ (está en .gitignore): la deriva se bloquea solo en local,
     # y un checkout limpio no debe quedar impedido ni tentado a regenerar a ciegas.

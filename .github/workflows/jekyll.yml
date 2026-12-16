@@ -22,7 +22,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     # Solo buildear por workflow_run si la generacion termino bien; push/schedule/dispatch siempre.
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     steps:
@@ -52,6 +52,8 @@ jobs:
             BASE="HEAD^"
           fi
           python scripts/check_longform_process.py --range "$BASE" "${{ github.sha }}"
+          echo "== Proceso long-form: barrido completo (ratchet sobre baseline) =="
+          python scripts/check_longform_process.py --all
           echo "== Auditar consistencia =="
           python scripts/audit_consistency.py
           python scripts/selftest_auditor.py

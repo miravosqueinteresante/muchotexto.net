@@ -285,7 +285,7 @@ def check_cierre(post_path: str) -> list[str]:
     return errors
 
 
-def check_post(post_path: str, ultimos_3: list[dict], require_cierre: bool = True) -> tuple[list[str], list[str]]:
+def check_post(post_path: str, ultimos_3: list[dict], require_cierre: bool = True, check_urls: bool = True) -> tuple[list[str], list[str]]:
     errors = []
     warnings = []
     content = read_file(post_path)
@@ -407,7 +407,7 @@ def check_post(post_path: str, ultimos_3: list[dict], require_cierre: bool = Tru
     # === URL HEALTH CHECK (solo en modo --check) ===
     urls = re.findall(r'\((https?://[^\)]+)\)', body)
     external_urls = [u for u in urls if 'muchotexto.net' not in u]
-    if external_urls:
+    if check_urls and external_urls:
         try:
             import urllib.request
             import ssl
