@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay tiene más fintechs que bancos y recién empieza"
 seo_title: "Paraguay tiene más fintechs que bancos"
 date: 2026-07-10
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 4
 resumen: "El ecosistema fintech paraguayo, las leyes 7503 y 7572, y la inclusión financiera."
@@ -16,6 +16,12 @@ En junio de 2025, el sistema de pagos instantáneos de Paraguay registró 28 mil
 Paraguay tiene un sistema bancario concentrado y más de cien empresas fintech registradas o en operación. La Cámara Paraguaya de Fintech, fundada en 2018, ya reúne a más de 120 miembros. El ecosistema crece a más del 40% anual, impulsado por dos leyes aprobadas en 2025 y una oportunidad demográfica que pocos países de la región tienen: el 39% de los adultos paraguayos no tiene acceso al sistema financiero formal.
 
 Este artículo es un mapa del ecosistema fintech paraguayo: qué es, quiénes son los actores, cómo se regula y por qué Paraguay tiene condiciones para convertirse en un laboratorio financiero regional.
+
+> **En resumen:**
+> - En junio de 2025 el sistema de pagos instantáneos procesó **28 millones de transacciones** y 13,9 millones de pagos QR; en 2024 movió USD 10.600M.
+> - Paraguay tiene **más de 100 fintechs** (120+ miembros de la cámara) y un sistema bancario concentrado; el **39% de los adultos** sigue sin acceso formal.
+> - Dos leyes de 2025 cambiaron las reglas: la **7503** (Sistema Nacional de Pagos e interoperabilidad) y la **7572** (valores en blockchain).
+> - Crece a más del **40% anual** desde una base chica: representa el **0,98%** de las fintechs de América Latina, y aún no hay open banking ni una Ley Fintech integral.
 
 ## Cien empresas en busca de dos millones de clientes sin cuenta
 
@@ -33,7 +39,7 @@ El ecosistema fintech paraguayo cambió de velocidad en 2025 con dos leyes que, 
 
 La primera fue la Ley 7503/2025, que creó el Sistema Nacional de Pagos. La ley expandió la supervisión del Banco Central del Paraguay (BCP), que hasta entonces solo supervisaba bancos y entidades financieras tradicionales, a todos los actores del ecosistema de pagos, incluyendo fintechs que hasta entonces operaban sin regulación específica. También obligó a la interoperabilidad entre sistemas: las billeteras digitales, los bancos y los procesadores deben poder comunicarse entre sí. En la práctica, esto permitió que un usuario de Tigo Money pueda enviar dinero a un usuario de Personal Pay sin pasar por un banco tradicional.
 
-La segunda fue la Ley 7572/2025, que reformó el mercado de valores. Su artículo 73 reconoce los valores emitidos mediante tecnología de registro distribuido (blockchain). Esto habilitó la tokenización de activos —desde deuda corporativa hasta granos y ganado— como instrumentos financieros sujetos a supervisión de la Superintendencia de Valores.
+La segunda fue la [Ley 7572/2025](https://www.bacn.gov.py/leyes-paraguayas/13047/ley-n-7572-mercado-de-valores), que reformó el mercado de valores. Su artículo 73 reconoce los valores emitidos mediante tecnología de registro distribuido (blockchain). Esto habilitó la tokenización de activos —desde deuda corporativa hasta granos y ganado— como instrumentos financieros sujetos a supervisión de la Superintendencia de Valores.
 
 Antes de estas leyes, el sector fintech en Paraguay operaba en un vacío regulatorio parcial. Las empresas de pagos digitales funcionaban sin un marco claro de licenciamiento. Los proveedores de servicios de crédito digital operaban sin supervisión del BCP y los límites entre lo que era una billetera, un procesador y un banco eran difusos. Los préstamos entre particulares (crowdlending) se movían en una zona gris. La falta de regulación permitía innovar rápido, pero también limitaba el crecimiento: sin reglas claras, los inversores institucionales no entran y los bancos internacionales no se integran.
 
@@ -45,13 +51,15 @@ Las cooperativas son particularmente importantes en el financiamiento agrícola,
 
 ## Lo que falta y lo que viene
 
-El ecosistema fintech paraguayo crece rápido pero arranca de una base pequeña en términos absolutos. Paraguay representa apenas el 0,98% del total de startups fintech de América Latina. Brasil concentra el 24%, México el 20%. La diferencia no es solo de tamaño de mercado: es de madurez regulatoria. Brasil tiene Pix, el sistema de pagos instantáneos más exitoso del mundo. México tiene su propia Ley Fintech desde 2018. Chile y Colombia tienen sandboxes regulatorios. Paraguay tiene un sandbox desde 2022, pero con pocos proyectos, y aún no tiene open banking.
+El ecosistema fintech paraguayo crece rápido pero arranca de una base pequeña en términos absolutos. Paraguay representa apenas el [0,98% del total de startups fintech de América Latina](https://www.lanacion.com.py/negocios/2025/06/19/como-esta-compuesto-el-ecosistema-fintech-en-paraguay). Brasil concentra el 24%, México el 20%. La diferencia no es solo de tamaño de mercado: es de madurez regulatoria. Brasil tiene Pix, el sistema de pagos instantáneos más exitoso del mundo. México tiene su propia Ley Fintech desde 2018. Chile y Colombia tienen sandboxes regulatorios. Paraguay tiene un sandbox desde 2022, pero con pocos proyectos, y aún no tiene open banking.
 
 Paraguay no tiene ninguna de esas tres cosas. El SPI existe y funciona —28 millones de transacciones en junio de 2025— pero no es gratuito como Pix. La interoperabilidad de pagos es obligatoria desde la Ley 7503, pero la implementación práctica está en una fase temprana. El sandbox regulatorio existe desde 2022, aunque con apenas tres a cinco proyectos.
 
 Lo que Paraguay tiene, que ningún otro país de la región puede replicar fácilmente, es una combinación de factores estructurales: impuestos bajos (el impuesto a la renta corporativa es del 10%, uno de los más bajos del hemisferio), energía barata —un data center de IA en proyecto se alimenta de [una de las electricidades más baratas de la región]({% post_url 2026-07-08-red-electrica-paraguay-ia %})—, una población joven con una penetración de smartphones del 68%, la más baja de la región, una economía semi-dolarizada que reduce el riesgo cambiario para inversores extranjeros, y ninguno de los problemas de legado que tienen los sistemas financieros de Argentina o Brasil.
 
 La pregunta no es si Paraguay va a tener un ecosistema fintech relevante. Ya lo tiene. La pregunta es si va a tener las reglas de juego, el capital y el talento para que ese ecosistema no se quede en pagos digitales y transferencias básicas, sino que se convierta en una plataforma de inclusión financiera real para el 39% de adultos que todavía no tiene acceso. En eso, el tiempo corre. Brasil ya tiene Pix. México ya tiene su Ley Fintech. Chile y Colombia ya tienen sandboxes. Paraguay está construyendo su modelo. Lo que decida en los próximos dos años va a definir si llega a tiempo o si se queda, una vez más, mirando desde afuera, como ya le pasó con la transformación industrial del siglo XX.
+
+Hay una secuencia que también aplica acá. La interoperabilidad obligatoria por ley es una condición, no un resultado: lo que define la adopción es si los comercios la aceptan, si las billeteras la ofrecen sin fricción y si el costo para el usuario final se mantiene bajo. Sin esas tres piezas, la obligación legal convive con un sistema que sigue siendo caro para el que menos tiene, y la inclusión financiera se mide en cuentas abiertas antes que en uso real.
 
 ---
 
@@ -63,6 +71,8 @@ Este artículo es parte de la [guía completa de inteligencia artificial en Para
 - [Banco Mundial — Global Findex Database](https://www.worldbank.org/en/publication/globalfindex)
 - ABC Color — "Cámara de Fintech celebra nueva ley de pagos" (17 junio 2025)
 - [BCP — "Ley N° 7503/2025: Sistema Nacional de Pagos"](https://www.bcp.gov.py/ley-7503-2025-sistema-nacional-de-pagos-i429)
+- [BACN — Ley N.° 7572/2025 del Mercado de Valores y Productos](https://www.bacn.gov.py/leyes-paraguayas/13047/ley-n-7572-mercado-de-valores)
+- [La Nación — "¿Cómo está compuesto el ecosistema fintech en Paraguay?" (19 junio 2025)](https://www.lanacion.com.py/negocios/2025/06/19/como-esta-compuesto-el-ecosistema-fintech-en-paraguay)
 - ABC Color — "La revolución silenciosa de los pagos digitales en Paraguay" (25 septiembre 2025)
 
 <script type="application/ld+json">
