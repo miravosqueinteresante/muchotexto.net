@@ -3,7 +3,7 @@ layout: post
 title: "Lo que la criptominería le cuesta realmente a Paraguay"
 seo_title: "El costo de la criptominería en Paraguay"
 date: 2026-07-07
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 1
 resumen: "Paraguay es el cuarto país con mayor minería de bitcoin del mundo."
@@ -14,6 +14,12 @@ description: "Paraguay es el cuarto país con mayor minería de bitcoin: 943,8 M
 Hay un dato que explica mejor que cualquier análisis la relación de Paraguay con la criptominería: dos tercios de las empresas mineras que operan en el país no tienen empleados formales. En total, el sector registraba 383 trabajadores en el Instituto de Previsión Social. Para ponerlo en perspectiva, la energía que reservan estas operaciones —943,8 megavatios de potencia contratada en 41 empresas, con una carga efectiva de unos 800-850 MW— equivale al consumo de una ciudad de 1,5 a 2 millones de habitantes.
 
 Paraguay es el cuarto país del mundo con mayor tasa de hash de bitcoin, detrás de Estados Unidos, Rusia y China. Tiene aproximadamente el 4,7% del poder de cómputo global de la red. Llegó a esa posición sin una ley de criptoactivos, sin un plan nacional de desarrollo tecnológico que incluya al sector, y con una empresa estatal de electricidad —la ANDE— que libra una guerra silenciosa contra las conexiones ilegales mientras factura cientos de millones de dólares a las legales. Este artículo es un intento de entender qué está pasando, cuánto cuesta de verdad, y si el saldo es positivo o negativo para el país.
+
+> **En resumen:**
+> - Paraguay es el **4.º país minero de bitcoin** (~4,7% del hashrate global), con **943,8 MW** reservados por 41 empresas.
+> - El sector genera solo **383 empleos formales** (IPS) y dos tercios de las empresas no tienen empleados formales; la ANDE factura USD 100-170M al año pero pierde **USD 50-80M** por conexiones ilegales.
+> - La energía es renovable, pero la sequía 2019-2022 redujo la generación de Itaipú **35,6%**: cada MW minado es un MW no disponible para otros usos.
+> - En **2027 vencen los contratos**: la decisión sobre cómo usar esa energía será política, no técnica.
 
 ## De la fiebre del oro digital: quiénes minan y cuánto consumen
 

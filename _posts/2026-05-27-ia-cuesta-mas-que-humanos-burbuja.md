@@ -3,7 +3,7 @@ layout: post
 title: "La IA cuesta más que los humanos que reemplazó"
 seo_title: "La IA cuesta más que los humanos"
 date: 2026-05-27
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 5
 resumen: "Verificación de datos sobre el estado real de la inversión en IA."
@@ -16,6 +16,12 @@ Hay un post que circula en redes sociales y que probablemente ya viste. Dice que
 La respuesta corta es: no es tan simple. Algunas de esas afirmaciones son ciertas. Otras necesitan contexto. Y lo más interesante no es si la burbuja existe o no, sino lo que revelan sobre el momento exacto en que estamos parados.
 
 Este artículo es una verificación de esos datos, un análisis del estado real de la inversión en IA, y un intento de responder una pregunta más útil: ¿qué significa todo esto para un país como Paraguay, que está apostando su recurso energético más valioso a centros de datos de inteligencia artificial?
+
+> **En resumen:**
+> - Cuatro casos verificados muestran que la IA en producción puede costar más que el trabajo que reemplaza: Uber, Microsoft, Starbucks y NVIDIA.
+> - **Uber** agotó su presupuesto anual de IA en 4 meses; **Microsoft** retiró licencias internas de Claude Code; **Starbucks** eliminó su inventario por visión tras 9 meses; un VP de **NVIDIA** admitió que el cómputo cuesta más que sus empleados.
+> - Las grandes tecnológicas gastarán ~**USD 725.000 millones** en capex en 2026 (+77%), y JPMorgan estima que la industria necesitaría **USD 1 billón** en ingresos anuales de IA para 2030 para justificarlo.
+> - Para Paraguay, la apuesta por data centers de IA llega justo cuando el mercado global muestra corrección: los contratos a 30 años comprometen energía que podría escasear.
 
 ---
 

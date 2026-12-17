@@ -3,7 +3,7 @@ layout: post
 title: "Soja, ganado y blockchain en la tokenización del agro paraguayo"
 seo_title: "Tokenización del agro paraguayo"
 date: 2026-05-18
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 4
 resumen: "La Ley 7572 reconoce instrumentos en blockchain."
@@ -16,6 +16,12 @@ Hay una idea que está girando en los círculos fintech paraguayos y que promete
 La promesa es tentadora. Un productor agropecuario podría dividir su tierra, su cosecha o su ganado en tokens digitales y venderlos a inversores de todo el mundo. Un inversor en Seúl podría ser dueño de milésimas de una hectárea en San Pedro sin moverse de su casa. El productor consigue financiamiento sin pasar por un banco que le cobra hasta 18% anual. El inversor diversifica con un activo real que no está correlacionado con los mercados de renta variable. Suena lindo, ¿no?
 
 Pero las promesas en tecnología financiera tienen un historial que conviene revisar antes de subirse al carro. Este artículo es eso: una revisión de lo que promete la tokenización agropecuaria, lo que realmente ha pasado en el mundo cuando se intentó, lo que Paraguay tiene a favor, lo que no tiene todavía, y lo que debería pasar antes de que te entusiasmes demasiado.
+
+> **En resumen:**
+> - La **Ley 7572/2025** reconoce como valores los tokens emitidos en blockchain, bajo supervisión de la Superintendencia de Valores; los reglamentos llegan en 2026.
+> - Los casos reales son mixtos: **Agrotoken** (230.000 toneladas; JSOY + JSOY_OIL ≈ USD 567M) funciona, mientras **Agrocoin** (México) fue un fraude y **Malu Grape** terminó deslistado.
+> - Paraguay tiene energía, producción agropecuaria y cooperativas a favor, pero le faltan **catastro rural completo, conectividad, sandbox, auditoría de smart contracts y protección de datos efectiva**.
+> - El riesgo central: el **40% de la tierra agrícola está en el 0,07% de los propietarios**; tokenizar sin títulos claros puede concentrar aún más los beneficios.
 
 ---
 
