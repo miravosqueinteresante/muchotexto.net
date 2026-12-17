@@ -3,7 +3,7 @@ layout: post
 title: "Lo que un data center compra y Paraguay no puede vender"
 seo_title: "La cadena de valor de un data center"
 date: 2026-07-25
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-17
 categories: articulos
 pilar: 4
 resumen: "La cadena de valor revela que el hardware es 100% importado y los empleos directos son menos de 1 por MW."
@@ -12,6 +12,12 @@ description: "Paraguay atrae data centers con energía barata, pero el hardware 
 ---
 
 [Paraguay está atrayendo data centers](/ia-en-paraguay/) con la promesa de energía barata. Yguazú Digital proyecta 1.000 MW en su fase final. HIVE Digital Technologies opera 300 MW de infraestructura de minería Bitcoin en Paraguay (200 MW en Yguazú, 100 MW en Valenzuela) y construye 100 MW de infraestructura adicional en Yguazú, capacidad aún sin asignar entre minería, AI y HPC, con energización prevista para Q4 2026. X8Cloud y Pardat Holding construyen sus propias instalaciones. La narrativa es seductora: el país se convertirá en un hub de inteligencia artificial que generará miles de empleos y transformará la economía. Los números cuentan una historia distinta.
+
+> **En resumen:**
+> - Un data center de 100 MW emplea **20-50 personas** en operación y 800-1.500 en construcción; el hardware es el **60-70% del CAPEX** y es 100% importado.
+> - Paraguay solo captura **15-20% del CAPEX** (obra civil, seguridad, fibra, servicios profesionales): USD 150-200M por cada USD 1.000M invertidos.
+> - La energía ahorra **USD 26-78M al año** a un data center de 100 MW frente a Brasil, pero es un descuento al inversor, no empleo: la criptominería (~700 MW) emplea **383 personas formales** (0,5-1,5 empleos por MW).
+> - Sin formación técnica, estándares y regulación con transferencia tecnológica, Paraguay queda como **enclave extractivo** en vez de subir a la etapa dos.
 
 Un data center de 100 MW emplea aproximadamente entre 20 y 50 personas en operaciones permanentes. Durante la construcción —que dura entre 18 y 36 meses— puede emplear entre 800 y 1.500 trabajadores, la mayoría electricistas. Pero una vez que los servidores están encendidos, el data center funciona casi solo: filas de racks refrigerados, monitoreados remotamente, visitados por un puñado de técnicos por turno. El hardware representa entre el 60% y el 70% del CAPEX total. Ese hardware —GPUs NVIDIA de USD 25.000 a 40.000 por unidad, sistemas de refrigeración líquida, UPS industriales, sistemas de supresión de incendios con gases inertes— es 100% importado. Paraguay no fabrica nada de eso. No lo va a fabricar en el futuro previsible. La cadena de valor local se concentra en los márgenes: la obra civil, la seguridad, la fibra de último kilómetro, los servicios profesionales.
 
@@ -27,7 +33,7 @@ La energía es la excepción que confirma la regla. El diferencial de precio ent
 
 [Paraguay produce alrededor de 400 graduados en informática por año](/articulos/2026/07/09/educacion-tech-paraguay-ia/). Un data center de 100 MW necesita aproximadamente dos ingenieros de redes, tres técnicos electricistas, un especialista en HVAC y un gerente de operaciones por turno. No necesita cientos de programadores. No necesita científicos de datos. Necesita gente que sepa mantener equipos que no se fabrican en Paraguay.
 
-El sector de criptominería en Paraguay —que ya opera aproximadamente 700 MW, casi la totalidad de la capacidad de Itaipú asignada a industrias electrointensivas— emplea formalmente a 383 personas según datos del IPS de 2024. La cámara del sector, Capamad, reclama 500 empleos directos y 1.250 indirectos —una cifra que compite con la del IPS y refleja el interés del gremio en defender la actividad. Los 383 del IPS y los 700 MW de la ANDE son de años distintos, pero incluso con la cifra más optimista, la relación empleo por megavatio sigue siendo la más baja de cualquier industria. La relación empleo por megavatio es la más baja de cualquier industria: entre 0.5 y 1.5 empleos directos por MW, según estimaciones independientes con datos de ANDE, IPS e INE. Una fábrica textil genera 10 veces más empleos por MW. Una planta de autopartes, 15 veces más.
+El sector de criptominería en Paraguay —que ya opera aproximadamente 700 MW, casi la totalidad de la capacidad de Itaipú asignada a industrias electrointensivas— emplea formalmente a 383 personas según datos del IPS de 2024. La cámara del sector, Capamad, reclama 500 empleos directos y 1.250 indirectos —una cifra que compite con la del IPS y refleja el interés del gremio en defender la actividad. Los 383 del IPS y los 700 MW de la ANDE son de años distintos, pero incluso con la cifra más optimista, la relación empleo por megavatio —entre 0,5 y 1,5 empleos directos por MW según estimaciones independientes con datos de ANDE, IPS e INE— es la más baja de cualquier industria. Una fábrica textil genera 10 veces más empleos por MW. Una planta de autopartes, 15 veces más.
 
 El memorándum de entendimiento entre Paraguay y Taiwán para Yguazú Digital menciona explícitamente la facilitación de visados para personal Taiwánés. No menciona un plan de formación de técnicos paraguayos ni compromisos de contenido local. La contraparte Taiwánesa va a traer a su propia gente para operar la infraestructura. Los paraguayos aspiran a los puestos de seguridad, limpieza y administración.
 
@@ -51,15 +57,14 @@ La respuesta está en si la política pública trata a los data centers como un 
 
 ## Fuentes
 
-1. [Uptime Institute — Data Center Industry Survey](https://uptimeinstitute.com/)
-2. [DCD — Data Center Dynamics Global Reports](https://www.datacenterdynamics.com/)
-3. [HIVE Digital Technologies — Investor Presentation](https://hivedigitaltechnologies.com/)
-4. [Schneider Electric — Data Center Reference Designs](https://www.se.com/)
-5. [NVIDIA — H100/H200 GPU Pricing](https://www.nvidia.com/)
-6. [CBRE — LATAM Data Center Market Reports](https://www.cbre.com/)
-7. [Wikipedia — Dulles Technology Corridor (Ashburn DC history)](https://en.wikipedia.org/wiki/Dulles_Technology_Corridor)
-8. [Ministerio de Industria y Comercio — Ley de Maquila Paraguay](https://www.mic.gov.py/)
-9. [HIVE — Q2 FY2027: 100 MW de Yguazú sin asignar, energización Q4 2026](https://www.hivedigitaltechnologies.com/news/hive-reports-q2-revenue-of-849-million-with-ai-gpu-revenue-expanding-70-as-dual-engine-model-drives-resilience-with-139-million-in-cash-on-the-balance-sheet/) (9-nov-2026)
+1. [Uptime Institute — Tier Certification](https://uptimeinstitute.com/tier-certification)
+2. [IEA — Energy and AI (consumo energético de data centers)](https://www.iea.org/reports/energy-and-ai)
+3. [HIVE Digital Technologies — Operations: Paraguay](https://www.hivedigitaltechnologies.com/operations/paraguay/)
+4. [Schneider Electric — Data Center Solutions](https://www.se.com/ww/en/work/solutions/data-centers-and-networks/)
+5. [NVIDIA — H100 Tensor Core GPU](https://www.nvidia.com/en-us/data-center/h100/)
+6. [Wikipedia — Dulles Technology Corridor (Ashburn DC history)](https://en.wikipedia.org/wiki/Dulles_Technology_Corridor)
+7. [BACN — Ley N.° 7547/2025 del Régimen de Maquila](https://www.bacn.gov.py/leyes-paraguayas/12853/ley-n-75472025-del-regimen-de-maquila)
+8. [HIVE — Q2 FY2027: 100 MW de Yguazú sin asignar, energización Q4 2026](https://www.hivedigitaltechnologies.com/news/hive-reports-q2-revenue-of-849-million-with-ai-gpu-revenue-expanding-70-as-dual-engine-model-drives-resilience-with-139-million-in-cash-on-the-balance-sheet/) (9-nov-2026)
 
 <script type="application/ld+json">
 {

@@ -1,6 +1,3 @@
 # Deuda congelada del barrido --all: slug<TAB>hallazgo normalizado.
 # Se paga artículo por artículo; al corregir un hallazgo, eliminar su línea.
-2026-07-25-cadena-valor-data-center	'research_cadena-valor-data-center/gap_report.md' vacio o incompleto (N lineas utiles)
-2026-07-25-cadena-valor-data-center	'research_cadena-valor-data-center/spotcheck.md' vacio o incompleto (N lineas utiles)
-2026-07-25-cadena-valor-data-center	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
-2026-07-25-cadena-valor-data-center	Fuentes con URL de homepage (bloqueante): https://uptimeinstitute.com/, https://www.datacenterdynamics.com/, https://hivedigitaltechnologies.com/, https://www.se.com/, https://www.nvidia.com/, https://www.cbre.com/. Usar la URL específica o agregar el dominio a scripts/url_homepage_allowlist.txt si la portada ES la fuente primaria.
+
