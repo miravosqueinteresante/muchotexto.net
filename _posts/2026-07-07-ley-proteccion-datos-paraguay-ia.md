@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay aprobó una ley de protección de datos que cambia las reglas"
 seo_title: "Ley de protección de datos en Paraguay"
 date: 2026-07-07
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-17
 categories: articulos
 pilar: 2
 resumen: "Paraguay aprobó su primera ley integral de protección de datos (Ley 7593/2025)."
@@ -37,11 +37,11 @@ El problema no está en lo que la ley dice. Está en quién va a hacer que se cu
 
 El borrador original de la Coalición de Datos Personales proponía una autoridad independiente, con estructura, presupuesto y personal propios. El texto final que aprobó el Congreso creó una Agencia Nacional de Protección de Datos Personales como unidad desconcentrada del MITIC, el Ministerio de Tecnologías de la Información y Comunicación, con autonomía funcional pero sin independencia estructural. En la práctica, compite por presupuesto con todas las demás prioridades del ministerio.
 
-Las multas máximas son de 1.200 millones de guaraníes, unos 160.000 dólares. Para ponerlo en contexto: el GDPR europeo permite multas de hasta el 4% de la facturación global; la LGPD brasileña permite hasta 50 millones de reales por infracción. Las sanciones paraguayas son casi dos órdenes de magnitud más bajas.
+Las multas máximas son de 1.200 millones de guaraníes, unos 186.000 dólares al cambio actual. Para ponerlo en contexto: el GDPR europeo permite multas de hasta el 4% de la facturación global; la LGPD brasileña permite hasta 50 millones de reales por infracción. Las sanciones paraguayas son casi dos órdenes de magnitud más bajas.
 
-Y hay un dato que ilustra mejor que cualquier comparación normativa el estado de preparación del país: según la Asociación Latinoamericana de Privacidad (ALAP), hay un solo profesional certificado en privacidad y protección de datos en todo Paraguay. Uno. El cargo de DPO —Delegado de Protección de Datos— es, como lo describió un análisis jurídico local, "un cargo inexistente en la estructura tradicional paraguaya". Las empresas no saben qué es. La oferta de formación especializada es incipiente y no hay un pool de talento consolidado del cual contratar.
+Y hay un dato que ilustra mejor que cualquier comparación normativa el estado de preparación del país: según la Asociación Latinoamericana de Privacidad (ALAP), hay un solo abogado con certificación internacional en privacidad y protección de datos en todo Paraguay. Uno. El cargo de DPO —Delegado de Protección de Datos— es, como lo describió un análisis jurídico local, "un cargo inexistente en la estructura tradicional paraguaya". Las empresas no saben qué es. La oferta de formación especializada es incipiente y no hay un pool de talento consolidado del cual contratar.
 
-La experiencia brasileña, que es el espejo más cercano, muestra que implementar una ley de este tipo lleva años incluso con recursos. La ANPD brasileña —que es un organismo autónomo, no una dirección dentro de un ministerio— tardó dos años en empezar a multar. Cuando lo hizo, las primeras siete sanciones fueron en su mayoría contra el sector público, que irónicamente no puede recibir multas (la ley se lo prohíbe, igual que la paraguaya). Las entidades públicas pueden violar la ley sin consecuencia financiera. Solo reciben recomendaciones.
+La experiencia brasileña, que es el espejo más cercano, muestra que implementar una ley de este tipo lleva años incluso con recursos. La ANPD brasileña tardó años en empezar a multar. Cuando lo hizo, las primeras siete sanciones fueron en su mayoría contra el sector público, que irónicamente no puede recibir multas (la ley se lo prohíbe, igual que la paraguaya). Las entidades públicas pueden violar la ley sin consecuencia financiera. Solo reciben recomendaciones.
 
 ## Yguazú Digital y la ley de datos: dos trenes que llegan a la misma estación
 
@@ -109,7 +109,7 @@ Leé la guía completa del ecosistema de IA en Paraguay en la [guía de intelige
       "name": "Cuando entra en vigor la ley y que problemas tiene?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Entra en vigor en noviembre de 2027. La autoridad de control es una Agencia Nacional dentro del MITIC (sin independencia estructural). Las multas maximas son de ~USD 160.000. Hay solo un profesional certificado en privacidad en todo Paraguay."
+        "text": "Entra en vigor en noviembre de 2027. La autoridad de control es una Agencia Nacional dentro del MITIC (sin independencia estructural). Las multas maximas son de ~USD 186.000. Hay solo un abogado con certificacion internacional en privacidad en todo Paraguay."
       }
     },
     {
