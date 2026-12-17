@@ -3,19 +3,19 @@ layout: post
 title: "Por qué Paraguay es el último país sudamericano que apuesta por Taiwán"
 seo_title: "Paraguay, el último aliado de Taiwán"
 date: 2026-07-09
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-17
 categories: articulos
 pilar: 2
 resumen: "Paraguay es el último país de Sudamérica que reconoce a Taiwán."
 tags: geopolitica-regulacion ia-paraguay
-description: "Paraguay es el último país de Sudamérica que reconoce a Taiwán. 69 años de relaciones, USD 400M en préstamos y un data center de por medio."
+description: "Paraguay es el último país de Sudamérica que reconoce a Taiwán. 69 años de relaciones, un préstamo de USD 400M (2009) y un data center."
 ---
 
-El 8 de mayo de 2026, los cancilleres de ambos países firmaron en Taiwán un paquete de acuerdos de cooperación, presenciado por los presidentes Santiago Peña y Lai Ching-te. El proyecto Yguazú Digital se presentaría después. En las fotos oficiales, los dos presidentes aparecen sonrientes. En las mesas de los agregados comerciales chinos en São Paulo y Buenos Aires, la noticia se leyó con otra expresión. Paraguay acababa de firmar un acuerdo de inteligencia artificial con el país que China considera una provincia rebelde, en un año en que perder aliados duele más que nunca para Pekín.
+El 8 de mayo de 2026, Paraguay y Taiwán firmaron en Taiwán un paquete de acuerdos de cooperación durante la gira oficial del presidente Santiago Peña, junto a Lai Ching-te. El proyecto Yguazú Digital se presentaría después. En las fotos oficiales, los dos presidentes aparecen sonrientes. En las mesas de los agregados comerciales chinos en São Paulo y Buenos Aires, la noticia se leyó con otra expresión. Paraguay acababa de firmar un acuerdo de inteligencia artificial con el país que China considera una provincia rebelde, en un año en que perder aliados duele más que nunca para Pekín.
 
 > **En resumen:**
 > - Paraguay es el único país de Sudamérica que reconoce a Taiwán desde 1957.
-> - La relación tiene contenido económico verificable: USD 400M en préstamos y un data center.
+> - La relación tiene contenido económico verificable: un préstamo de USD 400M (2009) y un data center.
 > - Taiwán necesita la energía barata de Paraguay para sus centros de datos de IA.
 > - China presiona a Paraguay para que cambie de bando, pero la relación se fortalece con tecnología.
 
@@ -51,13 +51,13 @@ El proyecto se enmarca dentro de Pax Silica, una iniciativa liderada por el Depa
 
 Pero el costo existe. Los países que cambiaron de bando recibieron beneficios concretos y rápidos. Honduras, que en marzo de 2023 rompió relaciones con Taiwán y reconoció a China, recibió 275 millones de dólares en asistencia en el primer aniversario del acuerdo. Panamá (2017), El Salvador (2018), República Dominicana (2018) y Nicaragua (2021) también recibieron inversiones, préstamos y promesas de acceso al mercado chino.
 
-Santiago Peña ha dicho públicamente que "cada uno de esos países está peor que Paraguay" después de cambiar de bando. Es una afirmación política difícil de verificar, pero revela la estrategia del gobierno: negar que el costo de mantener la relación con Taiwán sea mayor que el beneficio. Internamente, el Partido Colorado —que gobierna Paraguay desde 1887, con una breve interrupción entre 2008 y 2012— mantiene una posición mayoritariamente favorable a Taiwán. Un proyecto de ley en el Senado para abrir relaciones con China fue derrotado en 2020 por 25 votos contra 16.
+Santiago Peña ha dicho públicamente que "cada uno de esos países está peor que Paraguay" después de cambiar de bando. Es una afirmación política difícil de verificar, pero revela la estrategia del gobierno: negar que el costo de mantener la relación con Taiwán sea mayor que el beneficio. Internamente, el Partido Colorado mantiene una posición mayoritariamente favorable a Taiwán. Un proyecto de ley en el Senado para abrir relaciones con China fue derrotado en 2020 por 25 votos contra 16.
 
 Sin embargo, la presión de los exportadores agrícolas crece. La Asociación Rural del Paraguay (ARP) ha señalado públicamente que el acceso al mercado chino es la prioridad número uno del sector. Paraguay produce más carne de la que puede vender a sus mercados actuales. China es el único mercado con capacidad de absorber ese excedente al precio que los productores necesitan.
 
 ## 2027: el año en que todo se define
 
-Tres procesos convergen en los próximos doce meses. La renegociación del Anexo C de Itaipú definirá cuánta energía le queda a Paraguay para sus propios proyectos. La primera fase de Yguazú Digital —la que procesará datos del gobierno paraguayo con chips Taiwáneses— empezará a operar. Y las elecciones generales de 2028 pondrán a prueba si la próxima administración mantiene la alianza con Taiwán o sigue el camino de sus vecinos.
+Tres procesos convergen en los próximos dos años. La renegociación del Anexo C de Itaipú definirá cuánta energía le queda a Paraguay para sus propios proyectos. La primera fase de Yguazú Digital —la que procesará datos del gobierno paraguayo con chips Taiwáneses— empezará a operar. Y las elecciones generales de 2028 pondrán a prueba si la próxima administración mantiene la alianza con Taiwán o sigue el camino de sus vecinos.
 
 Lo que China ofrece a Paraguay es enorme: un mercado de 1.400 millones de consumidores para su carne y su soja. Lo que Taiwán ofrece es distinto, pero quizás más valioso para el país que Paraguay quiere ser: una alianza tecnológica que le permite —por primera vez— no ser solo un exportador de materias primas. Para que esa alianza funcione, Paraguay necesita algo más que chips y energía: necesita un [marco legal de protección de datos]({% post_url 2026-07-07-ley-proteccion-datos-paraguay-ia %}) que esté a la altura de los estándares internacionales, algo que la Ley 7593/2025 intenta proveer pero cuya implementación efectiva está por verse.
 
@@ -89,7 +89,7 @@ Este análisis es parte de la [guía completa de inteligencia artificial en Para
       "name": "¿Por qué Paraguay reconoce a Taiwán y no a China?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Paraguay mantiene relaciones diplomáticas con Taiwán desde 1957, es el único país de Sudamérica que lo hace. La relación incluye un préstamo de USD 400 millones de 2009 para Taiwáneses para infraestructura, cooperación tecnológica (Yguazú Digital), y Comercio de carne: Taiwán es el segundo comprador de carne bovina paraguaya."
+        "text": "Paraguay mantiene relaciones diplomáticas con Taiwán desde 1957, es el único país de Sudamérica que lo hace. La relación incluye un préstamo de USD 400 millones otorgado en 2009 para infraestructura, cooperación tecnológica (Yguazú Digital) y comercio de carne: Taiwán es el segundo comprador de carne bovina paraguaya."
       }
     },
     {
