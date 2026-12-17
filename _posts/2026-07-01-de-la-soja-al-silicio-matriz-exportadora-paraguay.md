@@ -3,7 +3,7 @@ layout: post
 title: "El plan de Paraguay para pasar de la soja al silicio"
 seo_title: "De la soja al silicio en Paraguay"
 date: 2026-07-01
-last_modified_at: 2026-09-23
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 3
 resumen: "Cinco países hicieron el salto de materias primas a tecnología."
@@ -14,6 +14,12 @@ description: "La soja y la carne concentran cerca del 40% de las exportaciones d
 En 2022, una sequía redujo la cosecha de soja paraguaya en un 60%. Las exportaciones se desplomaron. El PIB creció 0,1% en vez del 4% proyectado. Un solo producto, un solo evento climático, un país entero frenado. Ese episodio no fue una anomalía: fue una radiografía. Paraguay exporta aproximadamente 17.000 millones de dólares al año, de los cuales la soja representa alrededor del 28% y la carne bovina otro 12%. Ambos complejos concentran cerca del 40% de las divisas que ingresan al país. Y Brasil compra alrededor de un tercio de todo lo que Paraguay vende al mundo.
 
 La pregunta no es si Paraguay debería diversificar su matriz exportadora. La pregunta es si puede, en cuánto tiempo y a qué costo. Cinco países —Costa Rica, Irlanda, Estonia, Israel y Corea del Sur— hicieron ese salto en las últimas décadas. Todos partieron de economías agrícolas o devastadas. Todos tardaron entre 15 y 40 años. Todos invirtieron en lo mismo: educación, estabilidad fiscal, agencias de inversión profesionalizadas y una empresa ancla extranjera que hizo de disparador. Paraguay ya tiene parte de esa infraestructura. Lo que no tiene es tiempo ilimitado: el 31 de diciembre de 2026 vence el acuerdo tarifario de Itaipú y se libera una cantidad de energía que puede cambiarlo todo.
+
+> **En resumen:**
+> - Soja (~28%) y carne (~12%) concentran **~40% de las exportaciones**; Brasil compra un tercio, y una sequía como la de 2022 puede frenar a todo el país.
+> - Paraguay tiene un **ECI de -0,56** (~puesto 105 de 133), pero mejoró 8 posiciones en una década gracias a la maquila: de USD 300M (2015) a más de USD 1.000M (2023).
+> - **Costa Rica, Irlanda, Estonia, Israel y Corea del Sur** tardaron 15-40 años; coincidieron en agencia de inversión autónoma, incentivo fiscal focalizado y capital humano.
+> - Lo que falta: **I+D del 0,14% del PIB** (OCDE 2,5%), talento técnico y continuidad de políticas. La ventana: los 25-30 TWh anuales que se liberan con el acuerdo tarifario de Itaipú de 2026.
 
 ## Soja y Brasil: la doble dependencia que define a Paraguay
 

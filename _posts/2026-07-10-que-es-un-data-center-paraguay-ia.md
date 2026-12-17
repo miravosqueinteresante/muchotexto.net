@@ -3,7 +3,7 @@ layout: post
 title: "Qué es un data center y por qué Paraguay quiere construir uno"
 seo_title: "Qué es un data center en Paraguay"
 date: 2026-07-10
-last_modified_at: 2026-10-20
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 1
 resumen: "Qué es, cómo funciona, qué tiene adentro y por qué consume tanta energía."
@@ -14,6 +14,12 @@ description: "Qué es un data center, cómo funciona, qué tiene adentro y por q
 En cada artículo de este sitio sobre inteligencia artificial en Paraguay aparece la expresión "centro de datos" o "data center". Yguazú Digital, todavía un proyecto, aspira a ser uno. Los mineros de criptomonedas operan versiones más pequeñas. Los servidores que entrenan a ChatGPT están dentro de uno. Pero rara vez se explica qué es exactamente un data center, qué tiene adentro, por qué consume tanta electricidad y qué lo diferencia de cualquier otro edificio industrial.
 
 Este artículo es una guía básica. No asume conocimiento previo. Si ya sabés qué es un rack, un GPU y un sistema de refrigeración líquida, probablemente no necesites leerlo. Pero si cada vez que leés sobre los megavatios de Yguazú Digital te preguntás qué tiene que ver la electricidad con los datos, esta explicación es para vos.
+
+> **En resumen:**
+> - Un data center es una fábrica de procesamiento: miles de **servidores 24/7** que atienden búsquedas, videos, IA o pagos.
+> - Se organiza en capas: servidores en **racks**, CPUs o **GPUs** (NVIDIA H100/B200), almacenamiento, **refrigeración** (aire o líquida) y energía con UPS y generadores.
+> - Un data center de IA concentra mucha más potencia por rack (**60 kW o más**) y consume 100 MW+; por cada MW de servidores hace falta hasta **otro medio MW de refrigeración**.
+> - Paraguay atrae por su electricidad industrial más barata de Sudamérica (**USD 35/MWh**, CIER 2025), donde la energía es 45-60% del costo operativo; **Yguazú Digital** es la máquina que quiere encender (10 MW piloto, 1 GW en fase 3, MOU no vinculante).
 
 ## Qué es un data center, en palabras simples
 

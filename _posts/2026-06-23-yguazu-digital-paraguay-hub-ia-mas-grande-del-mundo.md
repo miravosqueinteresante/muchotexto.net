@@ -3,7 +3,7 @@ layout: post
 title: "Yguazú Digital y la apuesta de Paraguay por convertirse en hub de IA"
 seo_title: "Yguazú Digital, el hub de IA de Paraguay"
 date: 2026-06-23
-last_modified_at: 2026-09-23
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 1
 resumen: "El proyecto con Taiwán, en tres fases: de 10 MW y $200M a 1 GW y $40.000M."
@@ -14,6 +14,12 @@ description: "Fase I: 10 MW y $200M. Fase III: 1 GW y $40.000M. Paraguay y Taiw�
 ¿Qué se necesita para transformar a un país agroexportador de 6,5 millones de habitantes en un polo de inteligencia artificial? Energía barata, chips de última generación, un socio tecnológico de primer nivel y la voluntad política de hacerlo. Paraguay tiene todo eso sobre la mesa. La pregunta es si tiene también lo que no se ve en los Anuncios: la red de transmisión que aguante, el talento que opere, los contratos que financien y la estabilidad geopolítica que sostenga.
 
 El proyecto se llama Yguazú Digital. El nombre viene del guaraní: *y* (agua) + *guasu* (grande). Agua grande. Es una referencia directa a la riqueza hidroeléctrica del país —Itaipú, Yacyretá— y una declaración de intenciones: convertir la energía en poder de cómputo. El 8 de mayo de 2026, en el palacio presidencial de Taiwán, los cancilleres de ambos países firmaron el Memorándum de Entendimiento —un documento no vinculante, sujeto a estudio de factibilidad—. Lo presenciaron los presidentes Santiago Peña y Lai Ching-te. Lo que sigue es un análisis de lo que se sabe, lo que se prometió y lo que falta para que la promesa se vuelva realidad.
+
+> **En resumen:**
+> - Yguazú Digital es un **MOU no vinculante** (8-may-2026) Paraguay-Taiwán, 50/50 modelado sobre Itaipú: Fase I de **10 MW** (USD 200-500M, uso estatal), Fase II de **100 MW** (~USD 5.000M) y Fase III de **1 GW** (USD 40.000M, aspiracional).
+> - A favor: energía industrial entre las más baratas de la región, acceso estructural a **chips NVIDIA** y respaldo institucional taiwanés (el ICDF ya sondeó a Google, Microsoft y Amazon).
+> - En contra: **red de transmisión sin anillo nacional** (pérdidas del 20%), falta de cliente ancla y financiamiento, talento escaso y **riesgo geopolítico** por ser el único aliado de Taiwán en Sudamérica.
+> - Veredicto: la Fase I es viable; la Fase II depende de un hyperscaler; la Fase III es hoy "un número en un discurso".
 
 ---
 

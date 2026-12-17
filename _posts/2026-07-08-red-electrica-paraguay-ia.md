@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay tiene energía para la IA pero no la red para transportarla"
 seo_title: "Energía para IA sin red de transmisión"
 date: 2026-07-08
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 1
 resumen: "Paraguay tiene 8.760 MW nominales pero su red de transmisión no puede llevarlos a donde se necesitan."
@@ -14,6 +14,12 @@ description: "Paraguay tiene 8.760 MW nominales, pero su red no puede llevarlos 
 Paraguay genera más electricidad de la que consume, pero tener energía disponible no es lo mismo que tenerla donde se necesita. El país tiene 8.760 MW nominales entre su cuota de Itaipú, Yacyretá y Acaray (8.025 MW disponibles), pero su red de 500 kV es todavía fragmentaria.
 
 Ese desajuste entre generación y transmisión es, hoy por hoy, el principal obstáculo para que Paraguay se convierta en el hub de inteligencia artificial que promete ser. Y la ventana para resolverlo se está cerrando: 2027 es el año en que vencen los contratos de criptominería, vence el acuerdo tarifario de Itaipú y entra en operación la primera fase de Yguazú Digital. Tres fechas que convergen en un mismo punto, que es también donde la red eléctrica paraguaya muestra sus límites.
+
+> **En resumen:**
+> - Paraguay tiene **8.760 MW nominales** (8.025 disponibles), pero una red de 500 kV fragmentaria y sin anillo nacional: el problema no es generar, es transportar.
+> - **2027** concentra tres fechas: vencen los contratos de criptominería y el acuerdo tarifario de Itaipú, y arranca Yguazú Digital. El margen de potencia ronda los **3.000 MW**.
+> - La demanda pico fue **5.280 MW** (2025) y **5.752 MW** (ene-2026); las pérdidas de distribución bajaron a **20,03%** (2025), aún por encima de pares regionales, y la insuficiencia de rentabilidad de la ANDE ronda **USD 1.800-2.000M anuales**.
+> - **Irlanda es la advertencia:** los data centers llegaron al 23% del consumo y hubo moratoria en Dublín. Sin el anillo de 500 kV, Paraguay puede repetir ese dilema.
 
 ## La paradoja de la abundancia: sobra generación, falta transmisión
 
