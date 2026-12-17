@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay pierde el talento que necesita para ser hub de IA"
 seo_title: "Paraguay pierde el talento que necesita"
 date: 2026-07-10
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-16
 categories: articulos
 pilar: 3
 resumen: "Paraguay no tiene programas de retorno ni red de diaspora tech para traer de vuelta a sus profesionales."
@@ -14,6 +14,13 @@ description: "Entre 30.000 y 50.000 profesionales paraguayos viven en el exterio
 Entre 30.000 y 50.000 profesionales paraguayos viven en el exterior. Remiten entre 2.000 y 3.000 millones de dólares al año, el equivalente a entre 5% y 7% del PIB. No existe un censo que diga cuántos de ellos son ingenieros, desarrolladores o científicos de datos. El país está construyendo una industria de inteligencia artificial que necesita a esas personas sin saber cuántas perdió.
 
 Como analizamos en el artículo sobre [educación tecnológica en Paraguay]({% post_url 2026-07-09-educacion-tech-paraguay-ia %}), el sistema produce alrededor de 400 graduados en informática por año. El 33% de los becarios de Becal no culminó su programa (1.350 de 4.102). Pero el problema no es solo de oferta educativa. Es también de retención: los pocos profesionales que se forman se van, y los incentivos para que vuelvan no existen.
+
+> **En resumen:**
+> - Entre **30.000 y 50.000** profesionales paraguayos viven en el exterior y remiten USD 2.000-3.000M al año (5-7% del PIB); no hay censo de cuántos son tech.
+> - Paraguay **no tiene programa de retorno ni red de diáspora tech**, y Becal financió posgrados sin componente de retorno (4.102 becarios, 2.752 culminaron).
+> - El **trabajo remoto** retiene físicamente al profesional pero lo desconecta del ecosistema local: su carrera y su red ocurren en el exterior.
+> - Los data centers (HIVE, Pardat, X8Cloud, Yguazú) compiten por el mismo pool chico; la industria estima **0,3-2 empleados por MW**.
+> - Paraguay construye la infraestructura de IA **sin el ecosistema humano** que la sostenga.
 
 ## Adónde se fueron y por qué no vuelven
 
@@ -30,6 +37,8 @@ El trabajo remoto cambió la ecuación. Un desarrollador en Asunción ya no nece
 Esto es, al mismo tiempo, una oportunidad y un problema. Por un lado, el talento se queda en el país. Los salarios en dólares dinamizan la economía local. Los profesionales adquieren experiencia internacional sin tener que irse. Por otro lado, las empresas que construyen el ecosistema local —las que desarrollan software para el gobierno, las que entrenan a la siguiente generación, las que contratan para proyectos de infraestructura nacional— compiten por el mismo pool de talento contra empresas que pagan en dólares y no tienen oficina en Paraguay.
 
 El resultado es una forma silenciosa de fuga de cerebros: el profesional está físicamente en Asunción pero su carrera, su red de contactos y su desarrollo profesional ocurren enteramente en el exterior. No contribuye al ecosistema local más allá del consumo. No forma a la siguiente camada. No construye las empresas paraguayas que el país necesita para tener un sector tech autónomo. Y si el día de mañana recibe una oferta de relocalización con una visa de trabajo, tiene pocas razones para rechazarla.
+
+Hay una secuencia que importa y que el debate local suele invertir. Retener a quien ya está suele ser más barato que repatriar, y repatriar más barato que formar desde cero, porque el país ya invirtió en la formación del que se va. Una política de talento debería ordenar los incentivos en ese orden: dar razones concretas a los que están (proyectos locales, mentoría, comunidad técnica), abrir caminos verificables para los que quieran volver, y expandir la formación en la medida en que exista demanda para absorberla. Sin esa secuencia, más becas pueden significar más egresos: se financia la salida y se importa el costo.
 
 ## Tres data centers, una misma competencia por talento
 
