@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay tiene una ventaja silenciosa en la anotación de datos para IA"
 seo_title: "La ventaja de Paraguay en datos para IA"
 date: 2026-06-27
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-17
 categories: articulos
 pilar: 3
 resumen: "Detrás de cada respuesta de ChatGPT hay miles de humanos anotando datos."
@@ -14,7 +14,7 @@ description: "Detrás de cada respuesta de ChatGPT hay miles de humanos anotando
 Cada vez que un modelo de inteligencia artificial responde una pregunta, traduce un texto o identifica un objeto en una imagen, hubo un ser humano que lo entrenó. Uno que etiquetó datos durante horas por centavos de dólar. Uno cuyo nombre no aparece en ninguna parte. La industria de la anotación de datos —valorada en 3.600 millones de dólares y con un crecimiento anual del 33%— es la cadena de suministro invisible de la inteligencia artificial. Y Paraguay, sin proponérselo, reúne varias de las condiciones para convertirse en un nodo relevante de esa cadena.
 
 > **En resumen:**
-> - La anotación de datos es la cadena de suministro invisible de la IA, valorada en USD 3.600M.
+> - La anotación de datos es la cadena de suministro invisible de la IA, valorada en USD 3.600M hacia 2027.
 > - Paraguay reúne condiciones para convertirse en un nodo relevante de esa cadena.
 > - El trabajo de anotación es precario y mal pagado; la oportunidad para Paraguay es real pero requiere políticas de protección laboral.
 > - La IA necesita datos etiquetados; sin anotación humana no hay modelos funcionales.
@@ -69,7 +69,7 @@ Hay una alternativa. La Fairwork Foundation, del Oxford Internet Institute, ha d
 
 Paraguay tiene las condiciones para ser un hub de anotación de datos. Pero tiene tres problemas concretos que resolver.
 
-El primero es el inglés. El país ocupa el puesto 43 en el EF English Proficiency Index global, con un puntaje de 531 —nivel moderado—. Es el mejor del grupo comparativo regional (Colombia tiene 480, México 440), pero no alcanza para operaciones bilingües a gran escala. El puntaje sube a 582 en el sector IT y a 563 en Asunción, lo que permite operaciones pequeñas con supervisión bilingüe importada. Pero si Paraguay aspira a competir por contratos de RLHF en inglés —el segmento mejor pago de la industria— necesita un plan agresivo de formación. Las becas del MITIC y los bootcamps del SNPP existen, pero no están articulados con una estrategia de inserción en cadenas globales de valor digital.
+El primero es el inglés. El país ocupa el puesto 37 en el EF English Proficiency Index global, con un puntaje de 528 (tres puntos menos que la edición anterior) —nivel moderado—. Es el mejor del grupo comparativo regional (Colombia tiene 480, México 440), pero no alcanza para operaciones bilingües a gran escala. El puntaje sube a 582 en el sector IT y a 563 en Asunción, lo que permite operaciones pequeñas con supervisión bilingüe importada. Pero si Paraguay aspira a competir por contratos de RLHF en inglés —el segmento mejor pago de la industria— necesita un plan agresivo de formación. Las becas del MITIC y los bootcamps del SNPP existen, pero no están articulados con una estrategia de inserción en cadenas globales de valor digital.
 
 El segundo es la escala. Con 6.5 millones de habitantes, Paraguay no va a competir por volumen contra Colombia (52 millones) o México (128 millones). Lo que puede ofrecer es calidad y estabilidad: una operación de 200 a 500 anotadores bien pagados, con formación continua, contratos formales y condiciones laborales dignas. Eso es exactamente lo que falta en los hubs masificados, donde la rotación de personal es un problema crónico que encarece el reclutamiento y degrada la calidad del etiquetado. Paraguay puede ser el país donde una empresa de anotación construye una reputación de excelencia, no de explotación.
 
