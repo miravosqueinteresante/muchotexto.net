@@ -54,7 +54,7 @@ El tercero es el talento. Un data center de 100 MW emplea entre 20 y 50 personas
 
 ## La economía que viene: menos soja, más servicios digitales
 
-Paraguay tiene un PIB per cápita de aproximadamente USD 9.400 en 2026. Según la estimación de este análisis —el BCP solo publica proyecciones de corto plazo—, en 2040 podría ubicarse entre USD 14.000 y USD 17.000 nominales, dependiendo del crecimiento anual. Es un salto significativo, pero incluso en el escenario optimista seguiría siendo el más bajo entre los países con los que compite: Uruguay proyecta USD 30.000, Chile USD 28.000, Costa Rica USD 22.000.
+Paraguay tiene un PIB per cápita de aproximadamente USD 9.400 en 2026. Según la estimación de este análisis, en 2040 podría ubicarse entre USD 14.000 y USD 17.000 nominales, dependiendo del crecimiento anual. Es un salto significativo, pero incluso en el escenario optimista seguiría siendo el más bajo entre los países con los que compite: Uruguay proyecta USD 30.000, Chile USD 28.000, Costa Rica USD 22.000.
 
 La diferencia la va a marcar la composición de ese PIB. Si Paraguay sigue dependiendo de la soja y la carne como principales exportaciones —hoy representan más del 40% del total—, su crecimiento estará atado a los precios internacionales de commodities, que son cíclicos y no generan empleo de calidad. Si, en cambio, logra que los servicios digitales, el cómputo en la nube, la inteligencia artificial aplicada al agro, las fintech y la exportación de energía con valor agregado representen una porción creciente de su economía, el PIB per cápita podría superar los USD 20.000.
 
@@ -84,21 +84,21 @@ Más análisis en el [Observatorio de IA en Paraguay](/ia-en-paraguay/).
 
 ## Fuentes
 
-1. [INE Paraguay — Proyecciones de población](https://www.ine.gov.py/)
-2. [ANDE — Consumo intensivo especial (41 empresas, 943,8 MW)](https://www.ande.gov.py/)
-3. [HIVE Digital Technologies — FY2026 Financial Results](https://www.hivedigitaltechnologies.com/)
+1. [INE Paraguay — Estimaciones y proyecciones de la población nacional 1950-2050](https://www.ine.gov.py/vt/paraguay-estimaciones-proyecciones-de-la-poblacion-nacional-al-30-de-junio-1950-2050.php)
+2. [ANDE — Balance Anual de Gestión Pública 2025 (PDF)](https://www.ande.gov.py/finanzas/BAGP%202025%20ANDE.pdf)
+3. [HIVE Digital Technologies — Operations: Paraguay](https://www.hivedigitaltechnologies.com/operations/paraguay/)
 4. [IEA — World Energy Outlook 2025](https://www.iea.org/reports/world-energy-outlook-2025)
 5. [WEF — Future of Jobs Report 2025](https://www.weforum.org/reports/)
-6. [Banco Mundial — Human Capital Index Paraguay](https://www.worldbank.org/)
-7. [Ley 7599/2025 y Decreto 6034/2026](https://www.bacn.gov.py/)
-8. [MITIC — Agenda Digital Paraguay](https://www.mitic.gov.py/)
+6. [Banco Mundial — Human Capital Index: Paraguay](https://data.worldbank.org/indicator/HD.HCI.OVRL?locations=PY)
+7. [BACN — Ley N.° 7599/2025 (reglamentada por el Decreto 6034/2026)](https://www.bacn.gov.py/leyes-paraguayas/12999/ley-n-7599-2025-de-modernizaci-n-del-r-gimen-que-regula-y-fomenta-la-generaci-n-de-energ-a-el-ctrica-a-partir-de-fuentes-de-energ-as-renovables-no-convencionales-no-hidr-ulicas)
+8. [MITIC — Agenda Digital Paraguay](https://agendadigital.mitic.gov.py/sobre-el-proyecto/)
 9. [ABC Color Negocios — Consumo intensivo ANDE](https://www.abc.com.py/negocios/) (agosto 2026)
 10. [Wikipedia ES — Demografía de Paraguay](https://es.wikipedia.org/wiki/Demograf%C3%ADa_de_Paraguay)
 11. [Wikipedia ES — Economía de Paraguay](https://es.wikipedia.org/wiki/Econom%C3%ADa_de_Paraguay)
-12. [BCP — Proyecciones macroeconómicas](https://www.bcp.gov.py/)
+12. [Banco Mundial — PIB per cápita: Paraguay](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=PY)
 13. [IPCC AR6 — Impactos regionales en Sudamérica](https://www.ipcc.ch/report/ar6/wg2/)
 14. [ABC Color / Silvana Bogarín — "Período 2026-2030: prevén subas hasta del 46%", estudio Ceare](https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/08/09/periodo-2026-2030-preven-subas-hasta-del-46/) (9 agosto 2026)
-15. [CIER 2025 — Encuesta de Tarifas Eléctricas](https://www.cier.org/)
+15. [CIER 2025 — Informe Ejecutivo de Tarifas Eléctricas](https://cier.org/conocimiento/informe-ejecutivo-de-tarifas-electricas-2025/)
 
 <script type="application/ld+json">
 {

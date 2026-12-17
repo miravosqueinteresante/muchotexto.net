@@ -4,5 +4,3 @@
 2026-07-25-cadena-valor-data-center	'research_cadena-valor-data-center/spotcheck.md' vacio o incompleto (N lineas utiles)
 2026-07-25-cadena-valor-data-center	Falta el bloque TL;DR obligatorio: '> **En resumen:**' con N-N bullets despues del hook y antes del primer HN.
 2026-07-25-cadena-valor-data-center	Fuentes con URL de homepage (bloqueante): https://uptimeinstitute.com/, https://www.datacenterdynamics.com/, https://hivedigitaltechnologies.com/, https://www.se.com/, https://www.nvidia.com/, https://www.cbre.com/. Usar la URL específica o agregar el dominio a scripts/url_homepage_allowlist.txt si la portada ES la fuente primaria.
-2026-08-05-paraguay-2040-futuro-datos	'research_paraguay-N-futuro-datos/spotcheck.md' vacio o incompleto (N lineas utiles)
-2026-08-05-paraguay-2040-futuro-datos	Fuentes con URL de homepage (bloqueante): https://www.ine.gov.py/, https://www.hivedigitaltechnologies.com/, https://www.worldbank.org/, https://www.bacn.gov.py/, https://www.bcp.gov.py/, https://www.cier.org/. Usar la URL específica o agregar el dominio a scripts/url_homepage_allowlist.txt si la portada ES la fuente primaria.
