@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay ya sufrió ciberataques chinos y su defensa tiene 13 años"
 seo_title: "Paraguay y los ciberataques chinos"
 date: 2026-07-17
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-17
 categories: articulos
 pilar: 2
 resumen: "CERT-PY funciona desde 2012. En 2024 hackers chinos infiltraron el gobierno. En 2025 un ataque expuso 7.4M de registros."
@@ -59,7 +59,7 @@ La primera es visibilidad. CERT-PY tiene la capacidad técnica de monitorear la 
 
 La segunda es autenticación. El ataque al Colonial Pipeline se habría prevenido con autenticación de doble factor. La filtración de Letonia empezó con una credencial robada. La mayoría de los ataques exitosos contra gobiernos en 2026 siguen explotando el mismo vector que en 2016: contraseñas débiles o reutilizadas. Implementar autenticación de doble factor en todos los sistemas del gobierno paraguayo costaría menos de un millón de dólares y eliminaría el vector de ataque más común.
 
-La tercera es segmentación. Si un atacante compromete el sistema de una municipalidad, no debería poder moverse lateralmente hacia el sistema de la ANDE o del Ministerio de Hacienda. La red del Estado paraguayo necesita ser segmentada de manera que un incidente en una institución no se convierta en un incidente nacional. El ataque de junio de 2025 —que afectó a 18 agencias desde un solo proveedor— es la prueba de que esa segmentación no existe.
+La tercera es segmentación. Si un atacante compromete el sistema de una municipalidad, no debería poder moverse lateralmente hacia el sistema de la ANDE o del Ministerio de Hacienda. La red del Estado paraguayo necesita ser segmentada de manera que un incidente en una institución no se convierta en un incidente nacional. El ataque DDoS de mayo de 2025, que afectó temporalmente a 18 agencias, es la prueba de que esa segmentación no existe.
 
 La cuarta es la ley de delitos informáticos. Paraguay ratificó el Convenio de Budapest pero no tipificó en su código penal las conductas que el convenio obliga a perseguir. Sin una ley de delitos informáticos, un fiscal paraguayo que recibe una denuncia por intrusión en sistemas no tiene un tipo penal claro para imputar. Es un vacío que vuelve inocua la ratificación del tratado.
 
