@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay tiene más infraestructura que estrategia para la IA"
 seo_title: "Infraestructura de IA sin estrategia"
 date: 2026-07-16
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-17
 categories: articulos
 pilar: 2
 resumen: "Paraguay acumula 300 MW ASIC y 100 MW de infraestructura sin asignar, pero no tiene estrategia nacional de IA. ¿Qué es la IA soberana y qué puede hacer un país de USD 45 mil millones de PIB?"
@@ -47,7 +47,7 @@ Paraguay no tiene un plan de IA soberana. Pero tiene piezas que pocos países de
 
 La pieza más grande se llama HIVE Digital Technologies. Esta empresa con sede operativa en San Antonio, Texas, que cotiza en TSX y Nasdaq, [ya opera 300 MW en Paraguay]({% post_url 2026-07-07-criptomineria-paraguay-energia-barata %}) —200 MW en Yguazú y 100 MW en Valenzuela, completados en tres fases entre junio y noviembre de 2025— principalmente para minería Bitcoin. En paralelo, construye 100 MW de infraestructura adicional en Yguazú, alimentada con electricidad de Itaipú, con energización prevista para Q4 2026 y el data center Tier III en H2 2027. La capacidad está sin asignar entre minería, AI y HPC: no es una expansión GPU confirmada. El plan total es alcanzar 400 megavatios en Paraguay, que representarían el 74% de su huella renovable global esperada (~540 MW en 2026). Si esa capacidad se asigna a GPU, Paraguay quedaría entre los países de la región con más cómputo; hoy no está asignada.
 
-La segunda pieza es el data center estatal Tier III que el MITIC está construyendo con financiamiento del BID, dentro del Programa de Apoyo a la Agenda Digital de 130 millones de dólares. La licitación se adjudicó en mayo de 2026 al Consorcio TIC. El plazo de ejecución es de 20 meses. La certificación es Uptime Institute Tier III. La capacidad proyectada: 5.000 máquinas virtuales y 2.000 contenedores. Este data center va a alojar NubePY, la nube gubernamental que ya atiende a 113 instituciones públicas y procesó más de 12 millones de transacciones digitales. No es un centro de cómputo para IA -no está diseñado para entrenar modelos-, pero es el prerrequisito sin el cual la IA soberana no puede existir: infraestructura donde el Estado controla sus propios datos.
+La segunda pieza es el data center estatal Tier III que el MITIC está construyendo con financiamiento del BID, dentro del Programa de Apoyo a la Agenda Digital de 130 millones de dólares. La licitación se adjudicó en mayo de 2026 al Consorcio TIC. La vigencia del contrato es de 20 meses y el plazo de ejecución, de 18 meses. La certificación es Uptime Institute Tier III. La capacidad proyectada: 5.000 máquinas virtuales y 2.000 contenedores. Este data center va a alojar NubePY, la nube gubernamental que ya atiende a 113 instituciones públicas y procesó más de 12 millones de transacciones digitales. No es un centro de cómputo para IA -no está diseñado para entrenar modelos-, pero es el prerrequisito sin el cual la IA soberana no puede existir: infraestructura donde el Estado controla sus propios datos.
 
 La tercera pieza es Yguazú Digital, el proyecto binacional con Taiwán, que sigue siendo más una promesa que un plan: el MITIC lo describe como "el futuro Data Center Binacional de Inteligencia Artificial", pero no hay cronograma público ni presupuesto detallado.
 
