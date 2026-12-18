@@ -4,13 +4,15 @@ title: "Taiwán (República de China)"
 description: >
   Perfil de Taiwán en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Taiwán (República de China).
 permalink: /entidades/taiwan/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: taiwan
 entity_name: Taiwán
 entity_name_full: Taiwán (República de China)
 entity_description: >
   Taiwán es el último aliado diplomático de Paraguay en Sudamérica y su socio estratégico en tecnología. TSMC fabrica más del 90% de los chips más avanzados del mundo. Coopera técnicamente con Paraguay mediante el ICDF; el ICDF y el MITIC fueron designados organismos ejecutores de Yguazú Digital. En agosto de 2026 ADATA evaluaba instalar una planta en Paraguay, con prospección en Minga Guazú, bajo los regímenes de maquila y ensamblaje; en 2024 fue segunda por ingresos en módulos DRAM. La alianza con Taiwán es un factor relevante en la posición geopolítica del país en la guerra fría tecnológica entre China y EE.UU.
 entity_category: geopolítica
+entity_schema_type: Country
+entity_url: https://www.taiwan.gov.tw/
 faq:
   - q: "¿Qué acuerdos tiene Taiwán con Paraguay en tecnología?"
     a: "Taiwán firmó un memorando de entendimiento con Paraguay en mayo de 2026 para crear Yguazú Digital, un proyecto de data center de IA de hasta 1.000 MW."
@@ -23,7 +25,7 @@ faq:
 related_articles:
   - title: "Por qué Paraguay es el último país sudamericano que apuesta por Taiwán"
     url: /articulos/2026/07/09/paraguay-china-taiwan-geopolitica-ia/
-    context: "El 8 de mayo de 2026, los cancilleres de ambos países firmaron en Taiwán un paquete de acuerdos de cooperación, presenciado por los presidentes Santiago Peña y Lai Ching-te. El proyecto Yguazú Digital se presentaría después. En las fotos oficiales,.."
+    context: "El 8 de mayo de 2026, Paraguay y Taiwán firmaron en Taiwán un paquete de acuerdos de cooperación durante la gira oficial del presidente Santiago Peña, junto a Lai Ching-te. El proyecto Yguazú Digital se presentaría después. En las fotos oficiales,..."
   - title: "Por qué Taiwán no fabrica semiconductores en Paraguay"
     url: /articulos/2026/07/15/semiconductores-taiwan-paraguay/
     context: "Una sola empresa fabrica más del 90% de los chips más avanzados del mundo. Se llama TSMC, está en Taiwán, y facturó 122 mil millones de dólares en 2025. NVIDIA, Apple, AMD, Qualcomm —todas dependen de una isla de 36.000 kilómetros cuadrados para..."

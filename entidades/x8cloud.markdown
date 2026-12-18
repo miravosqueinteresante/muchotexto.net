@@ -4,13 +4,15 @@ title: "X8 Cloud | Observatorio de IA en Paraguay"
 description: >
   Perfil de X8 Cloud en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre X8 Cloud, con fuentes primarias locales.
 permalink: /entidades/x8cloud/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: x8cloud
 entity_name: X8 Cloud
 entity_name_full: X8 Cloud
 entity_description: >
   Empresa con sede en Los Ángeles que anunció un plan de USD 10-50B a 30 años para construir data centers de IA en Paraguay. Anunció operaciones comerciales iniciales de 50 MW para inicios de 2026; al 4 de marzo de 2026 ANDE informó al Congreso que solo existía un memorando de entendimiento firmado en septiembre de 2025, sin contrato de suministro ni inicio de obra confirmado. Ese memorando es anterior a la Ley 7599/2025 y al Decreto 6034/2026: el proyecto se enmarca en el debate posterior sobre la apertura del sector. Sus anuncios deben leerse como proyectos: no hay contrato público verificado con ANDE ni un cronograma de fases auditado. Su riesgo es que la promesa de capacidad se confunda con capacidad construida.
 entity_category: empresa
+entity_schema_type: Corporation
+entity_url: https://x8cloud.ai/
 faq:
   - q: "¿Qué es X8 Cloud?"
     a: "X8 Cloud es una empresa estadounidense con sede en Los Ángeles que anunció un plan de USD 10.000 a 50.000 millones en 30 años para data centers de IA en Paraguay. No es una empresa paraguaya."

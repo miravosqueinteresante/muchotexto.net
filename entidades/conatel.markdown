@@ -4,13 +4,15 @@ title: "Comisión Nacional de Telecomunicaciones"
 description: >
   Perfil de Conatel en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Comisión Nacional de Telecomunicaciones.
 permalink: /entidades/conatel/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: conatel
 entity_name: Conatel
 entity_name_full: Comisión Nacional de Telecomunicaciones
 entity_description: >
   Organismo regulador de las telecomunicaciones de Paraguay. Administra el espectro radioeléctrico y adjudicó las licitaciones de 5G: la primera en 2025 (Claro y Nubicom) y la segunda en 2026 (Tigo y Personal). Regula la conectividad del país.
 entity_category: gobierno
+entity_schema_type: GovernmentOrganization
+entity_url: https://www.conatel.gov.py/
 faq:
   - q: "¿Qué regula CONATEL en Paraguay?"
     a: "CONATEL (Comisión Nacional de Telecomunicaciones) regula las telecomunicaciones, incluyendo el espectro radioeléctrico, la calidad de servicio y la conectividad."

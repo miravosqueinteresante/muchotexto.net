@@ -4,13 +4,15 @@ title: "Dirección Nacional de Migraciones (DNM)"
 description: >
   Perfil de Migraciones en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Dirección Nacional de Migraciones (DNM).
 permalink: /entidades/migraciones/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: migraciones
 entity_name: Migraciones
 entity_name_full: Dirección Nacional de Migraciones (DNM)
 entity_description: >
   Autoridad migratoria de Paraguay. Concede la residencia permanente y aplica la Ley 6984/2022. El artículo 46 de esa ley es la base de la residencia permanente por inversión que promociona el Investor Pass; Migraciones registró 47.687 solicitudes y otorgó 40.600 residencias en 2025.
 entity_category: gobierno
+entity_schema_type: GovernmentOrganization
+entity_url: https://migraciones.gov.py/
 faq:
   - q: "¿La Dirección de Migraciones ofrece trámites digitales?"
     a: "La Dirección Nacional de Migraciones permite iniciar trámites en línea a través de Paraguay.gov.py, como consultas de estado migratorio y solicitudes de documentos; algunos exigen presentación física de documentos originales."

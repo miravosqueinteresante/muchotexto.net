@@ -4,13 +4,15 @@ title: "Banco Interamericano de Desarrollo"
 description: >
   Perfil de BID en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Banco Interamericano de Desarrollo.
 permalink: /entidades/bid/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: bid
 entity_name: BID
 entity_name_full: Banco Interamericano de Desarrollo
 entity_description: >
   Organismo multilateral que financió la Agenda Digital de Paraguay con un préstamo de USD 130M (2019) y participó como socio del MOPC y el VMME en la publicación de la Estrategia Nacional de Hidrógeno Verde (2025). Socio recurrente en infraestructura digital y energética del país. El Data Center Estatal Tier III del MITIC también fue financiado por el BID.
 entity_category: geopolítica
+entity_schema_type: Organization
+entity_url: https://www.iadb.org/
 faq:
   - q: "¿Qué financiamiento aporta el BID a Paraguay en tecnología?"
     a: "El BID financió con USD 130 millones (2019) el programa de Red Nacional de Fibra Óptica para extender la conectividad y mejorar la calidad del servicio. La Etapa 1 agrupó redes de organismos públicos."

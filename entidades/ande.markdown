@@ -4,13 +4,15 @@ title: "Administración Nacional de Electricidad"
 description: >
   Perfil de ANDE en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Administración Nacional de Electricidad.
 permalink: /entidades/ande/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: ande
 entity_name: ANDE
 entity_name_full: Administración Nacional de Electricidad
 entity_description: >
   La ANDE es la empresa estatal de electricidad de Paraguay. Compra la energía de Itaipú y Yacyretá, genera en Acaray (210 MW) y opera las redes de transmisión y distribución del país. El sistema paraguayo dispone de unos 8.760 MW, de los que 7.000 MW corresponden a la parte de Itaipú asignada a Paraguay. Es el principal proveedor de energía para data centers y criptominería, y aplica la nueva reglamentación de renovables no convencionales no hidráulicas (Ley 7599/2025 y Decreto 6034/2026).
 entity_category: infraestructura
+entity_schema_type: GovernmentOrganization
+entity_url: https://www.ande.gov.py/
 faq:
   - q: "¿Cuánta energía genera Paraguay y cuánto consume?"
     a: "Paraguay genera aproximadamente 44 TWh/año. El consumo nacional fue de 29.419 GWh (29,4 TWh) en 2025, según la memoria anual de ANDE, y el excedente se exporta a Brasil y Argentina."
@@ -32,6 +34,9 @@ related_articles:
   - title: "El Estado ya puede comprar I+D, pero no es una venta segura"
     url: /articulos/2026/11/16/compra-publica-innovacion-paraguay/
     context: "ANDE es uno de los dos pilotos de Compra Pública de Innovación; el reto Energía Segura busca reducir pérdidas eléctricas no técnicas en baja tensión en una zona crítica de Luque."
+  - title: "Luces y sombras de la apertura eléctrica en Paraguay"
+    url: /articulos/2026/05/27/apertura-sector-electrico-privado-paraguay/
+    context: "> En resumen; > - El Decreto 6034 reglamenta la Ley 7599/2025 y ordena cuatro figuras; autogenerador, cogenerador, generador y exportador de energía renovable no hidráulica. > - Los grandes consumidores de 30 MW o más podrán comprar directamente..."
   - title: "Yguazú Digital y la apuesta de Paraguay por convertirse en hub de IA"
     url: /articulos/2026/06/23/yguazu-digital-paraguay-hub-ia-mas-grande-del-mundo/
     context: "El proyecto se llama Yguazú Digital. El nombre viene del guaraní; y (agua) + guasu (grande). Agua grande. Es una referencia directa a la riqueza hidroeléctrica del país —Itaipú, Yacyretá— y una declaración de intenciones; convertir la energía en..."
@@ -128,4 +133,4 @@ obs_casos-de-uso:
     context: "Atome PLC anunció en 2022 una planta de amoníaco verde de USD 665 millones en Villeta y firmó un contrato de energía con la ANDE por hasta 145 MW. Cuatro años después no construyó nada y rescindió el..."
 ---
 
-12 articulos en el observatorio mencionan a ANDE.
+13 articulos en el observatorio mencionan a ANDE.

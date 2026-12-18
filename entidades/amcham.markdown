@@ -4,13 +4,14 @@ title: "Cámara de Comercio Paraguayo-Americana"
 description: >
   Perfil de AmCham Paraguay en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Cámara de Comercio Paraguayo-Americana.
 permalink: /entidades/amcham/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: amcham
 entity_name: AmCham Paraguay
 entity_name_full: Cámara de Comercio Paraguayo-Americana
 entity_description: >
   Cámara binacional que impulsó un foro internacional para posicionar a Paraguay como hub de inteligencia artificial, energía limpia e infraestructura digital. AmCham y Parcapy organizaron el foro en Silicon Valley en junio de 2026; Marco Riquelme (MIC) fue uno de los expositores. Para este observatorio cumple una función de articulación comercial e institucional: en el debate de IA, su valor está en conectar empresas paraguayas con inversores estadounidenses y traducir prioridades de política a agendas de negocios. Su influencia depende de la agenda de sus miembros y de su capacidad de convocar a decisores públicos.
 entity_category: comunidad
+entity_schema_type: Organization
 faq:
   - q: "¿Qué es AmCham Paraguay?"
     a: "AmCham Paraguay es la Cámara de Comercio Paraguayo-Americana; según ABC Color, busca capitalizar el clima de negocios entre ambos países para atraer empresas interesadas."

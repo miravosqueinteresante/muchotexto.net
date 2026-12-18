@@ -28,5 +28,27 @@ class TestManualArticles(unittest.TestCase):
         self.assertTrue(all(a["score"] == 2 for a in out))
 
 
+class TestSchemaYUrlOficial(unittest.TestCase):
+    def _entity(self, **extra):
+        base = {
+            "slug": "peter-thiel", "name": "Peter Thiel", "name_full": "Peter Thiel",
+            "description": "Cofundador de PayPal.", "category": "geopolitica",
+        }
+        base.update(extra)
+        return base
+
+    def test_emite_schema_type_y_url_oficial(self):
+        page = be.generate_entity_page(
+            self._entity(schema_type="Person", url_oficial="https://example.org/thiel"), [], {}
+        )
+        self.assertIn("entity_schema_type: Person", page)
+        self.assertIn("entity_url: https://example.org/thiel", page)
+
+    def test_sin_url_oficial_no_emite_entity_url(self):
+        page = be.generate_entity_page(self._entity(schema_type="Person"), [], {})
+        self.assertIn("entity_schema_type: Person", page)
+        self.assertNotIn("entity_url:", page)
+
+
 if __name__ == "__main__":
     unittest.main()

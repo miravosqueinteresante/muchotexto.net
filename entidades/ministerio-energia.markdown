@@ -4,13 +4,15 @@ title: "Ministerio de Energía | IA en Paraguay"
 description: >
   Perfil de Ministerio de Energía en el Observatorio de IA en Paraguay: artículos, leyes, datos verificables y fuentes primarias locales.
 permalink: /entidades/ministerio-energia/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: ministerio-energia
 entity_name: Ministerio de Energía
 entity_name_full: Ministerio de Energía, Minería e Hidrocarburos
 entity_description: >
   Ministerio propuesto por el Ejecutivo el 13 de agosto de 2026. El proyecto crea tres viceministerios (Energía, Minería e Hidrocarburos) y absorbería al Viceministerio de Minas y Energía (MOPC) y a la Dirección de Combustibles (MIC). Es un proyecto en debate, no una institución creada.
 entity_category: gobierno
+entity_schema_type: GovernmentOrganization
+entity_url: https://minasyenergia.mopc.gov.py/
 faq:
   - q: "¿Existe el Ministerio de Energía en Paraguay?"
     a: "No. Es un proyecto de ley presentado en agosto de 2026 que crearía el 'Ministerio de Energía, Minería e Hidrocarburos' con 3 viceministerios. Actualmente solo existe el Viceministerio de Minas y Energía (VMME) dentro del MOPC."

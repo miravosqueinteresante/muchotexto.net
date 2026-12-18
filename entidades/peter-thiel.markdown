@@ -4,13 +4,14 @@ title: "Peter Thiel | IA en Paraguay"
 description: >
   Perfil de Peter Thiel en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Peter Thiel, con fuentes primarias locales.
 permalink: /entidades/peter-thiel/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: peter-thiel
 entity_name: Peter Thiel
 entity_name_full: Peter Thiel
 entity_description: >
   Cofundador de PayPal, Palantir Technologies y Founders Fund. El 13 de mayo de 2026 se reunió en Mburuvicha Róga con el presidente Santiago Peña, quien publicó que conversaron sobre oportunidades para el capital privado en IA, energía y tecnología financiera. La visita fue exploratoria: no anunció inversión directa ni un proyecto propio. En su ensayo de 2009 escribió que «la gran tarea de los liberales es encontrar una salida de la política en todas sus formas» (traducción propia). Según el análisis publicado por este sitio, el debate local se centra en el historial de vigilancia de Palantir y en qué condiciones se usarían datos paraguayos.
 entity_category: geopolítica
+entity_schema_type: Person
 faq:
   - q: "¿Qué dijo Peter Thiel sobre Paraguay?"
     a: "La declaración pública verificada es el posteo de Santiago Peña: «Conversamos sobre las oportunidades que Paraguay ofrece para el capital privado en sectores como inteligencia artificial, energía y tecnología financiera». No hay cita de Thiel sobre Itaipú, Yguazú Digital ni experimentos de gobernanza."

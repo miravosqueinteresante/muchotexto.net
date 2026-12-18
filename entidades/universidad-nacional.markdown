@@ -4,13 +4,15 @@ title: "Universidad Nacional de Asunción"
 description: >
   Perfil de UNA en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Universidad Nacional de Asunción.
 permalink: /entidades/universidad-nacional/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: universidad-nacional
 entity_name: UNA
 entity_name_full: Universidad Nacional de Asunción
 entity_description: >
   La universidad más grande de Paraguay, fundada en 1889. Sus facultades de Ingeniería y Politécnica participan en la formación de profesionales tecnológicos del país, que gradúa en promedio unos 400 informáticos por año (INE vía La Tribuna, 22 de enero de 2026). Co-organiza IBERAMIA 2026 con la UCA, con el apoyo de UCOM y SOPAIA. Para este observatorio representa la capacidad de formación de talento tech del país.
 entity_category: academia
+entity_schema_type: CollegeOrUniversity
+entity_url: https://www.una.py/
 faq:
   - q: "¿Qué rol tiene la Universidad Nacional en IA?"
     a: "La Universidad Nacional de Asunción (UNA) es la universidad más grande de Paraguay, fundada en 1889, con facultades de ingeniería y ciencias que forman profesionales en tecnología. Participa en IBERAMIA 2026, organizada con la UCA."
@@ -27,7 +29,7 @@ related_articles:
     context: "En noviembre de 2027 van a pasar dos cosas al mismo tiempo en Paraguay. La primera; va a entrar en vigor la Ley 7593, la primera ley Integral de protección de datos personales de la historia del país. La segunda; apunta a abrir sus puertas la..."
   - title: "Por qué Asunción no es una ciudad inteligente todavía"
     url: /articulos/2026/07/17/smart-cities-asuncion-paraguay/
-    context: "Medellín tiene un sistema de teleféricos públicos que conecta barrios pobres con el metro. Seis líneas, 14 kilómetros, 22 millones de pasajeros al año. La línea K costó 26 millones de dólares en 2004 y redujo un viaje de dos horas y media a 30..."
+    context: "Medellín resolvió parte de su problema de movilidad con un teleférico. Hoy el Metrocable tiene seis líneas, 20 estaciones y 14,62 kilómetros; en 2025 el sistema Metro, que lo integra, movió 310,2 millones de viajes. La línea K, la primera, unió..."
   - title: "Qué le pasa a una ciudad paraguaya cuando llega un data center"
     url: /articulos/2026/08/04/impacto-local-data-center-paraguay/
     context: "A mediados de 2025, una empresa de infraestructura digital que cotiza en la TSX de Canadá -HIVE Digital Technologies, con sede operativa en San Antonio, Texas— completó la..."

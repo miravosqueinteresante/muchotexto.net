@@ -4,13 +4,15 @@ title: "KOGA Impact Lab"
 description: >
   Perfil de KOGA Impact Lab en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre KOGA Impact Lab.
 permalink: /entidades/koga/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: koga
 entity_name: KOGA Impact Lab
 entity_name_full: KOGA Impact Lab
 entity_description: >
   Aceleradora y hub de innovación con más de 14 años operando en Paraguay. Organiza convocatorias, DemoDays, bootcamps y eventos, y combina programas, mentorías y proyectos de impacto con casos como Samsung, Tigo Business y Cervepar — Coca-Cola. Para este observatorio es un punto de encuentro del ecosistema emprendedor tech: acompaña etapas iniciales, pero no sustituye la inversión privada ni la política pública de talento. El texto público de su sitio no permite verificar las cifras de startups apoyadas ni de emprendedores capacitados.
 entity_category: comunidad
+entity_schema_type: Organization
+entity_url: https://koga.com.py/
 faq:
   - q: "¿Qué es KOGA?"
     a: "KOGA es una aceleradora y hub de innovación con más de 14 años en Paraguay. Organiza convocatorias, DemoDays, bootcamps y eventos."

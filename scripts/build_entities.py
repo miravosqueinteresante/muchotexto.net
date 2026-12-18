@@ -479,6 +479,10 @@ def generate_entity_page(entity, related_articles, obs_matches):
         if stripped:
             lines.append(f"  {stripped}")
     lines.append(f"entity_category: {category}")
+    if entity.get("schema_type"):
+        lines.append(f"entity_schema_type: {entity['schema_type']}")
+    if entity.get("url_oficial"):
+        lines.append(f"entity_url: {entity['url_oficial']}")
 
     # FAQ: preguntas frecuentes (opcional, desde entities.yml)
     faq = entity.get("faq", [])

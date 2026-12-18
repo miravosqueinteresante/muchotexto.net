@@ -185,7 +185,7 @@ fecha_publicacion, fecha_extraccion, metodo_extraccion, estado_verificacion
 1. **Serie del conector** (generación, suministro, pérdidas, clientes, consumo) → se sincroniza desde datos-publicos; NO se edita a mano.
 2. **Canon editorial verificado** (tarifas GCIE e IA, timeline de decretos, proyección Ceare, distinciones, consumo por categoría) → vive en `_data/energia.yml` contra AGENTS.md; se re-verifica cada 30 días (última: 8-dic-2026; próxima: 7-ene-2027).
 
-**Entidades energéticas con datos:** `ande`, `itaipu`, `yacyreta` tienen `datos_url` en `_data/entities.yml` y sección "Datos verificados" en sus páginas. Para crear/editar la página de una entidad, regenerar con `python scripts/build_entities.py` (nunca a mano).
+**Entidades energéticas con datos:** `ande`, `itaipu`, `yacyreta` tienen `datos_url` en `_data/entities.yml` y sección "Datos verificados" en sus páginas. Para crear/editar la página de una entidad, regenerar con `python scripts/build_entities.py` (nunca a mano). Cada entidad declara `schema_type` (`Person`, `GovernmentOrganization`, `Organization`, `Corporation`, `CollegeOrUniversity`, `Country`) y, cuando existe una URL oficial verificada (200), `url_oficial`, que se publica como `sameAs` en el JSON-LD junto con un `BreadcrumbList`. Los campos son opcionales con fallback `Organization`, pero una entidad nueva debería incluirlos.
 
 **Re-verificación sistemática del canon:** los claims críticos y volátiles viven en `scripts/canon_verificacion.yml` con su fecha de verificación y caducidad. `python scripts/audit_canon.py` lista los vencidos (exit 1 si los hay). Al re-verificar un claim, actualizar su `fecha_verificacion` ahí.
 

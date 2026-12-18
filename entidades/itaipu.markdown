@@ -4,13 +4,15 @@ title: "Itaipú Binacional"
 description: >
   Perfil de Itaipú en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Itaipú Binacional, con fuentes primarias locales.
 permalink: /entidades/itaipu/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: itaipu
 entity_name: Itaipú
 entity_name_full: Itaipú Binacional
 entity_description: >
   La mayor generadora de energía limpia y renovable del mundo por producción acumulada, creada por el Tratado de 1973, en operación desde mayo de 1984 y operada por Paraguay y Brasil. Genera 14.000 MW (7.000 MW para cada país); en 2025 suministró 25.768 GWh a Paraguay, el 87,6% del consumo eléctrico nacional, y cede el excedente de la cuota paraguaya a Brasil. Históricamente, entre 1984 y 2025 el aprovechamiento acumulado de esa cuota fue del 20,3%. El acuerdo tarifario 2024-2026 vence el 31 de diciembre de 2026; la revisión del Anexo C se reanudó en noviembre de 2025. La energía de Itaipú alimenta los data centers de HIVE y, según los propios inversores, es una de las ventajas competitivas de Paraguay en la economía de la IA.
 entity_category: infraestructura
+entity_schema_type: GovernmentOrganization
+entity_url: https://www.itaipu.gov.py/
 faq:
   - q: "¿Cuánta energía produce Itaipú y cuánto le corresponde a Paraguay?"
     a: "Itaipú tiene 14.000 MW de capacidad total (7.000 MW para cada país). En 2025 suministró 25.768 GWh a Paraguay, el 87,6% del consumo eléctrico nacional; el resto de la cuota paraguaya se cede a Brasil."
@@ -27,6 +29,9 @@ related_articles:
   - title: "Lo que Itaipú le enseña a Paraguay sobre inteligencia artificial"
     url: /articulos/2026/08/02/modelo-itaipu-gobernanza-ia/
     context: "El 8 de mayo de 2026, Santiago Peña y Lai Ching-te firmaron en Taipei un memorando de entendimiento para construir Yguazú Digital, un centro de datos de inteligencia..."
+  - title: "Luces y sombras de la apertura eléctrica en Paraguay"
+    url: /articulos/2026/05/27/apertura-sector-electrico-privado-paraguay/
+    context: "La electricidad paraguaya nace de un río y de una paradoja. Casi toda sale de tres hidroeléctricas —Itaipú, Yacyretá y Acaray—, pero hasta este año no existía un marco operativo para que un privado generara energía renovable y se la vendiera a otro.."
   - title: "Yguazú Digital y la apuesta de Paraguay por convertirse en hub de IA"
     url: /articulos/2026/06/23/yguazu-digital-paraguay-hub-ia-mas-grande-del-mundo/
     context: "El proyecto se llama Yguazú Digital. El nombre viene del guaraní; y (agua) + guasu (grande). Agua grande. Es una referencia directa a la riqueza hidroeléctrica del país —Itaipú, Yacyretá— y una declaración de intenciones; convertir la energía en..."
@@ -103,4 +108,4 @@ obs_casos-de-uso:
     context: "41 empresas con 943,8 MW reservados y 5.465 GWh de consumo bajo el Programa GCIE, pero las condiciones individuales de cada contrato no son de acceso público habitual. Un acuerdo ANDE-Atome (60 MW)..."
 ---
 
-6 articulos en el observatorio mencionan a Itaipú.
+7 articulos en el observatorio mencionan a Itaipú.

@@ -4,13 +4,15 @@ title: "Taiwan Semiconductor Manufacturing Company"
 description: >
   Perfil de TSMC en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Taiwan Semiconductor Manufacturing Company.
 permalink: /entidades/tsmc/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: tsmc
 entity_name: TSMC
 entity_name_full: Taiwan Semiconductor Manufacturing Company
 entity_description: >
   El mayor fabricante de chips por encargo (foundry), con 72,5% del mercado en el segundo trimestre de 2026. Produce más del 90% de los chips avanzados del mundo. Expertos taiwaneses del sector, no identificados como delegados de TSMC en la fuente abierta, participaron en foros bilaterales Paraguay-Taiwán. Fabrica chips diseñados por otras empresas y no vende chips con marca propia. La mayor parte de su capacidad avanzada está concentrada en Taiwán, lo que convierte a la isla en un punto crítico de la cadena global de IA. Para Paraguay, su relevancia es geopolítica: explica por qué Taiwán es un socio estratégico y por qué la relación con China condiciona la agenda tecnológica.
 entity_category: geopolítica
+entity_schema_type: Corporation
+entity_url: https://www.tsmc.com/
 faq:
   - q: "¿TSMC tiene presencia en Paraguay?"
     a: "TSMC no tiene fábrica operativa en Paraguay. Su relevancia para el país es geopolítica: es el mayor fabricante de chips por encargo y concentra la mayor parte de su capacidad avanzada en Taiwán."

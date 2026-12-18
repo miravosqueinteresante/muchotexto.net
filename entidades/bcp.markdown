@@ -4,13 +4,14 @@ title: "Banco Central del Paraguay"
 description: >
   Perfil de BCP en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Banco Central del Paraguay.
 permalink: /entidades/bcp/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: bcp
 entity_name: BCP
 entity_name_full: Banco Central del Paraguay
 entity_description: >
   Autoridad monetaria de Paraguay y operador del SIPAP/SIP, el sistema de pagos del país. Su módulo de pagos instantáneos (SPI) movió en 2025 el equivalente a más de tres veces el PIB. En 2026 lanzó el QR Hub interoperable y una hoja de ruta para expandir los pagos a comercios e impuestos, con un proyecto piloto para estudiar la conexión con Pix de Brasil, sin integración operativa.
 entity_category: gobierno
+entity_schema_type: GovernmentOrganization
 faq:
   - q: "¿Qué es el BCP y su rol en pagos digitales?"
     a: "El Banco Central del Paraguay (BCP) gestiona el Sistema de Pagos Instantáneos (SPI) con 382 millones de operaciones en 2025 y lanzó el QR Hub para pagos interoperables."

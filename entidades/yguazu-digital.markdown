@@ -4,13 +4,14 @@ title: "Proyecto Yguazú Digital"
 description: >
   Perfil de Yguazú Digital en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Proyecto Yguazú Digital.
 permalink: /entidades/yguazu-digital/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: yguazu-digital
 entity_name: Yguazú Digital
 entity_name_full: Proyecto Yguazú Digital
 entity_description: >
   Proyecto binacional Paraguay-Taiwán para construir un centro de datos de IA, uno de los proyectos anunciados más grandes de la región. Tres fases: 10 MW (financiamiento taiwanés anunciado de USD 200 millones), 100 MW y hasta 1 GW; las fases posteriores son metas declaradas sin costos verificados. El ICDF contactó a Google, Microsoft y Amazon para evaluar su interés en invertir. El MITIC lo describe como una de las iniciativas estratégicas de la alianza entre ambos países.
 entity_category: infraestructura
+entity_schema_type: Organization
 faq:
   - q: "¿Qué es Yguazú Digital y cuánta energía consumirá?"
     a: "Yguazú Digital es un proyecto de data center de IA en Paraguay firmado en mayo de 2026 con Taiwán, con 3 fases: 10 MW → 100 MW → 1.000 MW. Consumirá casi el equivalente a una unidad y media de Itaipú."
@@ -33,7 +34,7 @@ related_articles:
     context: "En noviembre de 2027, cuando apunta a abrir la primera fase de Yguazú Digital, Paraguay va a necesitar técnicos en refrigeración líquida para servidores de inteligencia artificial, ingenieros eléctricos especializados en subestaciones de alta..."
   - title: "Por qué Paraguay es el último país sudamericano que apuesta por Taiwán"
     url: /articulos/2026/07/09/paraguay-china-taiwan-geopolitica-ia/
-    context: "El 8 de mayo de 2026, los cancilleres de ambos países firmaron en Taiwán un paquete de acuerdos de cooperación, presenciado por los presidentes Santiago Peña y Lai Ching-te. El proyecto Yguazú Digital se presentaría después. En las fotos oficiales,.."
+    context: "El 8 de mayo de 2026, Paraguay y Taiwán firmaron en Taiwán un paquete de acuerdos de cooperación durante la gira oficial del presidente Santiago Peña, junto a Lai Ching-te. El proyecto Yguazú Digital se presentaría después. En las fotos oficiales,..."
   - title: "Qué es un data center y por qué Paraguay quiere construir uno"
     url: /articulos/2026/07/10/que-es-un-data-center-paraguay-ia/
     context: "En cada artículo de este sitio sobre inteligencia artificial en Paraguay aparece la expresión 'centro de datos' o 'data center'. Yguazú Digital, todavía un proyecto, aspira a ser uno. Los mineros de criptomonedas operan versiones más pequeñas. Los..."

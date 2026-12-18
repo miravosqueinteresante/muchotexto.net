@@ -4,13 +4,15 @@ title: "CERT-PY | Observatorio de IA en Paraguay"
 description: >
   Perfil de CERT-PY en el Observatorio de IA en Paraguay: artículos, leyes, datos verificables y fuentes primarias locales.
 permalink: /entidades/cert-py/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: cert-py
 entity_name: CERT-PY
 entity_name_full: Centro de Respuesta a Incidentes de Seguridad Informática de Paraguay
 entity_description: >
   Centro nacional de respuesta a incidentes de ciberseguridad, operativo desde 2012 bajo el MITIC. Coordina la respuesta a ataques informáticos contra infraestructura estatal. Un equipo de investigadores paraguayos y estadounidenses identificó al grupo Flax Typhoon, vinculado al gobierno chino, como responsable de intrusiones en el país, según OCCRP. En mayo de 2025 cibercriminales infiltraron varios ministerios; en junio un grupo de ransomware reclamó un rescate por presuntos datos de ciudadanos, que el Gobierno atribuyó a filtraciones previas sin confirmar una intrusión nueva.
 entity_category: gobierno
+entity_schema_type: GovernmentOrganization
+entity_url: https://www.cert.gov.py/
 faq:
   - q: "¿Qué es CERT-PY?"
     a: "CERT-PY es el Equipo de Respuesta a Incidentes de Seguridad Informática de Paraguay, dependiente del MITIC, encargado de coordinar la respuesta a ciberincidentes."

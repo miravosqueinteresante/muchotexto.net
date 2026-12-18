@@ -4,13 +4,15 @@ title: "Bancard | Observatorio de IA en Paraguay"
 description: >
   Perfil de Bancard en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Bancard S.A., con fuentes primarias locales.
 permalink: /entidades/bancard/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: bancard
 entity_name: Bancard
 entity_name_full: Bancard S.A.
 entity_description: >
   Procesadora de pagos paraguaya que desarrolló el estándar PY-QR de pagos con código QR, aprobado por el BCP en 2025. Desde 2024 permite a los comercios paraguayos cobrar con Pix de Brasil en sus POS Azul, mientras la integración oficial SPI↔Pix sigue sin acuerdo firmado.
 entity_category: empresa
+entity_schema_type: Organization
+entity_url: https://www.bancard.com.py/
 faq:
   - q: "¿Qué es Bancard y su red PY-QR?"
     a: "Bancard opera la red privada PY-QR con más de 181.000 comercios, más de 75 aplicaciones (bancos, financieras, cooperativas y billeteras) y 68,1% de los pagos electrónicos de su red."

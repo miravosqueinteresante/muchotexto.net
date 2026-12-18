@@ -4,13 +4,15 @@ title: "HIVE Digital Technologies Ltd."
 description: >
   Perfil de HIVE Digital Technologies en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre HIVE Digital Technologies Ltd..
 permalink: /entidades/hive-digital/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: hive-digital
 entity_name: HIVE Digital Technologies
 entity_name_full: HIVE Digital Technologies Ltd.
 entity_description: >
   Empresa de infraestructura digital listada en NASDAQ (HIVE). Opera 300 MW en Paraguay (200 MW Yguazú + 100 MW Valenzuela, fases completadas jun-nov 2025) y construye 100 MW adicionales de infraestructura en Yguazú, capacidad sin asignar entre minería, AI y HPC (energización prevista Q4 2026; Tier-III H2 2027). Plan total: 400 MW. Los PPAs de Yguazú y Valenzuela vencen el 31-dic-2027. Modelo dual: minería Bitcoin (93.5% revenue FY2026) + HPC/AI cloud. Lanzó BUZZ AI Cloud en marzo de 2026 en el data center Tier III de Tigo en Villa Elisa, Área Metropolitana de Asunción.
 entity_category: empresa
+entity_schema_type: Corporation
+entity_url: https://www.hivedigitaltechnologies.com/
 faq:
   - q: "¿Cuánta capacidad operativa tiene HIVE en Paraguay?"
     a: "HIVE opera ~300 MW en Paraguay (Yguazú Fases 1-2 y Valenzuela), con una expansión de 100 MW de infraestructura en construcción en Yguazú."

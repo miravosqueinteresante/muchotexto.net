@@ -4,13 +4,15 @@ title: "ARAICO (Iguazú AI City)"
 description: >
   Perfil de ARAICO en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre ARAICO (Iguazú AI City).
 permalink: /entidades/araico/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-18
 entity_id: araico
 entity_name: ARAICO
 entity_name_full: ARAICO (Iguazú AI City)
 entity_description: >
   Empresa privada incorporada en Estados Unidos, fundada por los paraguayos Alejandro Zuccolillo (presidente) y Nicolás Arréllaga (CEO). Desarrolla Iguazú AI City, un campus de data centers de IA de hasta 1,3 GW en Yguazú, Alto Paraná, con una inversión anunciada de hasta USD 12.000 millones en tres etapas. Su primera fase (6 MW) tiene entrega prevista para diciembre de 2026.
 entity_category: empresa
+entity_schema_type: Corporation
+entity_url: https://araico.ai/
 faq:
   - q: "¿Qué es Araico y cuánta energía consumirá?"
     a: "Araico firmó un contrato de 15 años con ANDE por hasta 286 MW para un data center. Arranca el 1 de diciembre de 2026 con 6 MW en 23 kV."
