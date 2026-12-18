@@ -175,6 +175,17 @@ def find_mentions_in_posts(entity_name):
     return unique[:MAX_RESULTS]
 
 
+# Siglas que coinciden con palabras comunes del español: solo se busca el nombre completo.
+AMBIGUOUS_ENTITY_NAMES = {"UNA"}
+
+
+def match_names(name, name_full):
+    """Nombres a buscar para una entidad, en orden de especificidad."""
+    if name in AMBIGUOUS_ENTITY_NAMES:
+        return [name_full] if name_full != name else []
+    return [name] if name_full == name else [name, name_full]
+
+
 # ─── Observatory cross-references ────────────────────────────────────────
 
 def fix_url(url):
@@ -567,6 +578,21 @@ def load_entities():
         return yaml.safe_load(f)
 
 
+def article_entity_index(entity_articles, entities):
+    """URL del articulo -> entidades que lo mencionan, ordenadas por nombre."""
+    names = {e["slug"]: e.get("name", e["slug"]) for e in entities}
+    index = {}
+    for slug, articles in entity_articles.items():
+        for article in articles:
+            url = article.get("url")
+            if not url:
+                continue
+            index.setdefault(url, []).append({"slug": slug, "name": names.get(slug, slug)})
+    for entries in index.values():
+        entries.sort(key=lambda item: item["name"])
+    return index
+
+
 def main():
     entities = load_entities()
     obs_entries = load_observatory_entries()
@@ -596,10 +622,11 @@ def main():
         name = entity["name"]
         name_full = entity.get("name_full", name)
 
-        related = find_mentions_in_posts(name)
-        # Full-name fallback for entities like MITIC
-        if not related and name_full != name:
-            related = find_mentions_in_posts(name_full)
+        related = []
+        for candidate in match_names(name, name_full):
+            related = find_mentions_in_posts(candidate)
+            if related:
+                break
         related = merge_manual_articles(related, entity)
 
         entity_articles[slug] = related
@@ -621,6 +648,12 @@ def main():
         generated += 1
 
     print(f"\n{generated} entity pages generated in entidades/")
+
+    index = article_entity_index(entity_articles, entities)
+    index_path = os.path.join(REPO_DIR, "_data", "entidades_por_articulo.yml")
+    with open(index_path, "w", encoding="utf-8") as f:
+        yaml.safe_dump(index, f, allow_unicode=True, sort_keys=True)
+    print(f"entidades_por_articulo.yml: {len(index)} articulos con entidades")
 
     graph = compute_graph(entities, entity_articles, entity_laws)
     node_slugs = {n["slug"] for n in graph["nodes"]}

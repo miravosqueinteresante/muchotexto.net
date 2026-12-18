@@ -29,7 +29,7 @@
     radar: n/a
     regulacion: n/a
     claims: n/a
-    entidades: updated
+    entidades: n/a
     grafo: n/a
   motivos:
     cronologia: El artículo no declara hitos en su front matter.
@@ -41,6 +41,7 @@
       este backfill.
     claims: No se identificó un claim en la página pública en este backfill.
     grafo: El grafo no indexa URLs de artículos.
+    entidades: El artículo no aparece en ninguna página de entidad tras corregir el falso positivo de UNA en el matcher.
 2026-05-15-cinco-tecnologias-que-prometieron-cambiar-todo:
   superficies:
     pilar: updated
@@ -52,7 +53,7 @@
     radar: n/a
     regulacion: n/a
     claims: n/a
-    entidades: updated
+    entidades: n/a
     grafo: n/a
   motivos:
     cronologia: El artículo no declara hitos en su front matter.
@@ -64,6 +65,7 @@
       este backfill.
     claims: No se identificó un claim en la página pública en este backfill.
     grafo: El grafo no indexa URLs de artículos.
+    entidades: El artículo no aparece en ninguna página de entidad tras corregir el falso positivo de UNA en el matcher.
 2026-05-16-peter-thiel-paraguay-experimento:
   superficies:
     pilar: updated
@@ -235,7 +237,7 @@
     radar: n/a
     regulacion: n/a
     claims: n/a
-    entidades: updated
+    entidades: n/a
     grafo: n/a
   motivos:
     cronologia: El artículo no declara hitos en su front matter.
@@ -247,6 +249,7 @@
       este backfill.
     claims: No se identificó un claim en la página pública en este backfill.
     grafo: El grafo no indexa URLs de artículos.
+    entidades: El artículo no aparece en ninguna página de entidad tras corregir el falso positivo de UNA en el matcher.
 2026-07-01-de-la-soja-al-silicio-matriz-exportadora-paraguay:
   superficies:
     pilar: updated
@@ -698,7 +701,7 @@
     radar: n/a
     regulacion: n/a
     claims: n/a
-    entidades: updated
+    entidades: n/a
     grafo: n/a
   motivos:
     cronologia: El artículo no declara hitos en su front matter.
@@ -710,6 +713,7 @@
       este backfill.
     claims: No se identificó un claim en la página pública en este backfill.
     grafo: El grafo no indexa URLs de artículos.
+    entidades: El artículo no aparece en ninguna página de entidad tras corregir el falso positivo de UNA en el matcher.
 2026-07-21-ia-justicia-paraguay:
   superficies:
     pilar: updated

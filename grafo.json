@@ -272,13 +272,13 @@
       "source": "ande",
       "target": "araico",
       "type": "ley",
-      "label": "Decreto 6034"
+      "label": "Ley 7599"
     },
     {
       "source": "ande",
       "target": "araico",
       "type": "ley",
-      "label": "Ley 7599"
+      "label": "Decreto 6034"
     },
     {
       "source": "ande",
@@ -300,18 +300,6 @@
     },
     {
       "source": "ande",
-      "target": "universidad-nacional",
-      "type": "articulo",
-      "label": "La salida de Atome no es una pérdida de USD 665 millones"
-    },
-    {
-      "source": "ande",
-      "target": "universidad-nacional",
-      "type": "articulo",
-      "label": "El Estado ya puede comprar I+D, pero no es una venta segura"
-    },
-    {
-      "source": "ande",
       "target": "ministerio-energia",
       "type": "articulo",
       "label": "El ente regulador de energía que Paraguay diseña con concurso público"
@@ -320,13 +308,13 @@
       "source": "ande",
       "target": "ministerio-energia",
       "type": "ley",
-      "label": "Decreto 6034"
+      "label": "Ley 7599"
     },
     {
       "source": "ande",
       "target": "ministerio-energia",
       "type": "ley",
-      "label": "Ley 7599"
+      "label": "Decreto 6034"
     },
     {
       "source": "itaipu",
@@ -437,12 +425,6 @@
       "label": "Lo que Itaipú le enseña a Paraguay sobre inteligencia artificial"
     },
     {
-      "source": "yguazu-digital",
-      "target": "universidad-nacional",
-      "type": "articulo",
-      "label": "Paraguay aprobó una ley de protección de datos que cambia las reglas"
-    },
-    {
       "source": "taiwan",
       "target": "santiago-pena",
       "type": "articulo",
@@ -461,22 +443,10 @@
       "label": "Por qué Taiwán no fabrica semiconductores en Paraguay"
     },
     {
-      "source": "taiwan",
-      "target": "universidad-nacional",
-      "type": "articulo",
-      "label": "Paraguay aprobó una ley de protección de datos que cambia las reglas"
-    },
-    {
       "source": "hive-digital",
       "target": "x8cloud",
       "type": "articulo",
       "label": "Lo que el capital de Silicon Valley busca en Paraguay y no encuentra"
-    },
-    {
-      "source": "hive-digital",
-      "target": "universidad-nacional",
-      "type": "articulo",
-      "label": "Qué le pasa a una ciudad paraguaya cuando llega un data center"
     },
     {
       "source": "hive-digital",
@@ -504,12 +474,6 @@
     },
     {
       "source": "x8cloud",
-      "target": "universidad-nacional",
-      "type": "articulo",
-      "label": "El experimento paraguayo de Peter Thiel"
-    },
-    {
-      "source": "x8cloud",
       "target": "amcham",
       "type": "articulo",
       "label": "Lo que el capital de Silicon Valley busca en Paraguay y no encuentra"
@@ -518,13 +482,13 @@
       "source": "araico",
       "target": "ministerio-energia",
       "type": "ley",
-      "label": "Decreto 6034"
+      "label": "Ley 7599"
     },
     {
       "source": "araico",
       "target": "ministerio-energia",
       "type": "ley",
-      "label": "Ley 7599"
+      "label": "Decreto 6034"
     },
     {
       "source": "peter-thiel",
@@ -533,28 +497,10 @@
       "label": "El experimento paraguayo de Peter Thiel"
     },
     {
-      "source": "peter-thiel",
-      "target": "universidad-nacional",
-      "type": "articulo",
-      "label": "El experimento paraguayo de Peter Thiel"
-    },
-    {
-      "source": "santiago-pena",
-      "target": "universidad-nacional",
-      "type": "articulo",
-      "label": "El experimento paraguayo de Peter Thiel"
-    },
-    {
       "source": "santiago-pena",
       "target": "bcp",
       "type": "articulo",
       "label": "Qué datos tuyos tenía Ueno y qué pasa con ellos ahora"
-    },
-    {
-      "source": "universidad-nacional",
-      "target": "tigo",
-      "type": "articulo",
-      "label": "El data center Tier III que Paraguay ya tiene hace una década"
     },
     {
       "source": "conatel",

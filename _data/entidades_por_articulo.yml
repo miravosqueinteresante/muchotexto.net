@@ -1,0 +1,201 @@
+/articulos/2026/05/16/peter-thiel-paraguay-experimento/:
+- name: Peter Thiel
+  slug: peter-thiel
+- name: Santiago Peña
+  slug: santiago-pena
+- name: X8 Cloud
+  slug: x8cloud
+/articulos/2026/05/27/apertura-sector-electrico-privado-paraguay/:
+- name: ANDE
+  slug: ande
+- name: Itaipú
+  slug: itaipu
+- name: Yacyretá
+  slug: yacyreta
+/articulos/2026/06/23/yguazu-digital-paraguay-hub-ia-mas-grande-del-mundo/:
+- name: ANDE
+  slug: ande
+- name: Itaipú
+  slug: itaipu
+- name: Yacyretá
+  slug: yacyreta
+- name: Yguazú Digital
+  slug: yguazu-digital
+/articulos/2026/07/01/de-la-soja-al-silicio-matriz-exportadora-paraguay/:
+- name: KOGA Impact Lab
+  slug: koga
+/articulos/2026/07/07/ley-proteccion-datos-paraguay-ia/:
+- name: Taiwán
+  slug: taiwan
+- name: Yguazú Digital
+  slug: yguazu-digital
+/articulos/2026/07/08/red-electrica-paraguay-ia/:
+- name: Itaipú
+  slug: itaipu
+- name: Yacyretá
+  slug: yacyreta
+- name: Yguazú Digital
+  slug: yguazu-digital
+/articulos/2026/07/09/educacion-tech-paraguay-ia/:
+- name: Yguazú Digital
+  slug: yguazu-digital
+/articulos/2026/07/09/paraguay-china-taiwan-geopolitica-ia/:
+- name: Santiago Peña
+  slug: santiago-pena
+- name: Taiwán
+  slug: taiwan
+- name: Yguazú Digital
+  slug: yguazu-digital
+/articulos/2026/07/10/fintech-paraguay-ecosistema/:
+- name: BCP
+  slug: bcp
+- name: Bancard
+  slug: bancard
+/articulos/2026/07/10/que-es-un-data-center-paraguay-ia/:
+- name: Yguazú Digital
+  slug: yguazu-digital
+/articulos/2026/07/14/startups-ia-paraguay/:
+- name: KOGA Impact Lab
+  slug: koga
+/articulos/2026/07/15/semiconductores-taiwan-paraguay/:
+- name: ANDE
+  slug: ande
+- name: TSMC
+  slug: tsmc
+- name: Taiwán
+  slug: taiwan
+/articulos/2026/07/16/gobierno-digital-paraguay/:
+- name: BID
+  slug: bid
+- name: MITIC
+  slug: mitic
+/articulos/2026/07/16/starlink-paraguay-conectividad/:
+- name: Conatel
+  slug: conatel
+- name: Starlink
+  slug: starlink
+/articulos/2026/07/17/ciberseguridad-paraguay/:
+- name: CERT-PY
+  slug: cert-py
+/articulos/2026/07/17/itaipu-2027-energia-paraguay/:
+- name: Itaipú
+  slug: itaipu
+- name: PTI-PY
+  slug: pti-py
+/articulos/2026/07/25/cadena-valor-data-center/:
+- name: HIVE Digital Technologies
+  slug: hive-digital
+- name: Yguazú Digital
+  slug: yguazu-digital
+/articulos/2026/07/27/hidrogeno-verde-paraguay/:
+- name: PTI-PY
+  slug: pti-py
+/articulos/2026/07/31/silicon-valley-cono-sur-paraguay/:
+- name: AmCham Paraguay
+  slug: amcham
+- name: HIVE Digital Technologies
+  slug: hive-digital
+- name: X8 Cloud
+  slug: x8cloud
+/articulos/2026/08/02/modelo-itaipu-gobernanza-ia/:
+- name: ANDE
+  slug: ande
+- name: Itaipú
+  slug: itaipu
+- name: Santiago Peña
+  slug: santiago-pena
+- name: Taiwán
+  slug: taiwan
+- name: Yguazú Digital
+  slug: yguazu-digital
+/articulos/2026/08/04/energia-renovable-cambio-climatico-paraguay/:
+- name: Itaipú
+  slug: itaipu
+- name: Yacyretá
+  slug: yacyreta
+/articulos/2026/08/04/impacto-local-data-center-paraguay/:
+- name: HIVE Digital Technologies
+  slug: hive-digital
+/articulos/2026/08/05/paraguay-2040-futuro-datos/:
+- name: ANDE
+  slug: ande
+/articulos/2026/08/12/mesa-energetica-pen-2050-paraguay/:
+- name: Ministerio de Energía
+  slug: ministerio-energia
+/articulos/2026/08/19/ente-regulador-energia/:
+- name: ANDE
+  slug: ande
+- name: Ministerio de Energía
+  slug: ministerio-energia
+/articulos/2026/08/19/ministerio-energia-mineria-hidrocarburos/:
+- name: Ministerio de Energía
+  slug: ministerio-energia
+/articulos/2026/08/19/modelo-institucional-psr-sector-electrico/:
+- name: Ministerio de Energía
+  slug: ministerio-energia
+/articulos/2026/08/20/estudio-ceare-tarifa-paraguay/:
+- name: ANDE
+  slug: ande
+- name: BID
+  slug: bid
+/articulos/2026/08/28/adata-minga-guazu-memorias-semiconductores/:
+- name: Taiwán
+  slug: taiwan
+/articulos/2026/09/03/contenido-basura-agentes-ia/:
+- name: CERT-PY
+  slug: cert-py
+/articulos/2026/09/16/los-contratos-secretos-de-ande/:
+- name: ANDE
+  slug: ande
+- name: Itaipú
+  slug: itaipu
+/articulos/2026/09/21/tigo-data-center-tier-iii-paraguay/:
+- name: Tigo
+  slug: tigo
+/articulos/2026/09/23/energia-nuclear-paraguay-eeuu/:
+- name: ANDE
+  slug: ande
+/articulos/2026/09/25/paraguay-investor-pass-residencia-inversores/:
+- name: Migraciones
+  slug: migraciones
+/articulos/2026/09/30/araico-supercomputadora-yguazu-paraguay/:
+- name: ANDE
+  slug: ande
+- name: ARAICO
+  slug: araico
+/articulos/2026/10/02/atome-ande-salida-paraguay/:
+- name: ANDE
+  slug: ande
+/articulos/2026/10/15/5g-segunda-subasta-paraguay/:
+- name: Conatel
+  slug: conatel
+- name: Tigo
+  slug: tigo
+/articulos/2026/10/16/sip-pagos-instantaneos-transfronterizos-pix/:
+- name: BCP
+  slug: bcp
+/articulos/2026/10/20/qr-hub-paraguay/:
+- name: BCP
+  slug: bcp
+- name: Bancard
+  slug: bancard
+/articulos/2026/10/25/inteligencia-alquiler-ia-soledad-dependencia/:
+- name: ANDE
+  slug: ande
+/articulos/2026/11/13/que-datos-tuyos-tenia-ueno/:
+- name: BCP
+  slug: bcp
+- name: Santiago Peña
+  slug: santiago-pena
+/articulos/2026/11/16/compra-publica-innovacion-paraguay/:
+- name: ANDE
+  slug: ande
+https://www.abc.com.py/politica/2026/06/22/ia-y-tecnologia-amcham-organiza-foro-en-silicon-valley:
+- name: AmCham Paraguay
+  slug: amcham
+https://www.iberamia.org/iberamia/iberamia2026/call-for-papers:
+- name: SOPAIA
+  slug: sopaia
+https://www.sopaia.org/:
+- name: SOPAIA
+  slug: sopaia

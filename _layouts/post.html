@@ -134,6 +134,18 @@ layout: default
 
   {{ content }}
 
+  {% assign page_entities = site.data.entidades_por_articulo[page.url] %}
+  {% if page_entities %}
+  <section class="post-entities">
+    <h2 class="related-title">Entidades mencionadas</h2>
+    <ul class="post-tags">
+      {%- for ent in page_entities -%}
+        <li><a class="post-tag" href="{{ '/entidades/' | append: ent.slug | append: '/' | relative_url }}">{{ ent.name }}</a></li>
+      {%- endfor -%}
+    </ul>
+  </section>
+  {% endif %}
+
   {% if page.categories contains 'editorial' %}
     ---
 

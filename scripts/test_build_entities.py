@@ -71,5 +71,37 @@ class TestSchemaYUrlOficial(unittest.TestCase):
         self.assertLessEqual(len(meta), 160)
 
 
+class TestIndiceArticuloEntidades(unittest.TestCase):
+    def test_invierte_mapa_y_ordena(self):
+        entities = [{"slug": "ande", "name": "ANDE"}, {"slug": "bcp", "name": "BCP"}]
+        entity_articles = {
+            "ande": [{"url": "/a/"}, {"url": "/b/"}],
+            "bcp": [{"url": "/a/"}],
+            "sin-arts": [],
+        }
+        idx = be.article_entity_index(entity_articles, entities)
+        self.assertEqual([e["slug"] for e in idx["/a/"]], ["ande", "bcp"])
+        self.assertEqual(idx["/b/"], [{"slug": "ande", "name": "ANDE"}])
+        self.assertNotIn("/c/", idx)
+
+    def test_slug_sin_entidad_usa_el_slug_como_nombre(self):
+        idx = be.article_entity_index({"huerfana": [{"url": "/x/"}]}, [])
+        self.assertEqual(idx["/x/"][0]["name"], "huerfana")
+
+
+class TestNombresAmbiguos(unittest.TestCase):
+    def test_una_solo_matchea_el_nombre_completo(self):
+        self.assertEqual(
+            be.match_names("UNA", "Universidad Nacional de Asunción"),
+            ["Universidad Nacional de Asunción"],
+        )
+
+    def test_nombre_normal_intenta_sigla_y_luego_completo(self):
+        self.assertEqual(
+            be.match_names("ANDE", "Administración Nacional de Electricidad"),
+            ["ANDE", "Administración Nacional de Electricidad"],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
