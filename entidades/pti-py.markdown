@@ -2,7 +2,7 @@
 layout: entidad
 title: "Parque Tecnológico Itaipú Paraguay"
 description: >
-  Perfil de PTI-PY en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Parque Tecnológico Itaipú Paraguay.
+  PTI-PY: Centro de investigación y desarrollo tecnológico vinculado a Itaipú Binacional. Opera una unidad experimental de hidrógeno verde con capacidad prevista
 permalink: /entidades/pti-py/
 last_modified_at: 2026-12-18
 entity_id: pti-py

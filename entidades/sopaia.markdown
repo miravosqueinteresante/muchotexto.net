@@ -2,7 +2,7 @@
 layout: entidad
 title: "SOPAIA | Observatorio de IA en Paraguay"
 description: >
-  Perfil de SOPAIA en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Sociedad Paraguaya de Inteligencia Artificial.
+  SOPAIA: Organización de utilidad pública sin fines de lucro que reúne a profesionales, investigadores y entusiastas de la IA en Paraguay. Promueve el uso
 permalink: /entidades/sopaia/
 last_modified_at: 2026-12-18
 entity_id: sopaia

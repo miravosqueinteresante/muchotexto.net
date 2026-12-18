@@ -50,5 +50,26 @@ class TestSchemaYUrlOficial(unittest.TestCase):
         self.assertNotIn("entity_url:", page)
 
 
+    def test_meta_description_deriva_del_entity_description(self):
+        desc = (
+            "Cofundador de PayPal, Palantir Technologies y Founders Fund. "
+            "El 13 de mayo de 2026 se reunió en Mburuvicha Róga con el presidente Santiago Peña "
+            "para conversar sobre capital privado en IA, energía y tecnología financiera."
+        )
+        page = be.generate_entity_page(self._entity(description=desc), [], {})
+        lines = page.splitlines()
+        meta = lines[lines.index("description: >") + 1].strip()
+        self.assertGreaterEqual(len(meta), 120)
+        self.assertLessEqual(len(meta), 160)
+        self.assertIn("PayPal", meta)
+        self.assertTrue(meta.startswith("Peter Thiel"))
+
+    def test_meta_description_corta_cae_al_template(self):
+        page = be.generate_entity_page(self._entity(description="Cofundador de PayPal."), [], {})
+        meta = next(l.strip() for l in page.splitlines() if l.strip().startswith("Perfil de Peter Thiel"))
+        self.assertGreaterEqual(len(meta), 120)
+        self.assertLessEqual(len(meta), 160)
+
+
 if __name__ == "__main__":
     unittest.main()

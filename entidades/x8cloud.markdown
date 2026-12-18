@@ -2,7 +2,7 @@
 layout: entidad
 title: "X8 Cloud | Observatorio de IA en Paraguay"
 description: >
-  Perfil de X8 Cloud en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre X8 Cloud, con fuentes primarias locales.
+  X8 Cloud: Empresa con sede en Los Ángeles que anunció un plan de USD 10-50B a 30 años para construir data centers de IA en Paraguay. Anunció operaciones
 permalink: /entidades/x8cloud/
 last_modified_at: 2026-12-18
 entity_id: x8cloud

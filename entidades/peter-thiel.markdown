@@ -2,7 +2,7 @@
 layout: entidad
 title: "Peter Thiel | IA en Paraguay"
 description: >
-  Perfil de Peter Thiel en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Peter Thiel, con fuentes primarias locales.
+  Peter Thiel: Cofundador de PayPal, Palantir Technologies y Founders Fund. El 13 de mayo de 2026 se reunió en Mburuvicha Róga con el presidente Santiago Peña,
 permalink: /entidades/peter-thiel/
 last_modified_at: 2026-12-18
 entity_id: peter-thiel

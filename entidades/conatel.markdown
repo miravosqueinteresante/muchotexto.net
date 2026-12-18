@@ -2,7 +2,7 @@
 layout: entidad
 title: "Comisión Nacional de Telecomunicaciones"
 description: >
-  Perfil de Conatel en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Comisión Nacional de Telecomunicaciones.
+  Conatel: Organismo regulador de las telecomunicaciones de Paraguay. Administra el espectro radioeléctrico y adjudicó las licitaciones de 5G: la primera en 2025
 permalink: /entidades/conatel/
 last_modified_at: 2026-12-18
 entity_id: conatel

@@ -2,7 +2,7 @@
 layout: entidad
 title: "Universidad Nacional de Asunción"
 description: >
-  Perfil de UNA en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Universidad Nacional de Asunción.
+  UNA: La universidad más grande de Paraguay, fundada en 1889. Sus facultades de Ingeniería y Politécnica participan en la formación de profesionales
 permalink: /entidades/universidad-nacional/
 last_modified_at: 2026-12-18
 entity_id: universidad-nacional

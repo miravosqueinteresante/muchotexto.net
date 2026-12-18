@@ -2,7 +2,7 @@
 layout: entidad
 title: "Proyecto Yguazú Digital"
 description: >
-  Perfil de Yguazú Digital en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Proyecto Yguazú Digital.
+  Yguazú Digital: Proyecto binacional Paraguay-Taiwán para construir un centro de datos de IA, uno de los proyectos anunciados más grandes de la región. Tres
 permalink: /entidades/yguazu-digital/
 last_modified_at: 2026-12-18
 entity_id: yguazu-digital

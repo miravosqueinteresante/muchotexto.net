@@ -2,7 +2,7 @@
 layout: entidad
 title: "Ministerio de Energía | IA en Paraguay"
 description: >
-  Perfil de Ministerio de Energía en el Observatorio de IA en Paraguay: artículos, leyes, datos verificables y fuentes primarias locales.
+  Ministerio de Energía: Ministerio propuesto por el Ejecutivo el 13 de agosto de 2026. El proyecto crea tres viceministerios (Energía, Minería e Hidrocarburos)
 permalink: /entidades/ministerio-energia/
 last_modified_at: 2026-12-18
 entity_id: ministerio-energia

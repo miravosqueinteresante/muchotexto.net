@@ -22,6 +22,17 @@ CTX = {"url": "/articulos/2026/09/16/x/", "title": "Titulo del articulo"}
 
 
 class TestHelpers(unittest.TestCase):
+    def test_llms_entidades_formatea_y_recorta(self):
+        ents = [
+            {"slug": "ande", "name": "ANDE", "description": "Administración Nacional de Electricidad."},
+            {"slug": "x", "name": "X", "description": "d" * 300},
+            {"name": "sin slug"},
+        ]
+        lines = bd.build_llms_entities(ents).splitlines()
+        self.assertEqual(len(lines), 2)
+        self.assertTrue(lines[0].startswith("- [ANDE](https://muchotexto.net/entidades/ande/): "))
+        self.assertLessEqual(len(lines[1]), 160)
+
     def test_touch_page_date(self):
         with tempfile.TemporaryDirectory() as d:
             path = os.path.join(d, "page.md")

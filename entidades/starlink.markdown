@@ -2,7 +2,7 @@
 layout: entidad
 title: "Starlink (SpaceX)"
 description: >
-  Perfil de Starlink en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Starlink (SpaceX), con fuentes primarias locales.
+  Starlink: Servicio de internet satelital de SpaceX que opera en Paraguay desde 2023. Alrededor de 20.000 terminales autorizadas; 1.600 kits de conectividad
 permalink: /entidades/starlink/
 last_modified_at: 2026-12-18
 entity_id: starlink

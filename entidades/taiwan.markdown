@@ -2,7 +2,7 @@
 layout: entidad
 title: "Taiwán (República de China)"
 description: >
-  Perfil de Taiwán en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Taiwán (República de China).
+  Taiwán: Taiwán es el último aliado diplomático de Paraguay en Sudamérica y su socio estratégico en tecnología. TSMC fabrica más del 90% de los chips más
 permalink: /entidades/taiwan/
 last_modified_at: 2026-12-18
 entity_id: taiwan

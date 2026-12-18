@@ -2,7 +2,7 @@
 layout: entidad
 title: "Banco Central del Paraguay"
 description: >
-  Perfil de BCP en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Banco Central del Paraguay.
+  BCP: Autoridad monetaria de Paraguay y operador del SIPAP/SIP, el sistema de pagos del país. Su módulo de pagos instantáneos (SPI) movió en 2025 el equivalente
 permalink: /entidades/bcp/
 last_modified_at: 2026-12-18
 entity_id: bcp

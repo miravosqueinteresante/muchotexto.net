@@ -2,7 +2,7 @@
 layout: entidad
 title: "Administración Nacional de Electricidad"
 description: >
-  Perfil de ANDE en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Administración Nacional de Electricidad.
+  ANDE: La ANDE es la empresa estatal de electricidad de Paraguay. Compra la energía de Itaipú y Yacyretá, genera en Acaray (210 MW) y opera las redes de
 permalink: /entidades/ande/
 last_modified_at: 2026-12-18
 entity_id: ande

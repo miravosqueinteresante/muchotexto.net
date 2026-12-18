@@ -102,6 +102,39 @@ sameAs: [@cesanz](https://x.com/cesanz), [LinkedIn](https://www.linkedin.com/in/
 
 <!-- ARTICULOS:FIN -->
 
+## Entidades del observatorio
+
+<!-- ENTIDADES:INICIO -->
+
+- [MITIC](https://muchotexto.net/entidades/mitic/): Creado en 2018 por la Ley 6207, el MITIC es el ministerio responsable de la política digital de Paraguay.
+- [ANDE](https://muchotexto.net/entidades/ande/): La ANDE es la empresa estatal de electricidad de Paraguay. Compra la energía de Itaipú y Yacyretá, genera en
+- [Itaipú](https://muchotexto.net/entidades/itaipu/): La mayor generadora de energía limpia y renovable del mundo por producción acumulada, creada por el
+- [Yacyretá](https://muchotexto.net/entidades/yacyreta/): La Entidad Binacional Yacyretá (EBY), creada con Argentina en 1973, es la segunda mayor
+- [Yguazú Digital](https://muchotexto.net/entidades/yguazu-digital/): Proyecto binacional Paraguay-Taiwán para construir un centro de datos de IA, uno de los
+- [Taiwán](https://muchotexto.net/entidades/taiwan/): Taiwán es el último aliado diplomático de Paraguay en Sudamérica y su socio estratégico en tecnología.
+- [CERT-PY](https://muchotexto.net/entidades/cert-py/): Centro nacional de respuesta a incidentes de ciberseguridad, operativo desde 2012 bajo el MITIC.
+- [HIVE Digital Technologies](https://muchotexto.net/entidades/hive-digital/): Empresa de infraestructura digital listada en NASDAQ (HIVE). Opera 300 MW en
+- [Starlink](https://muchotexto.net/entidades/starlink/): Servicio de internet satelital de SpaceX que opera en Paraguay desde 2023. Alrededor de 20.000
+- [KOGA Impact Lab](https://muchotexto.net/entidades/koga/): Aceleradora y hub de innovación con más de 14 años operando en Paraguay. Organiza convocatorias,
+- [X8 Cloud](https://muchotexto.net/entidades/x8cloud/): Empresa con sede en Los Ángeles que anunció un plan de USD 10-50B a 30 años para construir data
+- [ARAICO](https://muchotexto.net/entidades/araico/): Empresa privada incorporada en Estados Unidos, fundada por los paraguayos Alejandro Zuccolillo
+- [Peter Thiel](https://muchotexto.net/entidades/peter-thiel/): Cofundador de PayPal, Palantir Technologies y Founders Fund. El 13 de mayo de 2026 se reunió en
+- [Santiago Peña](https://muchotexto.net/entidades/santiago-pena/): Expresidente de Paraguay. Asumió el 15 de agosto de 2023 y fue destituido por el Senado el
+- [BID](https://muchotexto.net/entidades/bid/): Organismo multilateral que financió la Agenda Digital de Paraguay con un préstamo de USD 130M (2019) y
+- [TSMC](https://muchotexto.net/entidades/tsmc/): El mayor fabricante de chips por encargo (foundry), con 72,5% del mercado en el segundo trimestre de 2026.
+- [SOPAIA](https://muchotexto.net/entidades/sopaia/): Organización de utilidad pública sin fines de lucro que reúne a profesionales, investigadores y
+- [PTI-PY](https://muchotexto.net/entidades/pti-py/): Centro de investigación y desarrollo tecnológico vinculado a Itaipú Binacional. Opera una unidad
+- [UNA](https://muchotexto.net/entidades/universidad-nacional/): La universidad más grande de Paraguay, fundada en 1889. Sus facultades de Ingeniería y
+- [AmCham Paraguay](https://muchotexto.net/entidades/amcham/): Cámara binacional que impulsó un foro internacional para posicionar a Paraguay como hub de
+- [Conatel](https://muchotexto.net/entidades/conatel/): Organismo regulador de las telecomunicaciones de Paraguay. Administra el espectro radioeléctrico y
+- [Tigo](https://muchotexto.net/entidades/tigo/): El principal operador móvil de Paraguay, con casi 4 millones de clientes. Opera un data center Tier III
+- [BCP](https://muchotexto.net/entidades/bcp/): Autoridad monetaria de Paraguay y operador del SIPAP/SIP, el sistema de pagos del país. Su módulo de pagos
+- [Bancard](https://muchotexto.net/entidades/bancard/): Procesadora de pagos paraguaya que desarrolló el estándar PY-QR de pagos con código QR, aprobado por el
+- [Migraciones](https://muchotexto.net/entidades/migraciones/): Autoridad migratoria de Paraguay. Concede la residencia permanente y aplica la Ley 6984/2022.
+- [Ministerio de Energía](https://muchotexto.net/entidades/ministerio-energia/): Ministerio propuesto por el Ejecutivo el 13 de agosto de 2026. El proyecto
+
+<!-- ENTIDADES:FIN -->
+
 - [Cronología](https://muchotexto.net/cronologia/): Hitos de IA, tecnología y energía en Paraguay desde 1973
 - [Radar legislativo](https://muchotexto.net/radar-legislativo/): Marco legal de IA en Paraguay — leyes, decretos y estrategias por estado
 - [Directorio](https://muchotexto.net/directorio/): Startups, aceleradoras, comunidades y data centers de IA en Paraguay

@@ -2,7 +2,7 @@
 layout: entidad
 title: "Itaipú Binacional"
 description: >
-  Perfil de Itaipú en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Itaipú Binacional, con fuentes primarias locales.
+  Itaipú: La mayor generadora de energía limpia y renovable del mundo por producción acumulada, creada por el Tratado de 1973, en operación desde mayo de 1984 y
 permalink: /entidades/itaipu/
 last_modified_at: 2026-12-18
 entity_id: itaipu

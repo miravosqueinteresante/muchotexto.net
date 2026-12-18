@@ -2,7 +2,7 @@
 layout: entidad
 title: "Santiago Peña Palacios"
 description: >
-  Perfil de Santiago Peña en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Santiago Peña Palacios.
+  Santiago Peña: Expresidente de Paraguay. Asumió el 15 de agosto de 2023 y fue destituido por el Senado el 6 de noviembre de 2026 por mal desempeño en el caso
 permalink: /entidades/santiago-pena/
 last_modified_at: 2026-12-18
 entity_id: santiago-pena

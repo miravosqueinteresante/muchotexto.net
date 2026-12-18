@@ -2,7 +2,7 @@
 layout: entidad
 title: "Dirección Nacional de Migraciones (DNM)"
 description: >
-  Perfil de Migraciones en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Dirección Nacional de Migraciones (DNM).
+  Migraciones: Autoridad migratoria de Paraguay. Concede la residencia permanente y aplica la Ley 6984/2022. El artículo 46 de esa ley es la base de la
 permalink: /entidades/migraciones/
 last_modified_at: 2026-12-18
 entity_id: migraciones

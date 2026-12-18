@@ -2,7 +2,7 @@
 layout: entidad
 title: "MITIC | Observatorio de IA en Paraguay"
 description: >
-  Perfil de MITIC en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Ministerio de Tecnologías de la Información y Comunicación.
+  MITIC: Creado en 2018 por la Ley 6207, el MITIC es el ministerio responsable de la política digital de Paraguay. Administra la identidad electrónica (1,5M+
 permalink: /entidades/mitic/
 last_modified_at: 2026-12-18
 entity_id: mitic

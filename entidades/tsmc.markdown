@@ -2,7 +2,7 @@
 layout: entidad
 title: "Taiwan Semiconductor Manufacturing Company"
 description: >
-  Perfil de TSMC en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Taiwan Semiconductor Manufacturing Company.
+  TSMC: El mayor fabricante de chips por encargo (foundry), con 72,5% del mercado en el segundo trimestre de 2026. Produce más del 90% de los chips avanzados del
 permalink: /entidades/tsmc/
 last_modified_at: 2026-12-18
 entity_id: tsmc

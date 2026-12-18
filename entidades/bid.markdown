@@ -2,7 +2,7 @@
 layout: entidad
 title: "Banco Interamericano de Desarrollo"
 description: >
-  Perfil de BID en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Banco Interamericano de Desarrollo.
+  BID: Organismo multilateral que financió la Agenda Digital de Paraguay con un préstamo de USD 130M (2019) y participó como socio del MOPC y el VMME en la
 permalink: /entidades/bid/
 last_modified_at: 2026-12-18
 entity_id: bid

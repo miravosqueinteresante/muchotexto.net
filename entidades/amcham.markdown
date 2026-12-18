@@ -2,7 +2,7 @@
 layout: entidad
 title: "Cámara de Comercio Paraguayo-Americana"
 description: >
-  Perfil de AmCham Paraguay en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Cámara de Comercio Paraguayo-Americana.
+  AmCham Paraguay: Cámara binacional que impulsó un foro internacional para posicionar a Paraguay como hub de inteligencia artificial, energía limpia e
 permalink: /entidades/amcham/
 last_modified_at: 2026-12-18
 entity_id: amcham

@@ -2,7 +2,7 @@
 layout: entidad
 title: "Bancard | Observatorio de IA en Paraguay"
 description: >
-  Perfil de Bancard en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Bancard S.A., con fuentes primarias locales.
+  Bancard: Procesadora de pagos paraguaya que desarrolló el estándar PY-QR de pagos con código QR, aprobado por el BCP en 2025. Desde 2024 permite a los
 permalink: /entidades/bancard/
 last_modified_at: 2026-12-18
 entity_id: bancard

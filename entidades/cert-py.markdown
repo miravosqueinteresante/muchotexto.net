@@ -2,7 +2,7 @@
 layout: entidad
 title: "CERT-PY | Observatorio de IA en Paraguay"
 description: >
-  Perfil de CERT-PY en el Observatorio de IA en Paraguay: artículos, leyes, datos verificables y fuentes primarias locales.
+  CERT-PY: Centro nacional de respuesta a incidentes de ciberseguridad, operativo desde 2012 bajo el MITIC. Coordina la respuesta a ataques informáticos contra
 permalink: /entidades/cert-py/
 last_modified_at: 2026-12-18
 entity_id: cert-py

@@ -2,7 +2,7 @@
 layout: entidad
 title: "KOGA Impact Lab"
 description: >
-  Perfil de KOGA Impact Lab en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre KOGA Impact Lab.
+  KOGA Impact Lab: Aceleradora y hub de innovación con más de 14 años operando en Paraguay. Organiza convocatorias, DemoDays, bootcamps y eventos, y combina
 permalink: /entidades/koga/
 last_modified_at: 2026-12-18
 entity_id: koga

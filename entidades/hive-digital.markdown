@@ -2,7 +2,7 @@
 layout: entidad
 title: "HIVE Digital Technologies Ltd."
 description: >
-  Perfil de HIVE Digital Technologies en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre HIVE Digital Technologies Ltd..
+  HIVE Digital Technologies: Empresa de infraestructura digital listada en NASDAQ (HIVE). Opera 300 MW en Paraguay (200 MW Yguazú + 100 MW Valenzuela, fases
 permalink: /entidades/hive-digital/
 last_modified_at: 2026-12-18
 entity_id: hive-digital

@@ -376,6 +376,44 @@ def write_llms(body):
     return body.count("\n- [")
 
 
+ENT_MARK_INI = "<!-- ENTIDADES:INICIO -->"
+ENT_MARK_FIN = "<!-- ENTIDADES:FIN -->"
+ENT_MAX_LINE = 160
+
+
+def build_llms_entities(entities):
+    """Una linea por entidad: nombre, URL de su ficha y descripcion recortada."""
+    lines = []
+    for ent in entities or []:
+        slug = str(ent.get("slug", "")).strip()
+        name = str(ent.get("name", "")).strip()
+        if not slug or not name:
+            continue
+        prefix = f"- [{name}]({SITE_URL}/entidades/{slug}/)"
+        desc = re.sub(r"\s+", " ", str(ent.get("description", ""))).strip()
+        room = ENT_MAX_LINE - len(prefix) - 2  # ": "
+        if room > 0 and len(desc) > room:
+            cut = desc.rfind(" ", 0, room)
+            desc = desc[:cut] if cut > 0 else desc[:room]
+        lines.append(prefix + (f": {desc}" if desc else ""))
+    return "\n".join(lines)
+
+
+def write_llms_entities(entities):
+    path = os.path.join(REPO, "llms.txt")
+    txt = read(path)
+    ini = txt.find(ENT_MARK_INI)
+    fin = txt.find(ENT_MARK_FIN)
+    if ini == -1 or fin == -1 or fin <= ini:
+        print("WARN: llms.txt sin marcadores de entidades; no se toca.")
+        return 0
+    body = build_llms_entities(entities)
+    new = txt[:ini + len(ENT_MARK_INI)] + "\n\n" + body + "\n\n" + txt[fin:]
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(new)
+    return len(body.splitlines()) if body else 0
+
+
 def main():
     if sys.platform == "win32":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -397,6 +435,12 @@ def main():
         print(f"OK: llms.txt = {n} articulos enlazados.")
     except Exception as e:
         print(f"WARN: no se pudo generar llms.txt ({e}); se conserva.")
+    try:
+        entities = yaml.safe_load(read(os.path.join(REPO, "_data", "entities.yml"))) or []
+        n = write_llms_entities(entities)
+        print(f"OK: llms.txt = {n} entidades enlazadas.")
+    except Exception as e:
+        print(f"WARN: no se pudo generar entidades de llms.txt ({e}); se conserva.")
     try:
         n = write_pillar(yaml)
         print(f"OK: ia-en-paraguay.markdown = {n} articulos enlazados.")

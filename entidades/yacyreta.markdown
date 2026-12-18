@@ -2,7 +2,7 @@
 layout: entidad
 title: "Entidad Binacional Yacyretá"
 description: >
-  Perfil de Yacyretá en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Entidad Binacional Yacyretá.
+  Yacyretá: La Entidad Binacional Yacyretá (EBY), creada con Argentina en 1973, es la segunda mayor hidroeléctrica de Paraguay. Aporta alrededor de 1.550 MW al
 permalink: /entidades/yacyreta/
 last_modified_at: 2026-12-18
 entity_id: yacyreta

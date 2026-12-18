@@ -2,7 +2,7 @@
 layout: entidad
 title: "ARAICO (Iguazú AI City)"
 description: >
-  Perfil de ARAICO en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre ARAICO (Iguazú AI City).
+  ARAICO: Empresa privada incorporada en Estados Unidos, fundada por los paraguayos Alejandro Zuccolillo (presidente) y Nicolás Arréllaga (CEO). Desarrolla
 permalink: /entidades/araico/
 last_modified_at: 2026-12-18
 entity_id: araico

@@ -458,9 +458,16 @@ def generate_entity_page(entity, related_articles, obs_matches):
     lines.append("---")
     lines.append("layout: entidad")
     lines.append(f'title: "{seo_title}"')
-    # meta description 120-160: con name_full si entra; si no, versión corta.
-    desc = (f"Perfil de {name} en el Observatorio de IA en Paraguay: "
-            f"artículos, leyes y datos verificables sobre {name_full}.")
+    # meta description 120-160: primero la descripción específica de la entidad;
+    # si no entra en el rango, el template del observatorio.
+    flat = re.sub(r"\s+", " ", description).strip()
+    desc = f"{name}: {flat}"
+    if len(desc) > 160:
+        cut = desc.rfind(" ", 0, 160)
+        desc = desc[:cut] if cut >= 120 else desc[:160]
+    if len(desc) < 120:
+        desc = (f"Perfil de {name} en el Observatorio de IA en Paraguay: "
+                f"artículos, leyes y datos verificables sobre {name_full}.")
     if len(desc) < 120:
         desc = desc[:-1] + ", con fuentes primarias locales."
     if len(desc) > 160:

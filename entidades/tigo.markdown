@@ -2,7 +2,7 @@
 layout: entidad
 title: "Tigo Paraguay (Telecel S.A.E.)"
 description: >
-  Perfil de Tigo en el Observatorio de IA en Paraguay: artículos, leyes y datos verificables sobre Tigo Paraguay (Telecel S.A.E.).
+  Tigo: El principal operador móvil de Paraguay, con casi 4 millones de clientes. Opera un data center Tier III certificado en Villa Elisa desde 2016, sobre el
 permalink: /entidades/tigo/
 last_modified_at: 2026-12-18
 entity_id: tigo
