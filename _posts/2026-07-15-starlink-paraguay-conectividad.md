@@ -4,7 +4,7 @@ title: "Starlink ya conecta a 20.000 paraguayos donde la fibra no llega"
 seo_title: "Starlink conecta a 20.000 paraguayos"
 date: 2026-07-15 21:00:00 -0400
 permalink: /articulos/2026/07/16/starlink-paraguay-conectividad/
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-18
 categories: articulos
 pilar: 3
 resumen: "Starlink opera en Paraguay desde 2023. Mil seiscientas antenas en escuelas rurales, 20.000 usuarios y una pregunta: ¿basta con conectar?"
@@ -86,6 +86,8 @@ Leé el análisis completo sobre conectividad y sociedad en la [guía de intelig
 - [DataReportal — Digital 2025: Paraguay](https://datareportal.com/reports/digital-2025-paraguay) — penetración de internet, conexiones móviles
 - [Ookla Speedtest — Paraguay Internet Speeds](https://www.speedtest.net/global-index/paraguay) (mayo 2026)
 - [Wikipedia — Demographics of Paraguay](https://en.wikipedia.org/wiki/Demographics_of_Paraguay) — población rural, indígena, Chaco
+- Reuters — "US negotiators threatened Starlink shutdown to pressure Ukraine" (21 febrero 2025)
+- Wall Street Journal — "Elon Musk's Secret Conversations With Vladimir Putin" (octubre 2024)
 
 <script type="application/ld+json">
 {
