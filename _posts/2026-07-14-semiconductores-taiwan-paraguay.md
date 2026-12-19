@@ -4,7 +4,7 @@ title: "Por qué Taiwán no fabrica semiconductores en Paraguay"
 seo_title: "Taiwán no fabrica chips en Paraguay"
 date: 2026-07-14 20:00:00 -0400
 permalink: /articulos/2026/07/15/semiconductores-taiwan-paraguay/
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-19
 categories: articulos
 pilar: 2
 resumen: "TSMC fabrica más del 90% de los chips avanzados del mundo. Paraguay tiene energía, agua y la alianza diplomática. ¿Por qué no hay una fábrica?"
@@ -38,7 +38,7 @@ Pero el Silicon Shield tiene grietas. La sequía de 2021 en Taiwán obligó a TS
 
 Taiwán no esperó a que el Silicon Shield se rompiera para moverse. En los últimos tres años, TSMC anunció la expansión más agresiva de su historia fuera de la isla.
 
-En Arizona, Estados Unidos, el plan de inversión acumulado supera los 165 mil millones de dólares. Seis fábricas, dos centros de empaquetado, un centro de investigación. La primera produce chips de 4 nanómetros desde 2025. La tercera, planeada para 2029, fabricará en 2 nanómetros —una generación por detrás de lo que TSMC produce en Taiwán, cumpliendo con la "regla N-1" que la empresa aplica sistemáticamente para proteger el liderazgo tecnológico de la isla.
+En Arizona, Estados Unidos, el plan de inversión acumulado de TSMC en el país supera los 165 mil millones de dólares. Seis fábricas, dos centros de empaquetado, un centro de investigación. La primera produce chips de 4 nanómetros desde 2025. La tercera, planeada para 2029, fabricará en 2 nanómetros —una generación por detrás de lo que TSMC produce en Taiwán, cumpliendo con la "regla N-1" que la empresa aplica sistemáticamente para proteger el liderazgo tecnológico de la isla.
 
 En Kumamoto, Japón, la inversión conjunta con Sony, Denso y Toyota supera los 22 mil millones de dólares. La primera planta abrió en diciembre de 2024 y fabrica chips maduros de 12 a 28 nanómetros. La segunda, prevista para 2027, llegará a 6 nanómetros.
 
@@ -52,7 +52,7 @@ El backend —las etapas de ensamblaje, prueba y empaquetado, menos intensivas e
 
 Paraguay tiene cosas que ningún otro país de la región puede ofrecer en la misma combinación.
 
-**Energía.** Itaipú genera 14.000 megavatios. Paraguay consume apenas una fracción —aproximadamente 5.300 megavatios en los picos de demanda (2025)— y exporta el resto a Brasil a precios que no cubren el costo real de generación. El país produce ocho veces más electricidad de la que consume, 100% hidroeléctrica. El precio industrial está entre 0.03 y 0.05 dólares por kilovatio-hora, el más bajo de Sudamérica.
+**Energía.** Itaipú genera 14.000 megavatios. Paraguay consume apenas una fracción —aproximadamente 5.300 megavatios en los picos de demanda (2025)— y exporta el resto a Brasil a precios que no cubren el costo real de generación. El país produce alrededor de un 50% más de electricidad de la que consume, casi toda hidroeléctrica. El precio industrial está entre 0.03 y 0.05 dólares por kilovatio-hora, el más bajo de Sudamérica.
 
 TSMC consume aproximadamente 27,5 teravatios-hora por año (2024), casi tanto como el consumo total de Paraguay en 2025 (29,4 TWh). Dicho de otra manera: Paraguay genera el excedente energético suficiente para alimentar a TSMC sin tocar su consumo doméstico.
 
@@ -70,7 +70,7 @@ En Taiwán, la misma empresa es el mayor consumidor individual de electricidad d
 
 La lista de lo que falta es más larga, y cada ítem es un obstáculo real.
 
-**La red eléctrica.** La Administración Nacional de Electricidad opera una red de transmisión cuya red de 500 kV tiene limitaciones de capacidad, con pérdidas de distribución cercanas al 20% —casi tres veces el promedio regional. Una sola fábrica de semiconductores de vanguardia consume entre 100 y 400 megavatios de potencia constante, sin interrupciones. La red de ANDE no puede garantizar ese suministro. No es un problema de generación —Paraguay genera de sobra— sino de transmisión: la electricidad está en Itaipú, a 300 kilómetros de Asunción, y [la red de transmisión de Paraguay]({% post_url 2026-07-08-red-electrica-paraguay-ia %}) no tiene líneas de 500 kilovoltios que la lleven a donde se necesitaría.
+**La red eléctrica.** La Administración Nacional de Electricidad opera una red de transmisión cuya red de 500 kV tiene limitaciones de capacidad, con pérdidas de distribución cercanas al 20% —casi el doble del promedio de sus pares regionales (8,9% a 14,7%). Una sola fábrica de semiconductores de vanguardia consume entre 100 y 400 megavatios de potencia constante, sin interrupciones. La red de ANDE no puede garantizar ese suministro. No es un problema de generación —Paraguay genera de sobra— sino de transmisión: la electricidad está en Itaipú, a 300 kilómetros de Asunción, y [la red de transmisión de Paraguay]({% post_url 2026-07-08-red-electrica-paraguay-ia %}) no tiene líneas de 500 kilovoltios que la lleven a donde se necesitaría.
 
 **Cero fuerza laboral especializada.** Paraguay no tiene una sola planta de manufactura electrónica. No hay ingenieros con experiencia en procesos de fabricación de semiconductores. No hay técnicos que sepan operar equipos de litografía, deposición química o grabado por plasma. La Universidad Politécnica Taiwán-Paraguay ofrece cuatro programas de ingeniería —todos importantes— pero ninguno específicamente en microelectrónica o ciencia de materiales. La comparación es brutal: TSMC emplea más de 80.000 personas, la mayoría ingenieros con maestrías y doctorados. Paraguay produce alrededor de 400 graduados en informática por año, en todas las universidades del país juntas.
 
