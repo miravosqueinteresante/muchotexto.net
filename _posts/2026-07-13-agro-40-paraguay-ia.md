@@ -3,7 +3,7 @@ layout: post
 title: "El campo paraguayo se moderniza sin el pequeño productor"
 seo_title: "Agro 4.0 sin el pequeño productor"
 date: 2026-07-13
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-19
 categories: articulos
 pilar: 4
 resumen: "Menos del 5% de las fincas usa agricultura de precisión. Paraguay tiene solo 14 agtechs contra 1.600 de Brasil."
@@ -11,7 +11,7 @@ tags: tech-ecosistema
 description: "Menos del 5% de las fincas paraguayas usa agricultura de precisión. Mientras Brasil tiene 1.600 agtechs y Argentina 400, Paraguay apenas suma 14 startups."
 ---
 
-Paraguay depende de la agricultura como ningún otro país de Sudamérica de su tamaño. El sector empleaba al 26,5% de la fuerza laboral en 2008, genera el 11% del PIB y la soja representa alrededor del 40% de las exportaciones totales. La producción de alimentos es la columna vertebral de la economía. Pero la tecnología que transformó el campo en Brasil, Argentina y Uruguay casi no existe en Paraguay.
+Paraguay depende de la agricultura como ningún otro país de Sudamérica de su tamaño. El sector empleaba al 26,5% de la fuerza laboral en 2008, genera el 11% del PIB y la soja representa alrededor del 28% de las exportaciones totales (con la carne, el complejo agroexportador ronda el 40%). La producción de alimentos es la columna vertebral de la economía. Pero la tecnología que transformó el campo en Brasil, Argentina y Uruguay casi no existe en Paraguay.
 
 > **En resumen:**
 > - Menos del 5% de las fincas paraguayas usa agricultura de precisión.
@@ -72,7 +72,6 @@ Este artículo es parte de la [guía completa de inteligencia artificial en Para
 ## Fuentes
 
 - [World Bank — "Paraguay Overview: Agriculture"](https://www.worldbank.org/en/country/paraguay/overview)
-- [FAO — "Paraguay at a glance"](https://www.fao.org/paraguay/fao-en-paraguay/paraguay-en-una-mirada/en/)
 - [ABC Color — "La vaca que rompió el récord: 108,7 litros en un solo día"](https://www.abc.com.py/negocios/abc-campo/2026/07/11/la-vaca-que-rompio-el-record-1087-litros-en-un-solo-dia/) (11 julio 2026)
 - [BID Lab — "Smart Soil Py: agricultura inteligente"](https://www.iadb.org/es/project/PR-T1251)
 - [NASA — "Landsat 9: Earth observation"](https://landsat.gsfc.nasa.gov/satellites/landsat-9/)
