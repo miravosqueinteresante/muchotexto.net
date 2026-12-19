@@ -4,7 +4,7 @@ title: "Lo que Itaipú le enseña a Paraguay sobre inteligencia artificial"
 seo_title: "El modelo Itaipú para la IA paraguaya"
 date: 2026-08-01 22:00:00 -0300
 permalink: /articulos/2026/08/02/modelo-itaipu-gobernanza-ia/
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-19
 categories: articulos
 pilar: 2
 resumen: "Paraguay propone para Yguazú Digital el mismo modelo de entidad binacional 50/50 de Itaipú. Las lecciones de 50 años y lo que cambia con la IA."
@@ -12,10 +12,10 @@ tags: [geopolitica-regulacion, infraestructura-energia, paraguay-futuro, taiwan,
 description: "Itaipú fue el modelo binacional más exitoso de América Latina. Paraguay quiere replicarlo con Taiwán para Yguazú Digital. Lecciones de 50 años de."
 ---
 
-El 8 de mayo de 2026, Santiago Peña y Lai Ching-te firmaron en Taipei un memorando de entendimiento para construir [Yguazú Digital]({% post_url 2026-06-23-yguazu-digital-paraguay-hub-ia-mas-grande-del-mundo %}), un centro de datos de inteligencia artificial que en su fase final podría consumir 1.000 megavatios. La estructura propuesta es familiar para cualquier paraguayo: una entidad binacional, 50% Paraguay, 50% Taiwán, modelada explícitamente sobre Itaipú. Pero la pregunta que casi nadie está haciendo es si ese modelo —diseñado en 1973 para gestionar una represa hidroeléctrica entre vecinos— puede funcionar para gobernar infraestructura de inteligencia artificial entre países separados por 19.000 kilómetros de océano.
+El 8 de mayo de 2026, Santiago Peña y Lai Ching-te firmaron en Taipei un memorando de entendimiento para construir [Yguazú Digital]({% post_url 2026-06-23-yguazu-digital-paraguay-hub-ia-mas-grande-del-mundo %}), un centro de datos de inteligencia artificial que en su fase final podría consumir 1.000 megavatios. La estructura que se discute es familiar para cualquier paraguayo: una entidad binacional 50/50 modelada sobre Itaipú. Aunque el formato circula en la discusión pública, no hay documento público que lo confirme en el memorándum. Pero la pregunta que casi nadie está haciendo es si ese modelo —diseñado en 1973 para gestionar una represa hidroeléctrica entre vecinos— puede funcionar para gobernar infraestructura de inteligencia artificial entre países separados por 19.000 kilómetros de océano.
 
 > **En resumen:**
-> - Paraguay y Taiwán proponen para Yguazú Digital el mismo modelo de entidad binacional 50/50 que creó Itaipú en 1973. No existe ningún precedente mundial de gobernanza binacional aplicada a infraestructura de inteligencia artificial.
+> - En la discusión circula el modelo de entidad binacional 50/50 de Itaipú para Yguazú Digital; no hay documento público que lo confirme. No existe precedente mundial de gobernanza binacional aplicada a infraestructura de inteligencia artificial.
 > - Itaipú funcionó en gran medida porque Brasil garantizó la deuda, compró casi toda la energía y compartía frontera física con Paraguay. Ninguna de esas tres condiciones existe con Taiwán.
 > - Yacyretá, la otra entidad binacional paraguaya, costó entre cinco y ocho veces más de lo presupuestado y tardó décadas en alcanzar su capacidad de diseño. Es el espejo que Paraguay prefiere no mirar.
 > - El ICDF Taiwánés es una agencia de cooperación al desarrollo, no un inversor con retorno comercial. El modelo financiero de Yguazú Digital para las fases II y III —donde se necesitan entre USD 5.000 y 40.000 millones— no está definido.
@@ -36,7 +36,7 @@ Este arreglo funcionó porque Brasil necesitaba desesperadamente la energía par
 
 ## Yguazú Digital: parecido en el nombre, distinto en los hechos
 
-El memorando de entendimiento firmado en Taipei establece que Yguazú Digital será una entidad con participación paritaria entre Paraguay y Taiwán. Las agencias ejecutoras son el Ministerio de Tecnologías de la Información y Comunicación (MITIC) del lado paraguayo y el Fondo de Cooperación y Desarrollo Internacional (ICDF) del lado Taiwánés.
+El memorando de entendimiento firmado en Taipei describe una cooperación bilateral; no establece una entidad con participación paritaria (ese formato circuló en la discusión, pero no está documentado). Las agencias ejecutoras son el Ministerio de Tecnologías de la Información y Comunicación (MITIC) del lado paraguayo y el Fondo de Cooperación y Desarrollo Internacional (ICDF) del lado Taiwánés.
 
 Esa última sigla es la primera diferencia fundamental con Itaipú. El ICDF no es Eletrobras. No es una empresa eléctrica con balance comercial, ni un banco de desarrollo con capacidad de estructurar deuda por decenas de miles de millones de dólares. Es una agencia de cooperación internacional cuyo mandato es financiar proyectos de desarrollo —salud, agricultura, educación— en los países aliados de Taiwán. Su presupuesto anual se mide en cientos de millones, no en decenas de miles de millones. Yguazú Digital Fase III proyecta movilizar hasta USD 40.000 millones.
 
@@ -60,7 +60,7 @@ El CERN funciona con tres principios que Itaipú nunca tuvo y que Yguazú Digita
 
 Brasil y Paraguay comparten 1.366 kilómetros de frontera, un ecosistema fluvial común y cinco siglos de historia entrelazada. Taiwán y Paraguay no comparten frontera, ni ecosistema, ni historia común anterior al establecimiento de relaciones diplomáticas en 1957. Están separados por 19.000 kilómetros, doce husos horarios y el Océano Pacífico entero.
 
-La asimetría Itaipú era de tamaño: Brasil tiene 28 veces la población de Paraguay y 47 veces su PIB. Pero compartían un río y una necesidad concreta: energía. La asimetría Paraguay-Taiwán es de naturaleza. Taiwán no necesita la energía de Paraguay —tiene sus propios 27,5 teravatios-hora de consumo anual abastecidos por una matriz que incluye nuclear, gas natural licuado y carbón. Taiwán necesita aliados diplomáticos. Paraguay es el único país de Sudamérica que reconoce a la República de China, y en un contexto donde China Popular presiona sistemáticamente para aislar a la isla —en [diciembre de 2024 Paraguay expulsó al diplomático chino Xu Wei]({% post_url 2026-07-09-paraguay-china-taiwan-geopolitica-ia %}) por ofrecer acceso al mercado de carne a cambio de romper relaciones con Taiwán—, conservar esa alianza tiene valor geopolítico.
+La asimetría Itaipú era de tamaño: Brasil tiene una población y un PIB decenas de veces mayores que Paraguay. Pero compartían un río y una necesidad concreta: energía. La asimetría Paraguay-Taiwán es de naturaleza. Taiwán no necesita la energía de Paraguay: su matriz eléctrica incluye nuclear, gas natural licuado y carbón. Taiwán necesita aliados diplomáticos. Paraguay es el único país de Sudamérica que reconoce a la República de China, y en un contexto donde China Popular presiona sistemáticamente para aislar a la isla —en [diciembre de 2024 Paraguay expulsó al diplomático chino Xu Wei]({% post_url 2026-07-09-paraguay-china-taiwan-geopolitica-ia %}) por ofrecer acceso al mercado de carne a cambio de romper relaciones con Taiwán—, conservar esa alianza tiene valor geopolítico.
 
 Eso no invalida a Yguazú Digital. Pero cambia la naturaleza del vínculo. En Itaipú el motor fue económico: energía a cambio de financiamiento. En Yguazú Digital, al menos en su fase actual, el motor es diplomático: infraestructura tecnológica a cambio de mantener la alianza. Eso no es necesariamente un problema —Canadá y Estados Unidos construyeron el puente de la Amistad en la frontera de Ontario motivados tanto por Comercio como por diplomacia—. Pero entender la diferencia cambia lo que se puede esperar del proyecto.
 
