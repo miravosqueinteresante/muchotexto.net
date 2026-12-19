@@ -2,7 +2,7 @@
 layout: post
 title: "El experimento paraguayo de Peter Thiel"
 date: 2026-05-16
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-19
 categories: articulos
 pilar: 2
 resumen: "El cofundador de Palantir se reunió con Santiago Peña en Mburuvicha Róga."
@@ -76,7 +76,7 @@ Paraguay tiene hoy tres cosas que Peter Thiel necesita.
 
 **La tercera, y la más crítica, es la fragilidad institucional.** Paraguay ocupa el puesto 150 de 182 en el Índice de Percepción de la Corrupción de Transparencia Internacional, con una puntuación de 24 sobre 100. Cayó 4 puntos entre 2023 y 2024, una de las peores caídas de la región. Solo el 14% de los paraguayos confía en los partidos políticos, según Latinobarómetro 2024. Las contrataciones directas sin licitación son endémicas. En septiembre de 2025, miles de manifestantes de la "Generación Z" protestaron frente al Congreso bajo el lema "Somos el 99,9%", exigiendo el fin de la impunidad y la corrupción en el gobierno de Peña. ABC Color documentó que la Entidad Binacional Yacyretá, la represa compartida con Argentina, obstaculiza el acceso público a su información técnica y de personal.
 
-Y luego está la protección de datos. Paraguay aprobó su primera ley Integral de protección de datos personales, la Ley 7593/2025, en noviembre de 2025. Está inspirada en el GDPR europeo y la LGPD brasileña. Tiene todos los elementos correctos: consentimiento explícito, derechos de acceso y cancelación, evaluaciones de impacto, sanciones de hasta 10.000 salarios mínimos. Pero hay un detalle decisivo: la ley no entra en vigor hasta noviembre de 2027. Paraguay tiene un período de transición de 24 meses. La agencia reguladora aún no se ha creado. Los reglamentos secundarios aún no se han redactado.
+Y luego está la protección de datos. Paraguay aprobó su primera ley Integral de protección de datos personales, la Ley 7593/2025, en noviembre de 2025. Está inspirada en el GDPR europeo y la LGPD brasileña. Tiene todos los elementos correctos: consentimiento explícito, derechos de acceso y cancelación, evaluaciones de impacto, sanciones de hasta 10.000 jornales mínimos para datos sensibles de niños, niñas y adolescentes (2.500 en general). Pero hay un detalle decisivo: la ley no entra en vigor hasta noviembre de 2027. Paraguay tiene un período de transición de 24 meses. La agencia reguladora aún no se ha creado. Los reglamentos secundarios aún no se han redactado.
 
 Eso significa que, hoy, Paraguay no tiene un régimen general de protección de datos personales en vigor. Solo existen normas sectoriales, como la Ley 6534/2020 sobre datos crediticios, y la acción de hábeas data prevista en la Constitución. Si Crusoe AI — o Palantir, o ambas, porque sería ingenuo pensar que vienen separadas — comienza a operar en Paraguay mañana, no hay una autoridad general que supervise qué datos pueden recopilar, procesar, transferir o vender, ni un régimen completo de sanciones que se aplique.
 
