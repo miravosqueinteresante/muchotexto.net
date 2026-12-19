@@ -3,7 +3,7 @@ layout: post
 title: "Paraguay necesita más ingenieros para sostener su hub de IA"
 seo_title: "Paraguay necesita más ingenieros en IA"
 date: 2026-07-09
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-19
 categories: articulos
 pilar: 3
 resumen: "Paraguay produce alrededor de 400 graduados en informática por año."
@@ -49,7 +49,7 @@ Paraguay no tiene ningún programa equivalente a escala nacional. Existen inicia
 
 ## La fuga de cerebros en números
 
-El programa Becal —Becas Carlos Antonio López— ha otorgado 3.777 becas para estudios de posgrado en el exterior. De esos becarios, 2.682 han culminado su programa, una tasa de finalización del 71%. El 29% restante —aproximadamente 1.105 personas— no completó su programa. Para la migración tech no patrocinada por el Estado, que incluye a profesionales que se van por su cuenta a Estados Unidos, Argentina, España o Alemania, la tasa de retorno es presumiblemente más baja, aunque no hay datos público que lo confirmen.
+El programa Becal —Becas Carlos Antonio López— registra 4.102 seleccionados (3.646 con contrato) para estudios de posgrado en el exterior, según su lista actualizada al 30-sep-2026. De ellos, 2.752 han culminado alguna modalidad, una tasa de finalización del 67%. El 33% restante —aproximadamente 1.350 personas— no lo hizo. Para la migración tech no patrocinada por el Estado, que incluye a profesionales que se van por su cuenta a Estados Unidos, Argentina, España o Alemania, la tasa de retorno es presumiblemente más baja, aunque no hay datos público que lo confirmen.
 
 En 2022, el censo paraguayo reveló una población un millón de personas menor a la proyectada, con la emigración como factor principal, según reportó The Economist en octubre de 2023. No existe un estudio específico sobre la fuga de cerebros tech en Paraguay, pero los datos disponibles de Becal y del censo sugieren que el patrón existe y que el sector tecnológico no es una excepción.
 
@@ -69,7 +69,7 @@ Este artículo es parte de la [guía completa de inteligencia artificial en Para
 - [TEDIC — "Todo lo que tenés que saber sobre la criptominería en Paraguay"](https://www.tedic.org/cripto_en_py/) (6 noviembre 2024)
 - [Plan Ceibal — Jóvenes a Programar](https://ceibal.edu.uy/institucional/articulos/se-lanza-jovenes-a-programar-2025-edicion-interior/)
 - [Forbes Paraguay — "La carrera energía: criptominería, data centers, nuevas industrias miran Paraguay"](https://www.forbes.com.py/negocios/la-carrera-energia-criptoMineria-data-centers-nuevas-industrias-miran-paraguay-n87697) (15 marzo 2026)
-- [Becal Paraguay — Lista de becarios](https://becal.gov.py/lista-de-becarios/) (3.787 becarios, 2.682 culminaron)
+- [Becal Paraguay — Lista de becarios](https://becal.gov.py/lista-de-becarios/) (4.102 seleccionados, 2.752 culminaron; actualizada al 30-sep-2026)
 
 <script type="application/ld+json">
 {
