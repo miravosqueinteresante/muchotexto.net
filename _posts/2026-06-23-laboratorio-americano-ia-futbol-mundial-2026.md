@@ -3,7 +3,7 @@ layout: post
 title: "Estados Unidos usó IA para reinventar el fútbol en el Mundial 2026"
 seo_title: "EE.UU. usó IA para reinventar el fútbol"
 date: 2026-06-23
-last_modified_at: 2026-08-15
+last_modified_at: 2026-12-19
 categories: articulos
 pilar: 5
 resumen: "USA no llegó a competir: llegó a demostrar que los datos pueden cambiar el fútbol."
@@ -41,7 +41,7 @@ La plataforma no es un experimento. Ya opera en 42 clubes de LaLiga, la liga pro
 
 ## 2. Scouting con machine learning: el ojo que nunca duerme
 
-El problema geográfico de Estados Unidos es absurdo: 400 millones de personas distribuidas en 9.8 millones de kilómetros cuadrados. Encontrar al próximo Christian Pulisic en ese territorio es, literalmente, más difícil que encontrarlo en un país del tamaño de Inglaterra o Uruguay.
+El problema geográfico de Estados Unidos es absurdo: 340 millones de personas distribuidas en 9.8 millones de kilómetros cuadrados. Encontrar al próximo Christian Pulisic en ese territorio es, literalmente, más difícil que encontrarlo en un país del tamaño de Inglaterra o Uruguay.
 
 Por eso US Soccer construyó su propio sistema de scouting con inteligencia artificial. JT Batson, CEO de la federación, lo explicó en una entrevista con talkSPORT a principios de junio de 2026: el sistema rastrea activamente a más de 10.000 jugadores en todo el país. Un programa piloto de machine learning —todavía en etapa temprana— procesa video y datos para identificar talento potencial antes de que intervengan los scouts humanos.
 
