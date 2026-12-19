@@ -3,7 +3,7 @@ layout: post
 title: "La IA no es neutral según la encíclica del Papa León XIV"
 seo_title: "La IA no es neutral según León XIV"
 date: 2026-05-28
-last_modified_at: 2026-08-23
+last_modified_at: 2026-12-19
 categories: articulos
 pilar: 5
 resumen: "El Vaticano publicó la primera encíclica sobre inteligencia artificial."
@@ -137,7 +137,7 @@ Paraguay está en el centro de [una de las apuestas más grandes del mundo en in
 
 - **Hive Digital** es el proyecto más concreto de los tres. Ya invirtió más de 400 millones de dólares (no 350, como se ha citado en varios medios) y opera 300 MW en Paraguay —200 MW en Yguazú (Fase 1 completada en 2025 y Fase 2 en septiembre de 2025) y 100 MW en Valenzuela (energizado en septiembre de 2025)—, con una expansión de 100 MW en Yguazú (Fase 3) proyectada para 2026, hasta 400 MW totales. Está migrando activamente de la criptominería a la inteligencia artificial: en marzo de 2026 lanzó BUZZ AI Cloud, su primer clúster de GPUs para IA, alojado en un centro de datos Tier III de Tigo en Asunción. Un equipo de la Universidad de Columbia en Nueva York ya está entrenando modelos de lenguaje desde esa infraestructura. Hive emplea actualmente a más de 250 familias paraguayas, de las cuales más de 40 son ingenieros locales.
 
-La energía de Itaipú —14 GW de capacidad instalada en 20 turbinas de 700 MW, 100% renovable, al costo industrial más bajo de las Américas (41 dólares por MWh)— es el imán que atrae estas inversiones. Paraguay produce el 100% de su electricidad de fuentes renovables, un liderazgo global que la ONU destacó en abril de 2026. Pero el excedente que hizo posible este atractivo se está agotando rápidamente: en el primer cuatrimestre de 2026, Paraguay ya consumió el 79% de su parte de las binacionales (Itaipú y Yacyretá), frente a aproximadamente el 17% que consumía años atrás. La energía cedida a Brasil cayó 41% respecto a 2025. Proyecciones de la ANDE, expertos como la exviceministra Mercedes Canese y el expresidente de la ANDE Pedro Ferreira coinciden en que los excedentes podrían agotarse entre 2028 y 2033. Y el Acuerdo Operativo de Itaipú que garantiza tarifas preferenciales vence el 31 de diciembre de 2026.
+La energía de Itaipú —14 GW de capacidad instalada en 20 turbinas de 700 MW, 100% renovable, con la tarifa industrial más baja de la región (USD 35 por MWh, CIER 2025)— es el imán que atrae estas inversiones. Paraguay produce el 99,998% de su electricidad de fuentes renovables, un liderazgo global que la ONU destacó en abril de 2026. Pero el excedente que hizo posible este atractivo se está agotando rápidamente: en el primer cuatrimestre de 2026, Paraguay ya consumió el 79% de su parte de las binacionales (Itaipú y Yacyretá), frente a aproximadamente el 17% que consumía años atrás. La energía cedida a Brasil cayó 41% respecto a 2025. Proyecciones de la ANDE, expertos como la exviceministra Mercedes Canese y el expresidente de la ANDE Pedro Ferreira coinciden en que los excedentes podrían agotarse entre 2028 y 2033. Y el Acuerdo Operativo de Itaipú que garantiza tarifas preferenciales vence el 31 de diciembre de 2026.
 
 Sobre este escenario, la encíclica de León XIV llega como una advertencia que debería invitarnos a la pausa y la reflexión. Porque el Papa que conoce América Latina desde adentro está diciendo, en esencia, tres cosas que resuenan directamente con esta realidad paraguaya.
 
